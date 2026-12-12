@@ -1,0 +1,654 @@
+{
+ "version": 1,
+ "facts": [
+  {
+   "tag": "Space",
+   "title": "A day on Venus is longer than its year",
+   "text": "Venus spins once every 243 Earth days but circles the Sun in about 225.",
+   "question": "Which planet has a day longer than its year?",
+   "answer": "Venus",
+   "wrong": [
+    "Mercury",
+    "Mars"
+   ]
+  },
+  {
+   "tag": "Nature",
+   "title": "Octopuses have three hearts",
+   "text": "Two pump blood through the gills and one pumps it around the body.",
+   "question": "How many hearts does an octopus have?",
+   "answer": "Three",
+   "wrong": [
+    "Two",
+    "Four"
+   ]
+  },
+  {
+   "tag": "Body",
+   "title": "Babies have more bones than adults",
+   "text": "A baby is born with around 300 bones. Some fuse together, leaving 206 in an adult.",
+   "question": "How many bones does an adult human have?",
+   "answer": "206",
+   "wrong": [
+    "186",
+    "256"
+   ]
+  },
+  {
+   "tag": "History",
+   "title": "Oxford is older than the Aztec Empire",
+   "text": "Teaching at Oxford began around 1096. The Aztec city of Tenochtitlan was founded in 1325.",
+   "question": "Which is older, Oxford University or the Aztec Empire?",
+   "answer": "Oxford University",
+   "wrong": [
+    "The Aztec Empire",
+    "They began in the same century"
+   ]
+  },
+  {
+   "tag": "Food",
+   "title": "Honey can last thousands of years",
+   "text": "Edible honey has been found in ancient Egyptian tombs. Low water and high acidity stop it from spoiling.",
+   "question": "Which food can stay good for thousands of years?",
+   "answer": "Honey",
+   "wrong": [
+    "Milk",
+    "Bread"
+   ]
+  },
+  {
+   "tag": "Geography",
+   "title": "Russia spans 11 time zones",
+   "text": "It is the widest country on Earth, so clocks in the east and west differ by up to 10 hours.",
+   "question": "How many time zones does Russia span?",
+   "answer": "11",
+   "wrong": [
+    "6",
+    "9"
+   ]
+  },
+  {
+   "tag": "Nature",
+   "title": "Sharks are older than trees",
+   "text": "The first sharks appeared about 450 million years ago. The first trees came roughly 385 million years ago.",
+   "question": "Which appeared first, sharks or trees?",
+   "answer": "Sharks",
+   "wrong": [
+    "Trees",
+    "At the same time"
+   ]
+  },
+  {
+   "tag": "Space",
+   "title": "Sunlight takes 8 minutes to reach us",
+   "text": "Light travels about 150 million km from the Sun to Earth in a little over 8 minutes.",
+   "question": "About how long does sunlight take to reach Earth?",
+   "answer": "8 minutes",
+   "wrong": [
+    "8 seconds",
+    "8 hours"
+   ]
+  },
+  {
+   "tag": "Body",
+   "title": "You are mostly water",
+   "text": "Water makes up roughly 60 percent of an adult body.",
+   "question": "Roughly how much of an adult body is water?",
+   "answer": "60%",
+   "wrong": [
+    "30%",
+    "90%"
+   ]
+  },
+  {
+   "tag": "Nature",
+   "title": "A banana is a berry",
+   "text": "Botanically a berry grows from one flower and has seeds inside the flesh. Strawberries do not count.",
+   "question": "Which of these is botanically a berry?",
+   "answer": "Banana",
+   "wrong": [
+    "Strawberry",
+    "Raspberry"
+   ]
+  },
+  {
+   "tag": "Animals",
+   "title": "A group of crows is a murder",
+   "text": "It is an old English name for a flock of crows.",
+   "question": "What is a group of crows called?",
+   "answer": "A murder",
+   "wrong": [
+    "A choir",
+    "A pack"
+   ]
+  },
+  {
+   "tag": "Tech",
+   "title": "The web was invented at CERN",
+   "text": "Tim Berners-Lee proposed the World Wide Web in 1989. The first website went live in 1991.",
+   "question": "Who invented the World Wide Web?",
+   "answer": "Tim Berners-Lee",
+   "wrong": [
+    "Vint Cerf",
+    "Bill Gates"
+   ]
+  },
+  {
+   "tag": "Science",
+   "title": "Ice takes up more space than water",
+   "text": "Water expands about 9 percent when it freezes, which is why ice floats.",
+   "question": "Does ice take up more or less space than the water it came from?",
+   "answer": "More space",
+   "wrong": [
+    "Less space",
+    "The same space"
+   ]
+  },
+  {
+   "tag": "Geography",
+   "title": "Mauna Kea is taller than Everest",
+   "text": "Measured from its base on the ocean floor, Mauna Kea in Hawaii is about 10,200 m. Everest is the highest above sea level.",
+   "question": "Which mountain is tallest when measured from base to peak?",
+   "answer": "Mauna Kea",
+   "wrong": [
+    "Mount Everest",
+    "K2"
+   ]
+  },
+  {
+   "tag": "Animals",
+   "title": "Hummingbirds can fly backwards",
+   "text": "They beat their wings up to 80 times a second and can hover or reverse.",
+   "question": "Which bird is famous for flying backwards?",
+   "answer": "The hummingbird",
+   "wrong": [
+    "The swallow",
+    "The eagle"
+   ]
+  },
+  {
+   "tag": "Space",
+   "title": "A day on Mars is a little over 24 hours",
+   "text": "A Martian day, called a sol, lasts about 24 hours and 40 minutes.",
+   "question": "About how long is a day on Mars?",
+   "answer": "24 hours 40 minutes",
+   "wrong": [
+    "12 hours",
+    "30 hours"
+   ]
+  },
+  {
+   "tag": "History",
+   "title": "The Eiffel Tower grows in summer",
+   "text": "Heat makes the iron expand, so the tower can be about 15 cm taller on a hot day.",
+   "question": "Why can the Eiffel Tower be taller in summer?",
+   "answer": "Heat expands the iron",
+   "wrong": [
+    "Wind pushes it up",
+    "Crowds of tourists"
+   ]
+  },
+  {
+   "tag": "Body",
+   "title": "Fingernails grow faster than toenails",
+   "text": "Fingernails grow about 3 mm a month. Toenails grow around 1 mm a month.",
+   "question": "Which grow faster?",
+   "answer": "Fingernails",
+   "wrong": [
+    "Toenails",
+    "They grow at the same speed"
+   ]
+  },
+  {
+   "tag": "Language",
+   "title": "Mandarin has the most native speakers",
+   "text": "More than 900 million people speak Mandarin Chinese as a first language.",
+   "question": "Which language has the most native speakers?",
+   "answer": "Mandarin Chinese",
+   "wrong": [
+    "English",
+    "Spanish"
+   ]
+  },
+  {
+   "tag": "Animals",
+   "title": "Dolphins sleep with half a brain",
+   "text": "One half of the brain rests while the other stays awake so they can surface to breathe.",
+   "question": "How do dolphins sleep?",
+   "answer": "One half of the brain at a time",
+   "wrong": [
+    "Only in deep water",
+    "Not at all"
+   ]
+  },
+  {
+   "tag": "Space",
+   "title": "The Great Red Spot is a storm",
+   "text": "This storm on Jupiter has raged for at least 150 years and is wider than Earth.",
+   "question": "What is Jupiter's Great Red Spot?",
+   "answer": "A giant storm",
+   "wrong": [
+    "A volcano",
+    "A crater"
+   ]
+  },
+  {
+   "tag": "Body",
+   "title": "Your heart beats about 100,000 times a day",
+   "text": "That adds up to more than 2.5 billion beats in a lifetime of 70 years.",
+   "question": "About how many times does the heart beat in a day?",
+   "answer": "100,000",
+   "wrong": [
+    "10,000",
+    "1 million"
+   ]
+  },
+  {
+   "tag": "Geography",
+   "title": "The Vatican is the smallest country",
+   "text": "Vatican City covers about 0.44 square km, smaller than most city parks.",
+   "question": "Which is the smallest country in the world?",
+   "answer": "Vatican City",
+   "wrong": [
+    "Monaco",
+    "Malta"
+   ]
+  },
+  {
+   "tag": "Food",
+   "title": "Peanuts are not nuts",
+   "text": "They grow underground and belong to the legume family, like beans and lentils.",
+   "question": "Which plant family do peanuts belong to?",
+   "answer": "Legumes",
+   "wrong": [
+    "True nuts",
+    "Grains"
+   ]
+  },
+  {
+   "tag": "History",
+   "title": "Cleopatra is closer to us than to the pyramids",
+   "text": "The Great Pyramid was built around 2560 BC. Cleopatra died in 30 BC, about 2,000 years before the Moon landing.",
+   "question": "Cleopatra lived closer in time to which event?",
+   "answer": "The Moon landing",
+   "wrong": [
+    "The building of the Great Pyramid",
+    "Both are the same distance"
+   ]
+  },
+  {
+   "tag": "Space",
+   "title": "The Moon is drifting away",
+   "text": "It moves about 3.8 cm farther from Earth every year.",
+   "question": "Is the Moon moving closer to Earth or away from it?",
+   "answer": "Away from Earth",
+   "wrong": [
+    "Closer to Earth",
+    "It stays the same distance"
+   ]
+  },
+  {
+   "tag": "Nature",
+   "title": "Bees dance to give directions",
+   "text": "A honeybee does a waggle dance that shows the direction and distance of flowers.",
+   "question": "How do honeybees tell others where flowers are?",
+   "answer": "A waggle dance",
+   "wrong": [
+    "A humming song",
+    "Coloured wax marks"
+   ]
+  },
+  {
+   "tag": "Body",
+   "title": "The brain uses a fifth of your energy",
+   "text": "It is only about 2 percent of body weight but uses around 20 percent of the energy.",
+   "question": "About how much of the body's energy does the brain use?",
+   "answer": "20%",
+   "wrong": [
+    "2%",
+    "50%"
+   ]
+  },
+  {
+   "tag": "Tech",
+   "title": "The first computer bug was a moth",
+   "text": "In 1947 operators found a moth stuck in a relay of the Harvard Mark II and taped it into the logbook.",
+   "question": "What was the first computer \"bug\"?",
+   "answer": "A real moth",
+   "wrong": [
+    "A spider",
+    "A loose wire"
+   ]
+  },
+  {
+   "tag": "Geography",
+   "title": "The Dead Sea shore is the lowest land on Earth",
+   "text": "It lies about 430 m below sea level.",
+   "question": "Which place is the lowest dry land on Earth?",
+   "answer": "The shore of the Dead Sea",
+   "wrong": [
+    "Death Valley",
+    "Lake Victoria"
+   ]
+  },
+  {
+   "tag": "Animals",
+   "title": "The blue whale is the largest animal ever",
+   "text": "It can reach about 30 m in length, longer than three buses.",
+   "question": "Which is the largest animal known to have lived?",
+   "answer": "The blue whale",
+   "wrong": [
+    "The African elephant",
+    "The whale shark"
+   ]
+  },
+  {
+   "tag": "Science",
+   "title": "Lightning is hotter than the Sun's surface",
+   "text": "A bolt heats the air to around 30,000 K. The Sun's surface is about 5,800 K.",
+   "question": "Which is hotter?",
+   "answer": "A lightning bolt",
+   "wrong": [
+    "The surface of the Sun",
+    "They are the same"
+   ]
+  },
+  {
+   "tag": "Language",
+   "title": "The dot on an i has a name",
+   "text": "It is called a tittle.",
+   "question": "What is the dot on a lowercase i called?",
+   "answer": "A tittle",
+   "wrong": [
+    "A pip",
+    "A dab"
+   ]
+  },
+  {
+   "tag": "History",
+   "title": "The Hundred Years' War lasted 116 years",
+   "text": "It ran from 1337 to 1453 between England and France.",
+   "question": "How long did the Hundred Years' War last?",
+   "answer": "116 years",
+   "wrong": [
+    "100 years",
+    "99 years"
+   ]
+  },
+  {
+   "tag": "Space",
+   "title": "A year on Neptune is 165 Earth years",
+   "text": "Neptune is so far from the Sun that one orbit takes about 165 years.",
+   "question": "About how long does Neptune take to orbit the Sun?",
+   "answer": "165 years",
+   "wrong": [
+    "84 years",
+    "30 years"
+   ]
+  },
+  {
+   "tag": "Animals",
+   "title": "Koalas have fingerprints",
+   "text": "Their prints are so close to human ones that they could be confused at a crime scene.",
+   "question": "Which animal, apart from primates, has fingerprints much like ours?",
+   "answer": "The koala",
+   "wrong": [
+    "The panda",
+    "The kangaroo"
+   ]
+  },
+  {
+   "tag": "Body",
+   "title": "The smallest bone is in your ear",
+   "text": "The stapes is about 3 mm long.",
+   "question": "Where is the smallest bone in the human body?",
+   "answer": "Inside the ear",
+   "wrong": [
+    "In the little toe",
+    "In the wrist"
+   ]
+  },
+  {
+   "tag": "Geography",
+   "title": "Africa lies in all four hemispheres",
+   "text": "The equator and the prime meridian both cross it.",
+   "question": "Which continent lies in all four hemispheres?",
+   "answer": "Africa",
+   "wrong": [
+    "Asia",
+    "South America"
+   ]
+  },
+  {
+   "tag": "Science",
+   "title": "Sound is faster in water",
+   "text": "It travels at about 1,500 m/s in water and 343 m/s in air.",
+   "question": "Where does sound travel faster?",
+   "answer": "In water",
+   "wrong": [
+    "In air",
+    "The speed is the same"
+   ]
+  },
+  {
+   "tag": "History",
+   "title": "Gutenberg brought the printing press to Europe",
+   "text": "His movable-type press from the 1440s made books cheap enough to spread widely.",
+   "question": "Johannes Gutenberg is known for what?",
+   "answer": "The printing press in Europe",
+   "wrong": [
+    "The telescope",
+    "The steam engine"
+   ]
+  },
+  {
+   "tag": "Nature",
+   "title": "Coast redwoods are the tallest trees",
+   "text": "The tallest living one, Hyperion, is over 115 m.",
+   "question": "Which tree species grows the tallest?",
+   "answer": "Coast redwood",
+   "wrong": [
+    "Oak",
+    "Baobab"
+   ]
+  },
+  {
+   "tag": "Body",
+   "title": "You blink 15 to 20 times a minute",
+   "text": "That is about 15,000 blinks a day, each one spreads tears over the eye.",
+   "question": "About how often do adults blink?",
+   "answer": "15 to 20 times a minute",
+   "wrong": [
+    "2 to 3 times a minute",
+    "50 times a minute"
+   ]
+  },
+  {
+   "tag": "Space",
+   "title": "Saturn is less dense than water",
+   "text": "If there were a bathtub big enough, Saturn would float.",
+   "question": "Which planet is less dense than water?",
+   "answer": "Saturn",
+   "wrong": [
+    "Jupiter",
+    "Mars"
+   ]
+  },
+  {
+   "tag": "Food",
+   "title": "A tomato is a fruit",
+   "text": "Botanically it is a fruit because it grows from a flower and holds seeds.",
+   "question": "Botanically, what is a tomato?",
+   "answer": "A fruit",
+   "wrong": [
+    "A vegetable",
+    "A root"
+   ]
+  },
+  {
+   "tag": "Animals",
+   "title": "Gentoo penguins give pebbles",
+   "text": "A male offers a smooth pebble to a mate, and pairs use pebbles to build the nest.",
+   "question": "What does a gentoo penguin give its partner?",
+   "answer": "A pebble",
+   "wrong": [
+    "A fish",
+    "A feather"
+   ]
+  },
+  {
+   "tag": "Tech",
+   "title": "The first text message said Merry Christmas",
+   "text": "It was sent on 3 December 1992 over the Vodafone network in the UK.",
+   "question": "What did the first SMS say?",
+   "answer": "Merry Christmas",
+   "wrong": [
+    "Hello",
+    "Test"
+   ]
+  },
+  {
+   "tag": "Geography",
+   "title": "Indonesia has about 17,000 islands",
+   "text": "Around 6,000 of them are inhabited.",
+   "question": "Which country is made of roughly 17,000 islands?",
+   "answer": "Indonesia",
+   "wrong": [
+    "The Philippines",
+    "Japan"
+   ]
+  },
+  {
+   "tag": "History",
+   "title": "The Berlin Wall fell in 1989",
+   "text": "It had divided the city since 1961.",
+   "question": "In which year did the Berlin Wall fall?",
+   "answer": "1989",
+   "wrong": [
+    "1991",
+    "1979"
+   ]
+  },
+  {
+   "tag": "Science",
+   "title": "Absolute zero is about minus 273 degrees",
+   "text": "It is the lowest temperature possible, where particles have almost no motion.",
+   "question": "What is absolute zero in degrees Celsius?",
+   "answer": "About -273 °C",
+   "wrong": [
+    "-100 °C",
+    "-500 °C"
+   ]
+  },
+  {
+   "tag": "Animals",
+   "title": "A giraffe has seven neck bones",
+   "text": "That is the same number as a human, only each bone is far longer.",
+   "question": "How many neck vertebrae does a giraffe have?",
+   "answer": "Seven",
+   "wrong": [
+    "Fourteen",
+    "Thirty"
+   ]
+  },
+  {
+   "tag": "Body",
+   "title": "Skin is the largest organ",
+   "text": "In an adult it covers about 2 square metres.",
+   "question": "What is the largest organ of the human body?",
+   "answer": "The skin",
+   "wrong": [
+    "The liver",
+    "The lungs"
+   ]
+  },
+  {
+   "tag": "Space",
+   "title": "Yuri Gagarin was first in space",
+   "text": "He orbited Earth once on 12 April 1961.",
+   "question": "Who was the first human in space?",
+   "answer": "Yuri Gagarin",
+   "wrong": [
+    "Neil Armstrong",
+    "Alan Shepard"
+   ]
+  },
+  {
+   "tag": "Malaysia",
+   "title": "The Petronas Towers were once the tallest",
+   "text": "The Twin Towers in Kuala Lumpur were the tallest buildings in the world from 1998 to 2004.",
+   "question": "Which Kuala Lumpur landmark was the world's tallest building from 1998 to 2004?",
+   "answer": "The Petronas Twin Towers",
+   "wrong": [
+    "KL Tower",
+    "Merdeka 118"
+   ]
+  },
+  {
+   "tag": "Malaysia",
+   "title": "Rafflesia is the largest single flower",
+   "text": "It grows in the rainforests of Borneo and Sumatra and can be about a metre wide. It smells like rotting meat.",
+   "question": "Which giant flower grows in the Borneo rainforest?",
+   "answer": "Rafflesia",
+   "wrong": [
+    "Sunflower",
+    "Lotus"
+   ]
+  },
+  {
+   "tag": "Malaysia",
+   "title": "Mount Kinabalu is Malaysia's highest peak",
+   "text": "It stands 4,095 m tall in Sabah.",
+   "question": "What is the highest mountain in Malaysia?",
+   "answer": "Mount Kinabalu",
+   "wrong": [
+    "Gunung Tahan",
+    "Gunung Mulu"
+   ]
+  },
+  {
+   "tag": "Language",
+   "title": "Orangutan is a Malay word",
+   "text": "Orang hutan means person of the forest.",
+   "question": "What does \"orangutan\" mean in Malay?",
+   "answer": "Person of the forest",
+   "wrong": [
+    "Red ape",
+    "Tree climber"
+   ]
+  },
+  {
+   "tag": "Science",
+   "title": "Diamonds are made of carbon",
+   "text": "So is the graphite in a pencil. The atoms are arranged differently.",
+   "question": "Which element are diamonds made of?",
+   "answer": "Carbon",
+   "wrong": [
+    "Silicon",
+    "Calcium"
+   ]
+  },
+  {
+   "tag": "Animals",
+   "title": "Bats are the only flying mammals",
+   "text": "Other gliding mammals, like flying squirrels, glide but cannot truly fly.",
+   "question": "Which mammals can truly fly?",
+   "answer": "Bats",
+   "wrong": [
+    "Flying squirrels",
+    "Sugar gliders"
+   ]
+  },
+  {
+   "tag": "History",
+   "title": "The Wright brothers flew in 1903",
+   "text": "Their first powered flight, at Kitty Hawk, lasted 12 seconds.",
+   "question": "In which year did the Wright brothers make their first powered flight?",
+   "answer": "1903",
+   "wrong": [
+    "1927",
+    "1889"
+   ]
+  }
+ ]
+}
