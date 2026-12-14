@@ -1,0 +1,1335 @@
+{
+ "version": 1,
+ "courses": [
+  {
+   "id": "electricity",
+   "title": "Electricity",
+   "tag": "Physics",
+   "level": "Basic to Intermediate",
+   "summary": "From electric charge to circuits, Ohm's law, power and staying safe. Learn what the formulas mean and why they work.",
+   "lessons": [
+    {
+     "title": "Electric charge",
+     "blocks": [
+      {
+       "h": "Two kinds of charge",
+       "t": "Everything is made of atoms. An atom has a nucleus with positive protons, and negative electrons around it. Protons stay in the nucleus, but electrons can move from atom to atom. An object with extra electrons is negative. An object that lost electrons is positive."
+      },
+      {
+       "h": "Like repels, unlike attracts",
+       "t": "Two positive charges push apart. Two negative charges push apart. A positive and a negative charge pull together. All of electricity starts from this one rule."
+      },
+      {
+       "h": "Conductors and insulators",
+       "t": "In metals some electrons are free to move, so charge flows easily. These are conductors, like copper and aluminium. In rubber, plastic and glass the electrons are held tightly. These are insulators. Rubbing a balloon on hair moves electrons from one to the other, which is static electricity."
+      },
+      {
+       "h": "Measuring charge",
+       "t": "Charge is measured in coulombs (C). One electron carries a very small charge, so one coulomb is about 6 billion billion electrons.",
+       "f": "e = 1.6 × 10⁻¹⁹ C"
+      }
+     ],
+     "quiz": [
+      {
+       "q": "Which particle moves easily from atom to atom?",
+       "a": "The electron",
+       "w": [
+        "The proton",
+        "The nucleus"
+       ]
+      },
+      {
+       "q": "Two negatively charged balloons are brought close. What happens?",
+       "a": "They push apart",
+       "w": [
+        "They pull together",
+        "Nothing happens"
+       ]
+      },
+      {
+       "q": "Which material is a good insulator?",
+       "a": "Rubber",
+       "w": [
+        "Copper",
+        "Aluminium"
+       ]
+      },
+      {
+       "q": "What is the unit of electric charge?",
+       "a": "The coulomb",
+       "w": [
+        "The ampere",
+        "The volt"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Coulomb's law",
+     "blocks": [
+      {
+       "h": "Force between charges",
+       "t": "Charges push or pull on each other. The size of the force depends on how big the charges are and how far apart they are."
+      },
+      {
+       "h": "The formula",
+       "t": "F is the force in newtons (N). q₁ and q₂ are the charges in coulombs. r is the distance in metres. k is a constant, about 9 × 10⁹ N·m²/C².",
+       "f": "F = k × q₁ × q₂ / r²"
+      },
+      {
+       "h": "The inverse square",
+       "t": "Double the distance and the force becomes four times smaller, because 1 / 2² = 1/4. Double one charge and the force doubles. Gravity follows the same pattern of distance."
+      },
+      {
+       "h": "Electric field",
+       "t": "An electric field is the force a charge would feel at a point, per unit of charge. Its unit is newtons per coulomb (N/C).",
+       "f": "E = F / q"
+      }
+     ],
+     "quiz": [
+      {
+       "q": "The distance between two charges doubles. The force becomes...",
+       "a": "One quarter",
+       "w": [
+        "Half",
+        "Double"
+       ]
+      },
+      {
+       "q": "One charge doubles and the distance stays the same. The force...",
+       "a": "Doubles",
+       "w": [
+        "Stays the same",
+        "Becomes four times bigger"
+       ]
+      },
+      {
+       "q": "In F = k q₁ q₂ / r², what is r?",
+       "a": "The distance between the charges",
+       "w": [
+        "The radius of the nucleus",
+        "The resistance"
+       ]
+      },
+      {
+       "q": "A 2 C charge feels a force of 10 N in an electric field. What is the field strength?",
+       "a": "5 N/C",
+       "w": [
+        "20 N/C",
+        "0.2 N/C"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Electric current",
+     "blocks": [
+      {
+       "h": "Charge on the move",
+       "t": "Electric current is the flow of charge. In a wire, free electrons drift along. The more charge that passes a point each second, the bigger the current."
+      },
+      {
+       "h": "The formula",
+       "t": "I is the current in amperes (A). Q is the charge in coulombs. t is the time in seconds. One ampere is one coulomb per second.",
+       "f": "I = Q / t"
+      },
+      {
+       "h": "Which way?",
+       "t": "By convention, current is drawn flowing from positive to negative. Electrons actually move the other way, from negative to positive. Both pictures give the same maths, so we use conventional current."
+      },
+      {
+       "h": "A complete loop",
+       "t": "Current only flows around a complete loop. A switch opens the loop and stops the current. An ammeter measures current and goes in line (in series) with the part you measure."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "What is the unit of current?",
+       "a": "The ampere",
+       "w": [
+        "The volt",
+        "The ohm"
+       ]
+      },
+      {
+       "q": "6 C of charge passes a point in 2 s. What is the current?",
+       "a": "3 A",
+       "w": [
+        "12 A",
+        "0.33 A"
+       ]
+      },
+      {
+       "q": "A current of 2 A flows for 10 s. How much charge passes?",
+       "a": "20 C",
+       "w": [
+        "5 C",
+        "0.2 C"
+       ]
+      },
+      {
+       "q": "Which way do electrons actually flow in a circuit?",
+       "a": "From the negative to the positive terminal",
+       "w": [
+        "From the positive to the negative terminal",
+        "They do not move"
+       ]
+      },
+      {
+       "q": "How is an ammeter connected?",
+       "a": "In series with the component",
+       "w": [
+        "Across the component",
+        "It is not connected"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Voltage",
+     "blocks": [
+      {
+       "h": "The push",
+       "t": "Voltage, also called potential difference, is the energy given to each coulomb of charge. A 1.5 V battery gives 1.5 joules to every coulomb that passes through it."
+      },
+      {
+       "h": "The formula",
+       "t": "V is the voltage in volts. W is the energy in joules (J). Q is the charge in coulombs. One volt is one joule per coulomb.",
+       "f": "V = W / Q"
+      },
+      {
+       "h": "The water analogy",
+       "t": "Think of a water pump. Voltage is like the pressure, and current is like the flow. A bigger pressure pushes more flow through the same pipe."
+      },
+      {
+       "h": "Measuring voltage",
+       "t": "A voltmeter measures voltage and is connected across (in parallel with) the part you measure. Cells in series add their voltages: two 1.5 V cells make 3 V."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "What is the unit of voltage?",
+       "a": "The volt",
+       "w": [
+        "The watt",
+        "The coulomb"
+       ]
+      },
+      {
+       "q": "A battery gives 18 J of energy to 6 C of charge. What is its voltage?",
+       "a": "3 V",
+       "w": [
+        "108 V",
+        "0.33 V"
+       ]
+      },
+      {
+       "q": "How is a voltmeter connected?",
+       "a": "Across the component, in parallel",
+       "w": [
+        "In series with the component",
+        "It is not connected"
+       ]
+      },
+      {
+       "q": "Two 1.5 V cells are connected in series. The total voltage is...",
+       "a": "3 V",
+       "w": [
+        "1.5 V",
+        "0.75 V"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Resistance and Ohm's law",
+     "blocks": [
+      {
+       "h": "Resistance",
+       "t": "Resistance is how much a part opposes current. It is measured in ohms (Ω). A long, thin or hot wire resists more. A short, thick wire resists less."
+      },
+      {
+       "h": "Ohm's law",
+       "t": "Voltage equals current times resistance. You can rearrange it to I = V / R or R = V / I.",
+       "f": "V = I × R"
+      },
+      {
+       "h": "Worked example",
+       "t": "A 12 V battery is connected across a 4 Ω resistor. The current is I = 12 / 4 = 3 A. If the resistor doubles to 8 Ω, the current halves to 1.5 A."
+      },
+      {
+       "h": "Resistance of a wire",
+       "t": "ρ (rho) depends on the material, L is the length and A is the cross-section area. Double the length and the resistance doubles. Double the area and it halves.",
+       "f": "R = ρ × L / A"
+      }
+     ],
+     "quiz": [
+      {
+       "q": "A 9 V battery drives current through 3 Ω. The current is...",
+       "a": "3 A",
+       "w": [
+        "27 A",
+        "0.33 A"
+       ]
+      },
+      {
+       "q": "A resistor has 2 A flowing and 10 V across it. Its resistance is...",
+       "a": "5 Ω",
+       "w": [
+        "20 Ω",
+        "0.2 Ω"
+       ]
+      },
+      {
+       "q": "The voltage stays the same and the resistance doubles. The current...",
+       "a": "Halves",
+       "w": [
+        "Doubles",
+        "Stays the same"
+       ]
+      },
+      {
+       "q": "A wire is made twice as long, same material and thickness. Its resistance...",
+       "a": "Doubles",
+       "w": [
+        "Halves",
+        "Stays the same"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Series and parallel",
+     "blocks": [
+      {
+       "h": "Series",
+       "t": "Components in one line. The same current flows through all of them, and the battery voltage is shared between them. The total resistance adds up.",
+       "f": "R = R₁ + R₂ + R₃"
+      },
+      {
+       "h": "Parallel",
+       "t": "Components on separate branches. Each branch gets the full voltage, and the currents add up. The total resistance is smaller than the smallest branch.",
+       "f": "1/R = 1/R₁ + 1/R₂ + ..."
+      },
+      {
+       "h": "Examples",
+       "t": "Series: 2 Ω + 4 Ω = 6 Ω. Parallel: two 6 Ω resistors give 1/R = 1/6 + 1/6 = 2/6, so R = 3 Ω."
+      },
+      {
+       "h": "At home",
+       "t": "Sockets at home are wired in parallel, so each device gets the full mains voltage and switching one off does not stop the others. In a series string of old lights, one broken bulb breaks the whole loop."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "In a series circuit, what is the same at every component?",
+       "a": "The current",
+       "w": [
+        "The voltage",
+        "The resistance"
+       ]
+      },
+      {
+       "q": "Resistors of 3 Ω and 5 Ω are in series. The total is...",
+       "a": "8 Ω",
+       "w": [
+        "15 Ω",
+        "1.9 Ω"
+       ]
+      },
+      {
+       "q": "Two 10 Ω resistors are in parallel. The total is...",
+       "a": "5 Ω",
+       "w": [
+        "20 Ω",
+        "10 Ω"
+       ]
+      },
+      {
+       "q": "Why are home sockets wired in parallel?",
+       "a": "Each device gets full voltage and works on its own",
+       "w": [
+        "It makes the current the same in every device",
+        "It makes the wires cheaper"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Kirchhoff's laws",
+     "blocks": [
+      {
+       "h": "Two simple rules",
+       "t": "Gustav Kirchhoff found two rules that work for any circuit. They simply say that charge and energy are conserved."
+      },
+      {
+       "h": "The junction rule",
+       "t": "At any junction, the current flowing in equals the current flowing out. Charge cannot pile up. If 5 A arrives and 2 A leaves along one branch, then 3 A leaves along the other.",
+       "f": "I in = I out"
+      },
+      {
+       "h": "The loop rule",
+       "t": "Going once around any closed loop, the voltage gained from batteries equals the voltage dropped across resistors. With a 12 V battery and two resistors in series, V₁ + V₂ = 12 V.",
+       "f": "Σ V = 0 around a loop"
+      },
+      {
+       "h": "Using them",
+       "t": "A 12 V battery drives a 2 Ω and a 4 Ω resistor in series. Total R = 6 Ω, so I = 12 / 6 = 2 A. The drops are 2 × 2 = 4 V and 2 × 4 = 8 V. And 4 + 8 = 12 V."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "At a junction 7 A flows in and 4 A flows out on one wire. How much flows out on the other?",
+       "a": "3 A",
+       "w": [
+        "11 A",
+        "4 A"
+       ]
+      },
+      {
+       "q": "Which quantity does the junction rule conserve?",
+       "a": "Charge",
+       "w": [
+        "Resistance",
+        "Voltage"
+       ]
+      },
+      {
+       "q": "A 10 V battery drives two resistors in series. One has 4 V across it. The other has...",
+       "a": "6 V",
+       "w": [
+        "4 V",
+        "14 V"
+       ]
+      },
+      {
+       "q": "A 12 V battery drives 2 Ω and 4 Ω in series. The current is...",
+       "a": "2 A",
+       "w": [
+        "6 A",
+        "0.5 A"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Power and energy",
+     "blocks": [
+      {
+       "h": "Power",
+       "t": "Power is how fast energy is used. Its unit is the watt (W), which is one joule per second. Using Ohm's law, you can also write it in two other ways.",
+       "f": "P = V × I = I² × R = V² / R"
+      },
+      {
+       "h": "Example",
+       "t": "A kettle on 230 V that draws 10 A has a power of 230 × 10 = 2,300 W, which is 2.3 kW."
+      },
+      {
+       "h": "Energy",
+       "t": "Energy equals power times time. It is in joules when power is in watts and time in seconds. Electricity bills use the kilowatt-hour (kWh), which is 1 kW used for 1 hour.",
+       "f": "E = P × t"
+      },
+      {
+       "h": "Cost",
+       "t": "A 2 kW heater running for 3 hours uses 6 kWh. If electricity costs RM 0.40 per kWh (check your own bill), the cost is 6 × 0.40 = RM 2.40."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "A 12 V device draws 2 A. Its power is...",
+       "a": "24 W",
+       "w": [
+        "6 W",
+        "14 W"
+       ]
+      },
+      {
+       "q": "A 100 W bulb runs for 10 hours. The energy used is...",
+       "a": "1 kWh",
+       "w": [
+        "10 kWh",
+        "0.1 kWh"
+       ]
+      },
+      {
+       "q": "At RM 0.40 per kWh, a 2 kW heater runs for 3 hours. The cost is...",
+       "a": "RM 2.40",
+       "w": [
+        "RM 0.80",
+        "RM 6.00"
+       ]
+      },
+      {
+       "q": "What is the unit of power?",
+       "a": "The watt",
+       "w": [
+        "The joule",
+        "The ampere"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "AC, DC and safety",
+     "blocks": [
+      {
+       "h": "DC and AC",
+       "t": "Direct current (DC) flows one way, like from a battery. Alternating current (AC) keeps reversing. Mains power is AC. In Malaysia it is about 230 to 240 volts at a frequency of 50 hertz, meaning 50 full cycles every second."
+      },
+      {
+       "h": "Why AC?",
+       "t": "AC voltage can be raised or lowered easily with a transformer. Power stations send it at very high voltage to lose little energy, then step it down for homes."
+      },
+      {
+       "h": "Fuses and earth",
+       "t": "A fuse holds a thin wire that melts when the current is too high, cutting the circuit. The earth wire gives leaking current an easy path to the ground, so a faulty metal case does not stay live."
+      },
+      {
+       "h": "Staying safe",
+       "t": "It is the current through your body that harms you. Wet skin has lower resistance, so the same voltage pushes more current. Keep water away from live electrics, do not overload sockets, and switch off the supply before fixing anything."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "Which kind of current does a battery supply?",
+       "a": "Direct current (DC)",
+       "w": [
+        "Alternating current (AC)",
+        "Neither"
+       ]
+      },
+      {
+       "q": "What does a fuse do?",
+       "a": "It melts and breaks the circuit if the current is too high",
+       "w": [
+        "It increases the voltage",
+        "It stores charge"
+       ]
+      },
+      {
+       "q": "What is the mains frequency in Malaysia?",
+       "a": "50 Hz",
+       "w": [
+        "60 Hz",
+        "5 Hz"
+       ]
+      },
+      {
+       "q": "Why is wet skin more dangerous?",
+       "a": "Lower resistance lets more current flow",
+       "w": [
+        "It creates extra voltage",
+        "It is a better insulator"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "magnetism",
+   "title": "Magnetism",
+   "tag": "Physics",
+   "level": "Basic to Intermediate",
+   "summary": "Poles and fields, how current makes magnets, motors, generators and transformers.",
+   "lessons": [
+    {
+     "title": "Magnets and poles",
+     "blocks": [
+      {
+       "h": "Poles",
+       "t": "Every magnet has a north pole and a south pole. Like poles repel and unlike poles attract. If you cut a magnet in half you get two smaller magnets, each with both poles. A pole never exists alone."
+      },
+      {
+       "h": "Magnetic materials",
+       "t": "Iron, nickel and cobalt are strongly attracted to magnets. Copper, aluminium, plastic and wood are not. A piece of iron can be turned into a magnet by lining up tiny groups of atoms called domains."
+      },
+      {
+       "h": "Domains",
+       "t": "In unmagnetised iron the domains point every which way and cancel out. Stroking with a magnet lines them up. Heating or hammering the magnet scrambles them again, so it loses strength."
+      },
+      {
+       "h": "The compass",
+       "t": "A compass needle is a small magnet. Its north end points to the Earth's geographic north, because Earth acts like a giant magnet with a magnetic south pole near there."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "Two north poles are brought together. They...",
+       "a": "Repel",
+       "w": [
+        "Attract",
+        "Do nothing"
+       ]
+      },
+      {
+       "q": "Which metal is strongly attracted to a magnet?",
+       "a": "Iron",
+       "w": [
+        "Copper",
+        "Aluminium"
+       ]
+      },
+      {
+       "q": "You cut a bar magnet in half. What do you get?",
+       "a": "Two magnets, each with a north and a south pole",
+       "w": [
+        "One north piece and one south piece",
+        "Two pieces with no magnetism"
+       ]
+      },
+      {
+       "q": "What can weaken a magnet?",
+       "a": "Heating or hammering it",
+       "w": [
+        "Putting it in water",
+        "Keeping it in a drawer"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Magnetic fields",
+     "blocks": [
+      {
+       "h": "The field",
+       "t": "A magnet affects the space around it. This region is its magnetic field. It is strongest near the poles."
+      },
+      {
+       "h": "Field lines",
+       "t": "We draw lines that leave the north pole and enter the south pole. Lines close together mean a strong field. The line shows the direction a compass north would point."
+      },
+      {
+       "h": "Field strength",
+       "t": "Field strength is called B. Its unit is the tesla (T). A fridge magnet is about 0.005 T, the Earth's field is about 0.00005 T, and an MRI scanner is about 1.5 to 3 T.",
+       "f": "B is measured in tesla (T)"
+      },
+      {
+       "h": "Earth as a magnet",
+       "t": "Moving liquid metal in Earth's core makes a magnetic field. It shields us from much of the Sun's charged particles, and where those particles reach the poles they make auroras."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "Magnetic field lines point from...",
+       "a": "The north pole to the south pole",
+       "w": [
+        "The south pole to the north pole",
+        "East to west"
+       ]
+      },
+      {
+       "q": "Where is a magnet's field strongest?",
+       "a": "Near its poles",
+       "w": [
+        "Far away from it",
+        "In the middle of the room"
+       ]
+      },
+      {
+       "q": "What is the unit of magnetic field strength?",
+       "a": "The tesla",
+       "w": [
+        "The henry",
+        "The ampere"
+       ]
+      },
+      {
+       "q": "Field lines drawn close together mean...",
+       "a": "A strong field",
+       "w": [
+        "A weak field",
+        "No field"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Electromagnetism",
+     "blocks": [
+      {
+       "h": "Oersted's discovery",
+       "t": "In 1820 Hans Christian Oersted noticed a compass needle move near a wire carrying current. An electric current makes a magnetic field."
+      },
+      {
+       "h": "Right-hand grip rule",
+       "t": "Point your right thumb along the current. Your curled fingers show the direction of the field circling the wire."
+      },
+      {
+       "h": "Coils and solenoids",
+       "t": "Winding the wire into a coil adds the fields of all the loops together. A long coil, called a solenoid, has a field like a bar magnet."
+      },
+      {
+       "h": "Electromagnets",
+       "t": "Put an iron core inside the coil and the field becomes much stronger. Strength rises with more turns, more current and an iron core. Unlike a normal magnet you can switch it off by cutting the current. Cranes, doorbells and MRI scanners use them."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "Who discovered that an electric current makes a magnetic field?",
+       "a": "Hans Oersted",
+       "w": [
+        "Isaac Newton",
+        "Thomas Edison"
+       ]
+      },
+      {
+       "q": "How can you make an electromagnet stronger?",
+       "a": "More turns, more current and an iron core",
+       "w": [
+        "Use less current",
+        "Take out the coil"
+       ]
+      },
+      {
+       "q": "Around a straight wire carrying current, the field lines are...",
+       "a": "Circles around the wire",
+       "w": [
+        "Straight lines along the wire",
+        "Pointing away from the wire"
+       ]
+      },
+      {
+       "q": "What is a big advantage of an electromagnet?",
+       "a": "It can be switched on and off",
+       "w": [
+        "It never needs power",
+        "It is stronger than every other magnet"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Force on a current and motors",
+     "blocks": [
+      {
+       "h": "A push on a wire",
+       "t": "A wire carrying current in a magnetic field feels a sideways force. The force is largest when the wire is at right angles to the field, and zero when it is parallel to it."
+      },
+      {
+       "h": "The formula",
+       "t": "F is the force in newtons, B the field in tesla, I the current in amperes and L the length of wire in the field in metres. Example: B = 0.5 T, I = 4 A, L = 0.2 m gives F = 0.5 × 4 × 0.2 = 0.4 N.",
+       "f": "F = B × I × L"
+      },
+      {
+       "h": "Fleming's left-hand rule",
+       "t": "Hold your left thumb, first finger and second finger at right angles. First finger = Field, second finger = Current, thumb = Thrust, the direction of the force."
+      },
+      {
+       "h": "The electric motor",
+       "t": "A coil in a field is pushed up on one side and down on the other, so it turns. A commutator reverses the current every half turn so the coil keeps spinning the same way. Fans, drills and electric cars work like this."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "B = 2 T, I = 3 A, L = 0.5 m, all at right angles. The force is...",
+       "a": "3 N",
+       "w": [
+        "12 N",
+        "0.75 N"
+       ]
+      },
+      {
+       "q": "In Fleming's left-hand rule, the thumb shows...",
+       "a": "The force (thrust)",
+       "w": [
+        "The magnetic field",
+        "The current"
+       ]
+      },
+      {
+       "q": "What does the commutator in a motor do?",
+       "a": "Reverses the current every half turn",
+       "w": [
+        "Makes the field stronger",
+        "Stores energy"
+       ]
+      },
+      {
+       "q": "The force on a wire is greatest when the wire is...",
+       "a": "At right angles to the field",
+       "w": [
+        "Parallel to the field",
+        "Far from the magnet"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Electromagnetic induction",
+     "blocks": [
+      {
+       "h": "Faraday's discovery",
+       "t": "In 1831 Michael Faraday moved a magnet in and out of a coil and found a voltage in the coil with no battery. This is electromagnetic induction."
+      },
+      {
+       "h": "The rule",
+       "t": "A voltage (EMF) appears when the magnetic flux through a coil changes. N is the number of turns, ΔΦ is the change in flux, and Δt is the time it takes. Faster change or more turns gives a bigger voltage.",
+       "f": "EMF = −N × ΔΦ / Δt"
+      },
+      {
+       "h": "Lenz's law",
+       "t": "The induced current flows in the direction that opposes the change causing it. That is the minus sign. It is conservation of energy: you must do work to push the magnet in."
+      },
+      {
+       "h": "Generators",
+       "t": "A generator spins a coil in a magnetic field. The changing flux makes an alternating voltage. Power stations turn the coils with steam, falling water or wind."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "What makes a voltage in a coil?",
+       "a": "A changing magnetic field through it",
+       "w": [
+        "A magnet resting still next to it",
+        "A cold coil"
+       ]
+      },
+      {
+       "q": "A magnet is moved in and out of a coil faster. The voltage...",
+       "a": "Gets bigger",
+       "w": [
+        "Gets smaller",
+        "Stays the same"
+       ]
+      },
+      {
+       "q": "Who discovered electromagnetic induction in 1831?",
+       "a": "Michael Faraday",
+       "w": [
+        "Hans Oersted",
+        "James Watt"
+       ]
+      },
+      {
+       "q": "A generator changes which energy into electrical energy?",
+       "a": "Movement (kinetic) energy",
+       "w": [
+        "Chemical energy from a battery",
+        "Sound energy"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Transformers",
+     "blocks": [
+      {
+       "h": "Two coils on a core",
+       "t": "A transformer has a primary coil and a secondary coil wound on an iron core. AC in the primary makes a changing field in the core, which induces an AC voltage in the secondary. It does not work with steady DC."
+      },
+      {
+       "h": "The turns ratio",
+       "t": "The voltage ratio equals the turns ratio. Example: 100 turns on the primary at 230 V and 10 turns on the secondary gives Vs = 230 × 10 / 100 = 23 V. That is a step-down transformer.",
+       "f": "Vs / Vp = Ns / Np"
+      },
+      {
+       "h": "Power is conserved",
+       "t": "For an ideal transformer the power in equals the power out. Step the voltage up and the current falls by the same factor. Real transformers lose a few percent as heat.",
+       "f": "Vp × Ip = Vs × Is"
+      },
+      {
+       "h": "Power lines",
+       "t": "Power lost in a cable is I² × R. High voltage means low current for the same power, so far less is lost as heat. Substations step the voltage down near towns."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "A transformer has 200 primary turns and 50 secondary turns. The input is 100 V. The output is...",
+       "a": "25 V",
+       "w": [
+        "400 V",
+        "50 V"
+       ]
+      },
+      {
+       "q": "Does a transformer work with a steady DC supply?",
+       "a": "No, the current has to keep changing",
+       "w": [
+        "Yes, better than with AC",
+        "Only at high power"
+       ]
+      },
+      {
+       "q": "Why are long-distance power lines run at very high voltage?",
+       "a": "Lower current means much less energy lost as heat",
+       "w": [
+        "It makes the current larger",
+        "It slows the electricity down"
+       ]
+      },
+      {
+       "q": "A step-up transformer has more turns in the...",
+       "a": "Secondary coil",
+       "w": [
+        "Primary coil",
+        "Iron core only"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bonding",
+   "title": "Chemical bonding",
+   "tag": "Chemistry",
+   "level": "Basic",
+   "summary": "Why atoms join together: ionic, covalent and metallic bonds, shapes of molecules and why materials behave the way they do.",
+   "lessons": [
+    {
+     "title": "Atoms and electrons",
+     "blocks": [
+      {
+       "h": "Shells",
+       "t": "Electrons sit in layers around the nucleus called shells. The first shell holds up to 2 electrons and the second up to 8. The third also holds 8 for the first 20 elements."
+      },
+      {
+       "h": "Valence electrons",
+       "t": "The electrons in the outer shell are the valence electrons. They decide how an atom bonds. Sodium has 1, chlorine has 7 and neon has 8, which is a full shell."
+      },
+      {
+       "h": "Full shells are stable",
+       "t": "Noble gases like helium, neon and argon have full outer shells and barely react. Other atoms bond to reach a full outer shell, often 8 electrons. This is the octet rule."
+      },
+      {
+       "h": "Three ways to bond",
+       "t": "Atoms can reach a full shell by giving or taking electrons (ionic), by sharing electrons (covalent), or by pooling them (metallic)."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "How many electrons fit in the first shell?",
+       "a": "2",
+       "w": [
+        "8",
+        "18"
+       ]
+      },
+      {
+       "q": "Chlorine has 7 outer electrons. How many more does it need for a full shell?",
+       "a": "1",
+       "w": [
+        "7",
+        "8"
+       ]
+      },
+      {
+       "q": "Why are noble gases so unreactive?",
+       "a": "Their outer shells are already full",
+       "w": [
+        "They have no electrons",
+        "They are too heavy"
+       ]
+      },
+      {
+       "q": "Which of these is not a main type of chemical bond?",
+       "a": "Magnetic",
+       "w": [
+        "Ionic",
+        "Metallic"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ionic bonding",
+     "blocks": [
+      {
+       "h": "Transfer",
+       "t": "A metal atom gives electrons to a non-metal atom. Sodium (1 outer electron) gives it to chlorine (7 outer electrons). Sodium becomes Na⁺ and chlorine becomes Cl⁻."
+      },
+      {
+       "h": "Ions attract",
+       "t": "Charged atoms are called ions. Positive and negative ions attract each other strongly. Many ions pack into a regular lattice, like sodium chloride (table salt), NaCl."
+      },
+      {
+       "h": "Properties",
+       "t": "Ionic compounds have high melting points because the attractions are strong. They are hard but brittle. They do not conduct as solids, but they do when melted or dissolved, because the ions can then move."
+      },
+      {
+       "h": "Charges and formulas",
+       "t": "Group 1 metals form 1+ ions, group 2 form 2+, group 17 non-metals form 1−, and group 16 form 2−. Magnesium oxide has Mg²⁺ and O²⁻, so the formula is MgO."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "In ionic bonding, electrons are...",
+       "a": "Transferred from one atom to another",
+       "w": [
+        "Shared equally",
+        "Lost to the air"
+       ]
+      },
+      {
+       "q": "What charge does a sodium ion have?",
+       "a": "1+",
+       "w": [
+        "1−",
+        "2+"
+       ]
+      },
+      {
+       "q": "Why does melted salt conduct electricity?",
+       "a": "Its ions can move",
+       "w": [
+        "It contains free atoms",
+        "It becomes a metal"
+       ]
+      },
+      {
+       "q": "What is the formula of magnesium oxide?",
+       "a": "MgO",
+       "w": [
+        "Mg₂O",
+        "MgO₂"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Covalent bonding",
+     "blocks": [
+      {
+       "h": "Sharing",
+       "t": "Non-metal atoms share pairs of electrons. Each shared pair is one covalent bond. In water, oxygen shares one pair with each of two hydrogen atoms: H₂O."
+      },
+      {
+       "h": "Single, double, triple",
+       "t": "One shared pair is a single bond, two pairs a double bond and three pairs a triple bond. Oxygen gas O₂ has a double bond. Nitrogen gas N₂ has a triple bond, which makes it very stable."
+      },
+      {
+       "h": "Small molecules",
+       "t": "In small covalent molecules like water, carbon dioxide and methane, the bonds inside each molecule are strong but the forces between molecules are weak. So they melt and boil easily and do not conduct electricity."
+      },
+      {
+       "h": "Giant covalent",
+       "t": "Some covalent substances are huge networks. In diamond every carbon atom bonds to four others, so it is very hard with a very high melting point. In graphite the atoms form layers that slide, and free electrons let it conduct."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "In covalent bonding, atoms...",
+       "a": "Share pairs of electrons",
+       "w": [
+        "Give electrons away",
+        "Lose protons"
+       ]
+      },
+      {
+       "q": "How many shared electron pairs are in a double bond?",
+       "a": "2",
+       "w": [
+        "1",
+        "3"
+       ]
+      },
+      {
+       "q": "Why do small molecules melt at lower temperatures than salt?",
+       "a": "The forces between molecules are much weaker than ionic bonds",
+       "w": [
+        "Their atoms are bigger",
+        "They are all gases"
+       ]
+      },
+      {
+       "q": "Which form of carbon is very hard?",
+       "a": "Diamond",
+       "w": [
+        "Graphite",
+        "Soot"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Metallic bonding",
+     "blocks": [
+      {
+       "h": "A sea of electrons",
+       "t": "In a metal, atoms release their outer electrons. The atoms become positive ions in a regular pattern, surrounded by a sea of free electrons. The attraction between the ions and the sea is the metallic bond."
+      },
+      {
+       "h": "Properties",
+       "t": "Free electrons carry electric current and heat, so metals conduct well. Layers of ions can slide over each other, so metals can be hammered into shape (malleable) and drawn into wire (ductile)."
+      },
+      {
+       "h": "Strength",
+       "t": "More outer electrons and smaller ions give a stronger bond. Magnesium melts at a higher temperature than sodium. Most metals have high melting points."
+      },
+      {
+       "h": "Alloys",
+       "t": "An alloy mixes metals. The different sized atoms disturb the layers so they slide less. Steel, which is iron with a little carbon, is harder than pure iron. Brass is copper and zinc."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "What holds a metal together?",
+       "a": "Attraction between positive ions and a sea of free electrons",
+       "w": [
+        "Shared pairs of electrons between two atoms",
+        "Electrons moved from a metal to a non-metal"
+       ]
+      },
+      {
+       "q": "Why do metals conduct electricity?",
+       "a": "Free electrons can move through them",
+       "w": [
+        "They are all magnetic",
+        "They contain no electrons"
+       ]
+      },
+      {
+       "q": "Why can metals be hammered into shape?",
+       "a": "Layers of ions can slide over one another",
+       "w": [
+        "Their bonds are very weak",
+        "They are full of gaps"
+       ]
+      },
+      {
+       "q": "What is steel?",
+       "a": "An alloy of iron with a little carbon",
+       "w": [
+        "Pure iron",
+        "A compound of iron and oxygen"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Shape and polarity",
+     "blocks": [
+      {
+       "h": "Electronegativity",
+       "t": "Electronegativity is how strongly an atom pulls on shared electrons. In H–Cl, chlorine pulls harder, so the electrons sit closer to chlorine. The bond is polar: slightly negative at Cl and slightly positive at H."
+      },
+      {
+       "h": "Shapes",
+       "t": "Electron pairs repel and spread out. Carbon dioxide (O=C=O) is linear at 180°. Water is bent at about 104.5° because of two lone pairs. Methane (CH₄) is tetrahedral at 109.5°."
+      },
+      {
+       "h": "Polar molecules",
+       "t": "A molecule is polar if its bond polarities do not cancel out. Water is polar. CO₂ has polar bonds but it is linear and symmetrical, so they cancel and the molecule is non-polar overall."
+      },
+      {
+       "h": "Forces between molecules",
+       "t": "Polar molecules attract each other more. Water molecules form hydrogen bonds, where a hydrogen attached to oxygen is attracted to a lone pair on another molecule. That is why water, a small molecule, boils as high as 100 °C."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "What does electronegativity measure?",
+       "a": "How strongly an atom attracts shared electrons",
+       "w": [
+        "How many protons an atom has",
+        "How heavy an atom is"
+       ]
+      },
+      {
+       "q": "What is the shape of a water molecule?",
+       "a": "Bent",
+       "w": [
+        "Linear",
+        "Tetrahedral"
+       ]
+      },
+      {
+       "q": "CO₂ has polar bonds, yet the molecule is non-polar. Why?",
+       "a": "Its linear shape makes the polarities cancel",
+       "w": [
+        "It has no bonds",
+        "Oxygen is non-polar"
+       ]
+      },
+      {
+       "q": "What gives water its unusually high boiling point?",
+       "a": "Hydrogen bonds between its molecules",
+       "w": [
+        "Dissolved salt",
+        "Its very large molecules"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "newton",
+   "title": "Newton's laws of motion",
+   "tag": "Physics",
+   "level": "Basic",
+   "summary": "Three laws that explain why things move, stop and push back. Short and practical, with the key formulas.",
+   "lessons": [
+    {
+     "title": "The first law: inertia",
+     "blocks": [
+      {
+       "h": "Inertia",
+       "t": "Newton's first law: an object keeps doing what it is doing, staying still or moving in a straight line at constant speed, unless an unbalanced force acts on it. This tendency is called inertia."
+      },
+      {
+       "h": "Balanced forces",
+       "t": "A book on a table does not move. Gravity pulls it down and the table pushes it up with the same size of force. The forces are balanced, so the net force is zero."
+      },
+      {
+       "h": "Why things stop",
+       "t": "On Earth, moving things slow down because of forces like friction and air resistance. In space, with almost no friction, an object keeps drifting at the same velocity."
+      },
+      {
+       "h": "Seat belts",
+       "t": "When a car stops suddenly, you keep moving forward because of your inertia. The seat belt gives the force that stops you. A bigger mass has more inertia."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "A hockey puck slides on smooth ice and slowly stops. What mainly slows it?",
+       "a": "Friction",
+       "w": [
+        "Its inertia",
+        "Gravity pulling it sideways"
+       ]
+      },
+      {
+       "q": "A book rests on a table. The net force on it is...",
+       "a": "Zero",
+       "w": [
+        "Equal to its weight",
+        "Upward"
+       ]
+      },
+      {
+       "q": "Which has the most inertia?",
+       "a": "A loaded truck",
+       "w": [
+        "A bicycle",
+        "A football"
+       ]
+      },
+      {
+       "q": "A spacecraft with its engines off in deep space will...",
+       "a": "Keep moving at constant velocity",
+       "w": [
+        "Slow down and stop",
+        "Speed up"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "The second law: F = ma",
+     "blocks": [
+      {
+       "h": "Force and acceleration",
+       "t": "The bigger the net force, the bigger the acceleration. The bigger the mass, the smaller the acceleration for the same force."
+      },
+      {
+       "h": "The formula",
+       "t": "F is the net force in newtons (N), m is the mass in kilograms and a is the acceleration in metres per second squared. One newton gives a 1 kg mass an acceleration of 1 m/s².",
+       "f": "F = m × a"
+      },
+      {
+       "h": "Worked examples",
+       "t": "A 1,200 kg car accelerating at 2 m/s² needs F = 1200 × 2 = 2,400 N. A 600 N push on a 60 kg skater gives a = F / m = 600 / 60 = 10 m/s²."
+      },
+      {
+       "h": "Weight",
+       "t": "Weight is the pull of gravity. On Earth g is about 9.8 m/s², so a 50 kg person weighs about 490 N. On the Moon g is about 1.6 m/s², so the mass is still 50 kg but the weight is about 80 N.",
+       "f": "W = m × g"
+      }
+     ],
+     "quiz": [
+      {
+       "q": "A 5 kg object has a net force of 20 N. Its acceleration is...",
+       "a": "4 m/s²",
+       "w": [
+        "100 m/s²",
+        "0.25 m/s²"
+       ]
+      },
+      {
+       "q": "A 2 kg ball accelerates at 3 m/s². The net force is...",
+       "a": "6 N",
+       "w": [
+        "1.5 N",
+        "5 N"
+       ]
+      },
+      {
+       "q": "The same force pushes a small box and a big box. Which accelerates more?",
+       "a": "The small box",
+       "w": [
+        "The big box",
+        "Both the same"
+       ]
+      },
+      {
+       "q": "A 10 kg mass on Earth weighs about...",
+       "a": "98 N",
+       "w": [
+        "10 N",
+        "1 N"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "The third law: action and reaction",
+     "blocks": [
+      {
+       "h": "Equal and opposite",
+       "t": "Whenever object A pushes on object B, object B pushes back on A with a force of the same size in the opposite direction."
+      },
+      {
+       "h": "Examples",
+       "t": "Push a wall and the wall pushes you back. A rocket pushes hot gas downward and the gas pushes the rocket upward. When you walk, your foot pushes the ground backward and the ground pushes you forward."
+      },
+      {
+       "h": "Different objects",
+       "t": "The two forces act on different objects, so they do not cancel each other. Forces of equal size can still cause different accelerations, because the masses differ (a = F / m)."
+      },
+      {
+       "h": "Putting it together",
+       "t": "To predict motion: pick ONE object, find all the forces on it, add them to get the net force, then use F = m × a."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "A rocket moves up because...",
+       "a": "Hot gas is pushed down and pushes the rocket up",
+       "w": [
+        "The air below it pushes it",
+        "Gravity weakens",
+        "The launch pad pulls it"
+       ]
+      },
+      {
+       "q": "You push a wall with 50 N. The wall pushes you with...",
+       "a": "50 N back",
+       "w": [
+        "0 N",
+        "100 N"
+       ]
+      },
+      {
+       "q": "Why do action and reaction forces not cancel?",
+       "a": "They act on different objects",
+       "w": [
+        "They are different sizes",
+        "They happen at different times"
+       ]
+      },
+      {
+       "q": "A small car and a big truck collide. The car's push on the truck is, compared with the truck's push on the car...",
+       "a": "Equal in size",
+       "w": [
+        "Smaller",
+        "Bigger"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
