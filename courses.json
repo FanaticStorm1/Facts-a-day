@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "courses": [
   {
    "id": "electricity",
@@ -13,20 +13,810 @@
      "blocks": [
       {
        "h": "Two kinds of charge",
-       "t": "Everything is made of atoms. An atom has a nucleus with positive protons, and negative electrons around it. Protons stay in the nucleus, but electrons can move from atom to atom. An object with extra electrons is negative. An object that lost electrons is positive."
+       "t": "Everything is made of atoms. An atom has a nucleus with positive protons, and negative electrons around it. Protons stay in the nucleus, but electrons can move from atom to atom. An object with extra electrons is negative. An object that lost electrons is positive. A normal atom has as many electrons as protons, so it is neutral.",
+       "y": "Why two kinds? Nobody knows a deeper reason. Experiments show that matter carries two kinds of charge, and we named them positive and negative. What we can say is that the two cancel exactly: one proton cancels one electron, which is why everyday objects are neutral.",
+       "fig": {
+        "w": 300,
+        "h": 160,
+        "cap": "An atom: a positive nucleus with negative electrons around it.",
+        "i": [
+         {
+          "k": "o",
+          "x": 150,
+          "y": 80,
+          "r": 16,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 14
+         },
+         {
+          "k": "o",
+          "x": 150,
+          "y": 80,
+          "r": 40,
+          "c": "dim",
+          "d": 1
+         },
+         {
+          "k": "o",
+          "x": 150,
+          "y": 80,
+          "r": 66,
+          "c": "dim",
+          "d": 1
+         },
+         {
+          "k": "o",
+          "x": 143.0540728933228,
+          "y": 119.39231012048832,
+          "r": 6,
+          "c": "neg",
+          "f": "neg",
+          "t": "−",
+          "s": 9
+         },
+         {
+          "k": "o",
+          "x": 156.9459271066772,
+          "y": 40.607689879511675,
+          "r": 6,
+          "c": "neg",
+          "f": "neg",
+          "t": "−",
+          "s": 9
+         },
+         {
+          "k": "o",
+          "x": 183.0,
+          "y": 137.15767664977295,
+          "r": 6,
+          "c": "neg",
+          "f": "neg",
+          "t": "−",
+          "s": 9
+         },
+         {
+          "k": "o",
+          "x": 84.0,
+          "y": 80.00000000000001,
+          "r": 6,
+          "c": "neg",
+          "f": "neg",
+          "t": "−",
+          "s": 9
+         },
+         {
+          "k": "o",
+          "x": 183.0,
+          "y": 22.842323350227055,
+          "r": 6,
+          "c": "neg",
+          "f": "neg",
+          "t": "−",
+          "s": 9
+         },
+         {
+          "k": "t",
+          "x": 8,
+          "y": 20,
+          "t": "nucleus (+)",
+          "c": "pos",
+          "a": "l"
+         },
+         {
+          "k": "l",
+          "x": 52,
+          "y": 24,
+          "x2": 138,
+          "y2": 70,
+          "c": "dim"
+         },
+         {
+          "k": "t",
+          "x": 292,
+          "y": 146,
+          "t": "electrons (−)",
+          "c": "neg",
+          "a": "r"
+         }
+        ]
+       }
       },
       {
        "h": "Like repels, unlike attracts",
-       "t": "Two positive charges push apart. Two negative charges push apart. A positive and a negative charge pull together. All of electricity starts from this one rule."
+       "t": "Two positive charges push apart. Two negative charges push apart. A positive and a negative charge pull together. All of electricity starts from this one rule.",
+       "y": "Why do like charges repel? The answer has two layers. First, how it works: every charge fills the space around it with an electric field. A positive charge's field points away from it, so another positive charge is pushed away and a negative one is pulled in. Second, why nature is built this way: that is the deepest rule we have. Coulomb measured it in the 1780s, and every experiment since agrees. The energy view helps too: pushing two like charges together takes work, and things settle to lower energy, so like charges move apart.",
+       "fig": {
+        "w": 320,
+        "h": 150,
+        "cap": "Arrows show the force on each charge.",
+        "i": [
+         {
+          "k": "o",
+          "x": 110,
+          "y": 28,
+          "r": 11,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 13
+         },
+         {
+          "k": "o",
+          "x": 190,
+          "y": 28,
+          "r": 11,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 13
+         },
+         {
+          "k": "a",
+          "x": 96,
+          "y": 28,
+          "x2": 56,
+          "y2": 28,
+          "c": "pos"
+         },
+         {
+          "k": "a",
+          "x": 204,
+          "y": 28,
+          "x2": 244,
+          "y2": 28,
+          "c": "pos"
+         },
+         {
+          "k": "t",
+          "x": 262,
+          "y": 28,
+          "t": "repel",
+          "c": "dim",
+          "s": 12,
+          "a": "l"
+         },
+         {
+          "k": "o",
+          "x": 110,
+          "y": 75,
+          "r": 11,
+          "c": "neg",
+          "f": "neg",
+          "t": "−",
+          "s": 13
+         },
+         {
+          "k": "o",
+          "x": 190,
+          "y": 75,
+          "r": 11,
+          "c": "neg",
+          "f": "neg",
+          "t": "−",
+          "s": 13
+         },
+         {
+          "k": "a",
+          "x": 96,
+          "y": 75,
+          "x2": 56,
+          "y2": 75,
+          "c": "neg"
+         },
+         {
+          "k": "a",
+          "x": 204,
+          "y": 75,
+          "x2": 244,
+          "y2": 75,
+          "c": "neg"
+         },
+         {
+          "k": "t",
+          "x": 262,
+          "y": 75,
+          "t": "repel",
+          "c": "dim",
+          "s": 12,
+          "a": "l"
+         },
+         {
+          "k": "o",
+          "x": 110,
+          "y": 122,
+          "r": 11,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 13
+         },
+         {
+          "k": "o",
+          "x": 190,
+          "y": 122,
+          "r": 11,
+          "c": "neg",
+          "f": "neg",
+          "t": "−",
+          "s": 13
+         },
+         {
+          "k": "a",
+          "x": 124,
+          "y": 122,
+          "x2": 146,
+          "y2": 122
+         },
+         {
+          "k": "a",
+          "x": 176,
+          "y": 122,
+          "x2": 154,
+          "y2": 122
+         },
+         {
+          "k": "t",
+          "x": 262,
+          "y": 122,
+          "t": "attract",
+          "c": "dim",
+          "s": 12,
+          "a": "l"
+         }
+        ]
+       }
+      },
+      {
+       "h": "Why a balloon sticks to a wall",
+       "t": "A charged balloon sticks to a wall that has no charge at all. The balloon's negative charge pushes the wall's electrons a tiny distance away, so the wall surface nearest the balloon becomes slightly positive. Opposite charges attract. The near side is closer than the far side, and closer charges pull harder, so the pull wins.",
+       "y": "Nothing new was added to the wall. Its charge only shifted a little. This is called polarisation, and it is why charged objects can pick up neutral bits of paper."
       },
       {
        "h": "Conductors and insulators",
-       "t": "In metals some electrons are free to move, so charge flows easily. These are conductors, like copper and aluminium. In rubber, plastic and glass the electrons are held tightly. These are insulators. Rubbing a balloon on hair moves electrons from one to the other, which is static electricity."
+       "t": "In metals some electrons are free to move, so charge flows easily. These are conductors, like copper and aluminium. In rubber, plastic and glass the electrons are held tightly. These are insulators. Rubbing a balloon on hair moves electrons from one to the other, which is static electricity.",
+       "y": "Why are electrons held tightly in an insulator? In rubber or glass every outer electron belongs to a chemical bond. It is shared between atoms, or handed to one, and pulled on by the nuclei around it. Freeing it costs a lot of energy, and ordinary voltages cannot pay that. In a metal the outer electrons are not tied to any one atom. They spread over the whole piece, so a very small push moves them.",
+       "fig": {
+        "w": 320,
+        "h": 150,
+        "cap": "In a metal some electrons roam free. In an insulator each stays near its atom.",
+        "i": [
+         {
+          "k": "t",
+          "x": 80,
+          "y": 14,
+          "t": "Metal: free electrons"
+         },
+         {
+          "k": "t",
+          "x": 240,
+          "y": 14,
+          "t": "Insulator: electrons held"
+         },
+         {
+          "k": "l",
+          "x": 160,
+          "y": 26,
+          "x2": 160,
+          "y2": 146,
+          "c": "dim",
+          "d": 1
+         },
+         {
+          "k": "o",
+          "x": 40,
+          "y": 50,
+          "r": 9,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 10
+         },
+         {
+          "k": "o",
+          "x": 40,
+          "y": 85,
+          "r": 9,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 10
+         },
+         {
+          "k": "o",
+          "x": 40,
+          "y": 120,
+          "r": 9,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 10
+         },
+         {
+          "k": "o",
+          "x": 80,
+          "y": 50,
+          "r": 9,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 10
+         },
+         {
+          "k": "o",
+          "x": 80,
+          "y": 85,
+          "r": 9,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 10
+         },
+         {
+          "k": "o",
+          "x": 80,
+          "y": 120,
+          "r": 9,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 10
+         },
+         {
+          "k": "o",
+          "x": 120,
+          "y": 50,
+          "r": 9,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 10
+         },
+         {
+          "k": "o",
+          "x": 120,
+          "y": 85,
+          "r": 9,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 10
+         },
+         {
+          "k": "o",
+          "x": 120,
+          "y": 120,
+          "r": 9,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 10
+         },
+         {
+          "k": "o",
+          "x": 60,
+          "y": 68,
+          "r": 4,
+          "c": "neg",
+          "f": "neg"
+         },
+         {
+          "k": "o",
+          "x": 100,
+          "y": 68,
+          "r": 4,
+          "c": "neg",
+          "f": "neg"
+         },
+         {
+          "k": "o",
+          "x": 60,
+          "y": 103,
+          "r": 4,
+          "c": "neg",
+          "f": "neg"
+         },
+         {
+          "k": "o",
+          "x": 100,
+          "y": 103,
+          "r": 4,
+          "c": "neg",
+          "f": "neg"
+         },
+         {
+          "k": "o",
+          "x": 140,
+          "y": 68,
+          "r": 4,
+          "c": "neg",
+          "f": "neg"
+         },
+         {
+          "k": "o",
+          "x": 20,
+          "y": 103,
+          "r": 4,
+          "c": "neg",
+          "f": "neg"
+         },
+         {
+          "k": "a",
+          "x": 66,
+          "y": 68,
+          "x2": 84,
+          "y2": 68,
+          "c": "neg"
+         },
+         {
+          "k": "a",
+          "x": 106,
+          "y": 103,
+          "x2": 124,
+          "y2": 103,
+          "c": "neg"
+         },
+         {
+          "k": "o",
+          "x": 200,
+          "y": 50,
+          "r": 9,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 10
+         },
+         {
+          "k": "o",
+          "x": 214,
+          "y": 50,
+          "r": 4,
+          "c": "neg",
+          "f": "neg"
+         },
+         {
+          "k": "o",
+          "x": 200,
+          "y": 50,
+          "r": 18,
+          "c": "dim",
+          "d": 1
+         },
+         {
+          "k": "o",
+          "x": 200,
+          "y": 85,
+          "r": 9,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 10
+         },
+         {
+          "k": "o",
+          "x": 214,
+          "y": 85,
+          "r": 4,
+          "c": "neg",
+          "f": "neg"
+         },
+         {
+          "k": "o",
+          "x": 200,
+          "y": 85,
+          "r": 18,
+          "c": "dim",
+          "d": 1
+         },
+         {
+          "k": "o",
+          "x": 200,
+          "y": 120,
+          "r": 9,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 10
+         },
+         {
+          "k": "o",
+          "x": 214,
+          "y": 120,
+          "r": 4,
+          "c": "neg",
+          "f": "neg"
+         },
+         {
+          "k": "o",
+          "x": 200,
+          "y": 120,
+          "r": 18,
+          "c": "dim",
+          "d": 1
+         },
+         {
+          "k": "o",
+          "x": 240,
+          "y": 50,
+          "r": 9,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 10
+         },
+         {
+          "k": "o",
+          "x": 254,
+          "y": 50,
+          "r": 4,
+          "c": "neg",
+          "f": "neg"
+         },
+         {
+          "k": "o",
+          "x": 240,
+          "y": 50,
+          "r": 18,
+          "c": "dim",
+          "d": 1
+         },
+         {
+          "k": "o",
+          "x": 240,
+          "y": 85,
+          "r": 9,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 10
+         },
+         {
+          "k": "o",
+          "x": 254,
+          "y": 85,
+          "r": 4,
+          "c": "neg",
+          "f": "neg"
+         },
+         {
+          "k": "o",
+          "x": 240,
+          "y": 85,
+          "r": 18,
+          "c": "dim",
+          "d": 1
+         },
+         {
+          "k": "o",
+          "x": 240,
+          "y": 120,
+          "r": 9,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 10
+         },
+         {
+          "k": "o",
+          "x": 254,
+          "y": 120,
+          "r": 4,
+          "c": "neg",
+          "f": "neg"
+         },
+         {
+          "k": "o",
+          "x": 240,
+          "y": 120,
+          "r": 18,
+          "c": "dim",
+          "d": 1
+         },
+         {
+          "k": "o",
+          "x": 280,
+          "y": 50,
+          "r": 9,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 10
+         },
+         {
+          "k": "o",
+          "x": 294,
+          "y": 50,
+          "r": 4,
+          "c": "neg",
+          "f": "neg"
+         },
+         {
+          "k": "o",
+          "x": 280,
+          "y": 50,
+          "r": 18,
+          "c": "dim",
+          "d": 1
+         },
+         {
+          "k": "o",
+          "x": 280,
+          "y": 85,
+          "r": 9,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 10
+         },
+         {
+          "k": "o",
+          "x": 294,
+          "y": 85,
+          "r": 4,
+          "c": "neg",
+          "f": "neg"
+         },
+         {
+          "k": "o",
+          "x": 280,
+          "y": 85,
+          "r": 18,
+          "c": "dim",
+          "d": 1
+         },
+         {
+          "k": "o",
+          "x": 280,
+          "y": 120,
+          "r": 9,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 10
+         },
+         {
+          "k": "o",
+          "x": 294,
+          "y": 120,
+          "r": 4,
+          "c": "neg",
+          "f": "neg"
+         },
+         {
+          "k": "o",
+          "x": 280,
+          "y": 120,
+          "r": 18,
+          "c": "dim",
+          "d": 1
+         }
+        ]
+       },
+       "go": {
+        "c": "bonding",
+        "l": 3,
+        "n": "Why metals have a sea of free electrons"
+       }
+      },
+      {
+       "h": "The energy gap, a deeper look",
+       "t": "Electrons in a solid can only have certain energies, grouped into bands. To carry current an electron needs an empty energy level close to the one it is in. In a metal the top band is only part full, so empty levels are right there. In an insulator the top band is completely full and the next empty band is far above it. That distance is the gap. A normal voltage cannot lift an electron across it.",
+       "y": "Silicon sits in between. Its gap is small, so a little heat or a pinch of other atoms (doping) lets some electrons cross. That control is how transistors and computer chips work.",
+       "fig": {
+        "w": 340,
+        "h": 150,
+        "cap": "Metal: an empty level is right next to the electrons. Insulator: a big gap to the next empty band.",
+        "i": [
+         {
+          "k": "t",
+          "x": 80,
+          "y": 12,
+          "t": "Metal",
+          "s": 12
+         },
+         {
+          "k": "t",
+          "x": 235,
+          "y": 12,
+          "t": "Insulator",
+          "s": 12
+         },
+         {
+          "k": "r",
+          "x": 40,
+          "y": 25,
+          "w": 80,
+          "h": 110,
+          "c": "dim"
+         },
+         {
+          "k": "r",
+          "x": 40,
+          "y": 80,
+          "w": 80,
+          "h": 55,
+          "c": "neg",
+          "f": "neg"
+         },
+         {
+          "k": "t",
+          "x": 80,
+          "y": 107,
+          "t": "electrons"
+         },
+         {
+          "k": "t",
+          "x": 80,
+          "y": 52,
+          "t": "empty levels",
+          "c": "dim",
+          "s": 10
+         },
+         {
+          "k": "r",
+          "x": 195,
+          "y": 22,
+          "w": 80,
+          "h": 30,
+          "c": "dim"
+         },
+         {
+          "k": "t",
+          "x": 235,
+          "y": 37,
+          "t": "empty band",
+          "c": "dim",
+          "s": 10
+         },
+         {
+          "k": "r",
+          "x": 195,
+          "y": 95,
+          "w": 80,
+          "h": 40,
+          "c": "neg",
+          "f": "neg"
+         },
+         {
+          "k": "t",
+          "x": 235,
+          "y": 115,
+          "t": "full band",
+          "s": 10
+         },
+         {
+          "k": "a",
+          "x": 290,
+          "y": 92,
+          "x2": 290,
+          "y2": 56,
+          "c": "warn"
+         },
+         {
+          "k": "a",
+          "x": 290,
+          "y": 56,
+          "x2": 290,
+          "y2": 92,
+          "c": "warn"
+         },
+         {
+          "k": "t",
+          "x": 298,
+          "y": 74,
+          "t": "gap",
+          "c": "warn",
+          "a": "l"
+         }
+        ]
+       }
       },
       {
        "h": "Measuring charge",
        "t": "Charge is measured in coulombs (C). One electron carries a very small charge, so one coulomb is about 6 billion billion electrons.",
-       "f": "e = 1.6 × 10⁻¹⁹ C"
+       "f": "e = 1.6 × 10⁻¹⁹ C",
+       "y": "Why does rubbing make charge? It does not create any. Rubbing moves electrons from the material that holds them more loosely to the one that holds them more tightly. Total charge stays the same. It has never been seen to be created or destroyed."
       }
      ],
      "quiz": [
@@ -61,6 +851,30 @@
         "The ampere",
         "The volt"
        ]
+      },
+      {
+       "q": "Why does a charged balloon stick to a neutral wall?",
+       "a": "It makes the near side of the wall the opposite charge, and that side pulls",
+       "w": [
+        "The wall has a hidden magnet",
+        "The wall always carries a large charge"
+       ]
+      },
+      {
+       "q": "Why can electrons not move easily in an insulator?",
+       "a": "They are held in bonds and freeing them takes a lot of energy",
+       "w": [
+        "Insulators contain no electrons",
+        "Insulators contain no atoms"
+       ]
+      },
+      {
+       "q": "Why do two negative charges push apart?",
+       "a": "Each sits in the other's field, which pushes a negative charge away from it",
+       "w": [
+        "They run out of electrons",
+        "The air between them pushes"
+       ]
       }
      ]
     },
@@ -69,7 +883,8 @@
      "blocks": [
       {
        "h": "Force between charges",
-       "t": "Charges push or pull on each other. The size of the force depends on how big the charges are and how far apart they are."
+       "t": "Charges push or pull on each other. The size of the force depends on how big the charges are and how far apart they are.",
+       "y": "Why does the field idea matter? Instead of 'charge A pulls on charge B from far away', we say A creates a field in the space around it, and B reacts to the field where B is. It gives the same answers and works for moving charges too."
       },
       {
        "h": "The formula",
@@ -77,13 +892,488 @@
        "f": "F = k × q₁ × q₂ / r²"
       },
       {
+       "h": "Worked example",
+       "t": "Two charges of 1 microcoulomb (1 × 10⁻⁶ C) are 0.1 m apart. F = 9 × 10⁹ × 10⁻⁶ × 10⁻⁶ / 0.1² = 0.9 N. That is roughly the weight of a 90 gram object, from two tiny charges. A whole coulomb is enormous, which is why we usually meet microcoulombs.",
+       "y": "If both charges have the same sign, F is a push. If the signs differ, it is a pull. The formula gives the size, and the signs give the direction."
+      },
+      {
        "h": "The inverse square",
-       "t": "Double the distance and the force becomes four times smaller, because 1 / 2² = 1/4. Double one charge and the force doubles. Gravity follows the same pattern of distance."
+       "t": "Double the distance and the force becomes four times smaller, because 1 / 2² = 1/4. Double one charge and the force doubles.",
+       "y": "Why r squared, not r? Picture the field lines leaving a charge. They spread out over the surface of a sphere, and a sphere's area is 4πr². Twice as far means four times the area, so the same lines are four times thinner, and the force follows how crowded the lines are. It is r squared because we live in three dimensions.",
+       "fig": {
+        "w": 300,
+        "h": 160,
+        "cap": "Force against distance.",
+        "i": [
+         {
+          "k": "l",
+          "x": 40,
+          "y": 130,
+          "x2": 285,
+          "y2": 130,
+          "c": "dim"
+         },
+         {
+          "k": "l",
+          "x": 40,
+          "y": 130,
+          "x2": 40,
+          "y2": 15,
+          "c": "dim"
+         },
+         {
+          "k": "t",
+          "x": 34,
+          "y": 14,
+          "t": "F",
+          "s": 12,
+          "a": "r"
+         },
+         {
+          "k": "t",
+          "x": 285,
+          "y": 146,
+          "t": "distance r",
+          "c": "dim",
+          "s": 10,
+          "a": "r"
+         },
+         {
+          "k": "p",
+          "c": "acc",
+          "p": [
+           60.8,
+           33.0,
+           67.6,
+           54.0,
+           74.3,
+           68.9,
+           81.1,
+           79.8,
+           87.8,
+           88.0,
+           94.6,
+           94.4,
+           101.4,
+           99.4,
+           108.1,
+           103.4,
+           114.9,
+           106.7,
+           121.6,
+           109.4,
+           128.4,
+           111.7,
+           135.2,
+           113.6,
+           141.9,
+           115.2,
+           148.7,
+           116.6,
+           155.4,
+           117.8,
+           162.2,
+           118.9,
+           169.0,
+           119.8,
+           175.7,
+           120.6,
+           182.5,
+           121.3,
+           189.2,
+           121.9,
+           196.0,
+           122.5,
+           202.8,
+           123.0,
+           209.5,
+           123.5,
+           216.3,
+           123.9,
+           223.0,
+           124.3,
+           229.8,
+           124.6,
+           236.6,
+           124.9,
+           243.3,
+           125.2,
+           250.1,
+           125.5,
+           256.8,
+           125.7,
+           263.6,
+           126.0
+          ]
+         },
+         {
+          "k": "o",
+          "x": 60.8,
+          "y": 33,
+          "r": 3,
+          "c": "acc",
+          "f": "acc"
+         },
+         {
+          "k": "o",
+          "x": 112.8,
+          "y": 105.75,
+          "r": 3,
+          "c": "acc",
+          "f": "acc"
+         },
+         {
+          "k": "l",
+          "x": 112.8,
+          "y": 130,
+          "x2": 112.8,
+          "y2": 105.75,
+          "c": "dim",
+          "d": 1
+         },
+         {
+          "k": "l",
+          "x": 60.8,
+          "y": 130,
+          "x2": 60.8,
+          "y2": 33,
+          "c": "dim",
+          "d": 1
+         },
+         {
+          "k": "t",
+          "x": 61,
+          "y": 144,
+          "t": "r",
+          "c": "dim",
+          "s": 10
+         },
+         {
+          "k": "t",
+          "x": 113,
+          "y": 144,
+          "t": "2r",
+          "c": "dim",
+          "s": 10
+         },
+         {
+          "k": "t",
+          "x": 130,
+          "y": 88,
+          "t": "twice as far:",
+          "a": "l"
+         },
+         {
+          "k": "t",
+          "x": 130,
+          "y": 104,
+          "t": "a quarter of the force",
+          "c": "acc",
+          "a": "l"
+         }
+        ]
+       }
+      },
+      {
+       "h": "Why the lines spread",
+       "t": "This is the picture behind the inverse square law. The number of field lines stays the same, but they cover a bigger and bigger sphere.",
+       "fig": {
+        "w": 300,
+        "h": 170,
+        "cap": "Field lines spread over the surface of a sphere (area 4πr²).",
+        "i": [
+         {
+          "k": "o",
+          "x": 95,
+          "y": 85,
+          "r": 38,
+          "c": "dim",
+          "d": 1
+         },
+         {
+          "k": "o",
+          "x": 95,
+          "y": 85,
+          "r": 76,
+          "c": "dim",
+          "d": 1
+         },
+         {
+          "k": "o",
+          "x": 95,
+          "y": 85,
+          "r": 6,
+          "c": "pos",
+          "f": "pos"
+         },
+         {
+          "k": "a",
+          "x": 105.0,
+          "y": 85.0,
+          "x2": 175.0,
+          "y2": 85.0,
+          "c": "pos"
+         },
+         {
+          "k": "a",
+          "x": 102.07106781186548,
+          "y": 92.07106781186548,
+          "x2": 151.5685424949238,
+          "y2": 141.5685424949238,
+          "c": "pos"
+         },
+         {
+          "k": "a",
+          "x": 95.0,
+          "y": 95.0,
+          "x2": 95.0,
+          "y2": 165.0,
+          "c": "pos"
+         },
+         {
+          "k": "a",
+          "x": 87.92893218813452,
+          "y": 92.07106781186548,
+          "x2": 38.4314575050762,
+          "y2": 141.5685424949238,
+          "c": "pos"
+         },
+         {
+          "k": "a",
+          "x": 85.0,
+          "y": 85.0,
+          "x2": 15.0,
+          "y2": 85.00000000000001,
+          "c": "pos"
+         },
+         {
+          "k": "a",
+          "x": 87.92893218813452,
+          "y": 77.92893218813452,
+          "x2": 38.43145750507618,
+          "y2": 28.431457505076203,
+          "c": "pos"
+         },
+         {
+          "k": "a",
+          "x": 95.0,
+          "y": 75.0,
+          "x2": 94.99999999999999,
+          "y2": 5.0,
+          "c": "pos"
+         },
+         {
+          "k": "a",
+          "x": 102.07106781186548,
+          "y": 77.92893218813452,
+          "x2": 151.5685424949238,
+          "y2": 28.43145750507618,
+          "c": "pos"
+         },
+         {
+          "k": "t",
+          "x": 190,
+          "y": 60,
+          "t": "Twice the radius:",
+          "a": "l"
+         },
+         {
+          "k": "t",
+          "x": 190,
+          "y": 80,
+          "t": "area 4x bigger,",
+          "a": "l"
+         },
+         {
+          "k": "t",
+          "x": 190,
+          "y": 100,
+          "t": "lines 4x thinner.",
+          "c": "acc",
+          "a": "l"
+         }
+        ]
+       }
       },
       {
        "h": "Electric field",
        "t": "An electric field is the force a charge would feel at a point, per unit of charge. Its unit is newtons per coulomb (N/C).",
-       "f": "E = F / q"
+       "f": "E = F / q",
+       "y": "Why divide by q? So the field describes the space itself, not one particular charge placed in it. You can state the field at a point before putting anything there.",
+       "fig": {
+        "w": 320,
+        "h": 150,
+        "cap": "The field shows which way a positive test charge would be pushed.",
+        "i": [
+         {
+          "k": "o",
+          "x": 80,
+          "y": 75,
+          "r": 12,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 13
+         },
+         {
+          "k": "o",
+          "x": 240,
+          "y": 75,
+          "r": 12,
+          "c": "neg",
+          "f": "neg",
+          "t": "−",
+          "s": 13
+         },
+         {
+          "k": "t",
+          "x": 80,
+          "y": 14,
+          "t": "Field points away",
+          "c": "pos"
+         },
+         {
+          "k": "t",
+          "x": 240,
+          "y": 14,
+          "t": "Field points in",
+          "c": "neg"
+         },
+         {
+          "k": "a",
+          "x": 96.0,
+          "y": 75.0,
+          "x2": 135.0,
+          "y2": 75.0,
+          "c": "pos"
+         },
+         {
+          "k": "a",
+          "x": 295.0,
+          "y": 75.0,
+          "x2": 257.0,
+          "y2": 75.0,
+          "c": "neg"
+         },
+         {
+          "k": "a",
+          "x": 91.31370849898477,
+          "y": 86.31370849898477,
+          "x2": 118.89087296526012,
+          "y2": 113.89087296526012,
+          "c": "pos"
+         },
+         {
+          "k": "a",
+          "x": 278.8908729652601,
+          "y": 113.89087296526012,
+          "x2": 252.02081528017132,
+          "y2": 87.0208152801713,
+          "c": "neg"
+         },
+         {
+          "k": "a",
+          "x": 80.0,
+          "y": 91.0,
+          "x2": 80.0,
+          "y2": 130.0,
+          "c": "pos"
+         },
+         {
+          "k": "a",
+          "x": 240.0,
+          "y": 130.0,
+          "x2": 240.0,
+          "y2": 92.0,
+          "c": "neg"
+         },
+         {
+          "k": "a",
+          "x": 68.68629150101523,
+          "y": 86.31370849898477,
+          "x2": 41.10912703473989,
+          "y2": 113.89087296526012,
+          "c": "pos"
+         },
+         {
+          "k": "a",
+          "x": 201.10912703473988,
+          "y": 113.89087296526012,
+          "x2": 227.97918471982868,
+          "y2": 87.0208152801713,
+          "c": "neg"
+         },
+         {
+          "k": "a",
+          "x": 64.0,
+          "y": 75.0,
+          "x2": 25.0,
+          "y2": 75.0,
+          "c": "pos"
+         },
+         {
+          "k": "a",
+          "x": 185.0,
+          "y": 75.0,
+          "x2": 223.0,
+          "y2": 75.0,
+          "c": "neg"
+         },
+         {
+          "k": "a",
+          "x": 68.68629150101523,
+          "y": 63.68629150101524,
+          "x2": 41.10912703473988,
+          "y2": 36.10912703473989,
+          "c": "pos"
+         },
+         {
+          "k": "a",
+          "x": 201.10912703473988,
+          "y": 36.10912703473989,
+          "x2": 227.97918471982868,
+          "y2": 62.979184719828694,
+          "c": "neg"
+         },
+         {
+          "k": "a",
+          "x": 80.0,
+          "y": 59.0,
+          "x2": 79.99999999999999,
+          "y2": 20.0,
+          "c": "pos"
+         },
+         {
+          "k": "a",
+          "x": 240.0,
+          "y": 20.0,
+          "x2": 240.0,
+          "y2": 58.0,
+          "c": "neg"
+         },
+         {
+          "k": "a",
+          "x": 91.31370849898475,
+          "y": 63.68629150101523,
+          "x2": 118.8908729652601,
+          "y2": 36.10912703473988,
+          "c": "pos"
+         },
+         {
+          "k": "a",
+          "x": 278.8908729652601,
+          "y": 36.10912703473988,
+          "x2": 252.0208152801713,
+          "y2": 62.97918471982869,
+          "c": "neg"
+         }
+        ]
+       }
+      },
+      {
+       "h": "Electricity and gravity",
+       "t": "Gravity has the same inverse square pattern. But gravity only pulls, while electric force pushes or pulls. And the electric force between two protons is about 10³⁶ times stronger than their gravity.",
+       "y": "So why does gravity rule planets and stars? Large objects are almost perfectly neutral. The pluses and minuses cancel, so the electric forces cancel. Gravity never cancels, because there is only one kind of mass, and it adds up."
       }
      ],
      "quiz": [
@@ -118,6 +1408,30 @@
         "20 N/C",
         "0.2 N/C"
        ]
+      },
+      {
+       "q": "Why does the force fall as 1 / r²?",
+       "a": "The field lines spread over a sphere whose area grows as r²",
+       "w": [
+        "Charges get tired over distance",
+        "The air absorbs the force"
+       ]
+      },
+      {
+       "q": "Two charges of 1 µC are 0.1 m apart. The force is about...",
+       "a": "0.9 N",
+       "w": [
+        "9 N",
+        "0.09 N"
+       ]
+      },
+      {
+       "q": "Why does gravity beat electric force for planets?",
+       "a": "Planets are almost neutral so electric forces cancel",
+       "w": [
+        "Gravity is stronger than electric force",
+        "Electric force does not work in space"
+       ]
       }
      ]
     },
@@ -126,7 +1440,101 @@
      "blocks": [
       {
        "h": "Charge on the move",
-       "t": "Electric current is the flow of charge. In a wire, free electrons drift along. The more charge that passes a point each second, the bigger the current."
+       "t": "Electric current is the flow of charge. In a wire, free electrons drift along. The more charge that passes a point each second, the bigger the current.",
+       "y": "Why does a lamp light at once if the electrons drift so slowly (about a millimetre per second)? The push travels along the wire as an electric field, close to the speed of light. Every free electron in the wire starts to move at the same moment, like a tube packed with marbles where you push one in at one end and one pops out at the other end immediately.",
+       "fig": {
+        "w": 300,
+        "h": 135,
+        "cap": "Current is charge flow. Electrons drift opposite to the arrow we draw.",
+        "i": [
+         {
+          "k": "r",
+          "x": 20,
+          "y": 45,
+          "w": 260,
+          "h": 40,
+          "c": "dim"
+         },
+         {
+          "k": "a",
+          "x": 60,
+          "y": 24,
+          "x2": 240,
+          "y2": 24,
+          "c": "acc"
+         },
+         {
+          "k": "t",
+          "x": 150,
+          "y": 10,
+          "t": "conventional current I",
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 240,
+          "y": 112,
+          "x2": 60,
+          "y2": 112,
+          "c": "neg"
+         },
+         {
+          "k": "t",
+          "x": 150,
+          "y": 126,
+          "t": "electrons actually drift this way",
+          "c": "neg"
+         },
+         {
+          "k": "o",
+          "x": 45,
+          "y": 65,
+          "r": 5,
+          "c": "neg",
+          "f": "neg"
+         },
+         {
+          "k": "o",
+          "x": 90,
+          "y": 65,
+          "r": 5,
+          "c": "neg",
+          "f": "neg"
+         },
+         {
+          "k": "o",
+          "x": 135,
+          "y": 65,
+          "r": 5,
+          "c": "neg",
+          "f": "neg"
+         },
+         {
+          "k": "o",
+          "x": 180,
+          "y": 65,
+          "r": 5,
+          "c": "neg",
+          "f": "neg"
+         },
+         {
+          "k": "o",
+          "x": 225,
+          "y": 65,
+          "r": 5,
+          "c": "neg",
+          "f": "neg"
+         },
+         {
+          "k": "o",
+          "x": 265,
+          "y": 65,
+          "r": 5,
+          "c": "neg",
+          "f": "neg"
+         }
+        ]
+       }
       },
       {
        "h": "The formula",
@@ -135,11 +1543,141 @@
       },
       {
        "h": "Which way?",
-       "t": "By convention, current is drawn flowing from positive to negative. Electrons actually move the other way, from negative to positive. Both pictures give the same maths, so we use conventional current."
+       "t": "By convention, current is drawn flowing from positive to negative. Electrons actually move the other way, from negative to positive. Both pictures give the same maths, so we use conventional current.",
+       "y": "Why the backwards convention? Benjamin Franklin guessed in the 1700s that something positive flowed. Electrons were found 150 years later, but by then every book and circuit diagram used his direction. Changing it would help nobody."
       },
       {
        "h": "A complete loop",
-       "t": "Current only flows around a complete loop. A switch opens the loop and stops the current. An ammeter measures current and goes in line (in series) with the part you measure."
+       "t": "Current only flows around a complete loop. A switch opens the loop and stops the current. An ammeter measures current and goes in line (in series) with the part you measure.",
+       "y": "Why must it be a loop? If a wire simply ended, electrons would pile up at the end. Like charges repel, so the crowd pushes back and the flow stops within a tiny fraction of a second. In a loop the electrons keep circulating and nothing piles up.",
+       "fig": {
+        "w": 300,
+        "h": 165,
+        "cap": "A complete loop: the battery pushes, the bulb uses the energy.",
+        "i": [
+         {
+          "k": "l",
+          "x": 60,
+          "y": 40,
+          "x2": 240,
+          "y2": 40
+         },
+         {
+          "k": "l",
+          "x": 240,
+          "y": 40,
+          "x2": 240,
+          "y2": 71
+         },
+         {
+          "k": "l",
+          "x": 240,
+          "y": 99,
+          "x2": 240,
+          "y2": 130
+         },
+         {
+          "k": "l",
+          "x": 240,
+          "y": 130,
+          "x2": 60,
+          "y2": 130
+         },
+         {
+          "k": "l",
+          "x": 60,
+          "y": 130,
+          "x2": 60,
+          "y2": 96
+         },
+         {
+          "k": "l",
+          "x": 60,
+          "y": 76,
+          "x2": 60,
+          "y2": 40
+         },
+         {
+          "k": "l",
+          "x": 46,
+          "y": 76,
+          "x2": 74,
+          "y2": 76
+         },
+         {
+          "k": "l",
+          "x": 52,
+          "y": 96,
+          "x2": 68,
+          "y2": 96
+         },
+         {
+          "k": "t",
+          "x": 36,
+          "y": 76,
+          "t": "+",
+          "c": "pos",
+          "s": 13
+         },
+         {
+          "k": "t",
+          "x": 36,
+          "y": 98,
+          "t": "−",
+          "c": "neg",
+          "s": 13
+         },
+         {
+          "k": "o",
+          "x": 240,
+          "y": 85,
+          "r": 14
+         },
+         {
+          "k": "l",
+          "x": 230,
+          "y": 75,
+          "x2": 250,
+          "y2": 95
+         },
+         {
+          "k": "l",
+          "x": 250,
+          "y": 75,
+          "x2": 230,
+          "y2": 95
+         },
+         {
+          "k": "a",
+          "x": 110,
+          "y": 28,
+          "x2": 190,
+          "y2": 28,
+          "c": "acc"
+         },
+         {
+          "k": "t",
+          "x": 150,
+          "y": 14,
+          "t": "current",
+          "c": "acc"
+         },
+         {
+          "k": "t",
+          "x": 60,
+          "y": 152,
+          "t": "battery",
+          "c": "dim"
+         },
+         {
+          "k": "t",
+          "x": 240,
+          "y": 152,
+          "t": "bulb",
+          "c": "dim"
+         }
+        ]
+       }
       }
      ],
      "quiz": [
@@ -182,6 +1720,22 @@
         "Across the component",
         "It is not connected"
        ]
+      },
+      {
+       "q": "Why does a bulb light as soon as you press the switch, though electrons drift slowly?",
+       "a": "Every free electron in the wire starts moving at once",
+       "w": [
+        "One electron races round the loop at light speed",
+        "The battery sends a spark through the air"
+       ]
+      },
+      {
+       "q": "Why does current stop if a wire is cut?",
+       "a": "Electrons pile up at the break and their repulsion stops the flow",
+       "w": [
+        "The electrons run out",
+        "Electrons cannot touch air"
+       ]
       }
      ]
     },
@@ -190,7 +1744,8 @@
      "blocks": [
       {
        "h": "The push",
-       "t": "Voltage, also called potential difference, is the energy given to each coulomb of charge. A 1.5 V battery gives 1.5 joules to every coulomb that passes through it."
+       "t": "Voltage, also called potential difference, is the energy given to each coulomb of charge. A 1.5 V battery gives 1.5 joules to every coulomb that passes through it.",
+       "y": "Why energy per charge? The same battery can move one coulomb or a million. Dividing by the amount of charge gives one number that belongs to the battery (1.5 V), however many charges flow."
       },
       {
        "h": "The formula",
@@ -198,12 +1753,152 @@
        "f": "V = W / Q"
       },
       {
+       "h": "Where does voltage come from?",
+       "t": "Inside a battery a chemical reaction moves electrons onto one terminal (the − end) and leaves a shortage on the other (the + end). The separated charges attract each other, which stores energy, like a ball lifted up. Connect a wire and they flow, and the reaction keeps separating more. When the chemicals are used up, the battery is flat.",
+       "y": "A battery is not the only way. A generator makes voltage by moving a coil through a magnetic field.",
+       "fig": {
+        "w": 300,
+        "h": 165,
+        "cap": "A complete loop: the battery pushes, the bulb uses the energy.",
+        "i": [
+         {
+          "k": "l",
+          "x": 60,
+          "y": 40,
+          "x2": 240,
+          "y2": 40
+         },
+         {
+          "k": "l",
+          "x": 240,
+          "y": 40,
+          "x2": 240,
+          "y2": 71
+         },
+         {
+          "k": "l",
+          "x": 240,
+          "y": 99,
+          "x2": 240,
+          "y2": 130
+         },
+         {
+          "k": "l",
+          "x": 240,
+          "y": 130,
+          "x2": 60,
+          "y2": 130
+         },
+         {
+          "k": "l",
+          "x": 60,
+          "y": 130,
+          "x2": 60,
+          "y2": 96
+         },
+         {
+          "k": "l",
+          "x": 60,
+          "y": 76,
+          "x2": 60,
+          "y2": 40
+         },
+         {
+          "k": "l",
+          "x": 46,
+          "y": 76,
+          "x2": 74,
+          "y2": 76
+         },
+         {
+          "k": "l",
+          "x": 52,
+          "y": 96,
+          "x2": 68,
+          "y2": 96
+         },
+         {
+          "k": "t",
+          "x": 36,
+          "y": 76,
+          "t": "+",
+          "c": "pos",
+          "s": 13
+         },
+         {
+          "k": "t",
+          "x": 36,
+          "y": 98,
+          "t": "−",
+          "c": "neg",
+          "s": 13
+         },
+         {
+          "k": "o",
+          "x": 240,
+          "y": 85,
+          "r": 14
+         },
+         {
+          "k": "l",
+          "x": 230,
+          "y": 75,
+          "x2": 250,
+          "y2": 95
+         },
+         {
+          "k": "l",
+          "x": 250,
+          "y": 75,
+          "x2": 230,
+          "y2": 95
+         },
+         {
+          "k": "a",
+          "x": 110,
+          "y": 28,
+          "x2": 190,
+          "y2": 28,
+          "c": "acc"
+         },
+         {
+          "k": "t",
+          "x": 150,
+          "y": 14,
+          "t": "current",
+          "c": "acc"
+         },
+         {
+          "k": "t",
+          "x": 60,
+          "y": 152,
+          "t": "battery",
+          "c": "dim"
+         },
+         {
+          "k": "t",
+          "x": 240,
+          "y": 152,
+          "t": "bulb",
+          "c": "dim"
+         }
+        ]
+       },
+       "go": {
+        "c": "magnetism",
+        "l": 4,
+        "n": "How a moving magnet creates voltage"
+       }
+      },
+      {
        "h": "The water analogy",
-       "t": "Think of a water pump. Voltage is like the pressure, and current is like the flow. A bigger pressure pushes more flow through the same pipe."
+       "t": "Think of a water pump. Voltage is like the pressure, and current is like the flow. A bigger pressure pushes more flow through the same pipe. Another picture is height: water runs downhill only if there is a height difference.",
+       "y": "Why does current need a voltage difference? Without a difference there is no push, like water in a level pond. This is why a bird on a single power line is safe. Both feet are at the same voltage, so almost no current goes through it."
       },
       {
        "h": "Measuring voltage",
-       "t": "A voltmeter measures voltage and is connected across (in parallel with) the part you measure. Cells in series add their voltages: two 1.5 V cells make 3 V."
+       "t": "A voltmeter measures voltage and is connected across (in parallel with) the part you measure. Cells in series add their voltages: two 1.5 V cells make 3 V.",
+       "y": "Why across and not in line? Voltage is a difference between two points, so you must touch both ends of the part. Current is a flow past a point, so the meter must sit in the path."
       }
      ],
      "quiz": [
@@ -238,6 +1933,22 @@
         "1.5 V",
         "0.75 V"
        ]
+      },
+      {
+       "q": "What does a battery's voltage measure?",
+       "a": "The energy given to each coulomb",
+       "w": [
+        "How many electrons it holds",
+        "How fast the electrons move"
+       ]
+      },
+      {
+       "q": "Why is a bird on one power line not shocked?",
+       "a": "There is no voltage difference between its feet",
+       "w": [
+        "Feathers block any voltage",
+        "The line carries no current"
+       ]
       }
      ]
     },
@@ -246,12 +1957,317 @@
      "blocks": [
       {
        "h": "Resistance",
-       "t": "Resistance is how much a part opposes current. It is measured in ohms (Ω). A long, thin or hot wire resists more. A short, thick wire resists less."
+       "t": "Resistance is how much a part opposes current. It is measured in ohms (Ω). A long, thin or hot wire resists more. A short, thick wire resists less.",
+       "y": "Why do wires resist? The free electrons are pushed along by the field, but they keep bumping into the metal atoms, which vibrate. Each bump turns some energy into vibration, which is heat. A hot wire has atoms that vibrate harder, so more bumps and more resistance. A long wire has more atoms to bump into. A thin wire has fewer lanes.",
+       "fig": {
+        "w": 300,
+        "h": 162,
+        "cap": "Electron path through vibrating metal atoms.",
+        "i": [
+         {
+          "k": "o",
+          "x": 50,
+          "y": 40,
+          "r": 9,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 10
+         },
+         {
+          "k": "o",
+          "x": 50,
+          "y": 80,
+          "r": 9,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 10
+         },
+         {
+          "k": "o",
+          "x": 50,
+          "y": 120,
+          "r": 9,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 10
+         },
+         {
+          "k": "o",
+          "x": 110,
+          "y": 40,
+          "r": 9,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 10
+         },
+         {
+          "k": "o",
+          "x": 110,
+          "y": 80,
+          "r": 9,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 10
+         },
+         {
+          "k": "o",
+          "x": 110,
+          "y": 120,
+          "r": 9,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 10
+         },
+         {
+          "k": "o",
+          "x": 170,
+          "y": 40,
+          "r": 9,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 10
+         },
+         {
+          "k": "o",
+          "x": 170,
+          "y": 80,
+          "r": 9,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 10
+         },
+         {
+          "k": "o",
+          "x": 170,
+          "y": 120,
+          "r": 9,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 10
+         },
+         {
+          "k": "o",
+          "x": 230,
+          "y": 40,
+          "r": 9,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 10
+         },
+         {
+          "k": "o",
+          "x": 230,
+          "y": 80,
+          "r": 9,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 10
+         },
+         {
+          "k": "o",
+          "x": 230,
+          "y": 120,
+          "r": 9,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 10
+         },
+         {
+          "k": "p",
+          "c": "neg",
+          "p": [
+           8,
+           60,
+           40,
+           60,
+           50,
+           60,
+           80,
+           100,
+           110,
+           100,
+           140,
+           60,
+           170,
+           60,
+           200,
+           100,
+           230,
+           100,
+           250,
+           60,
+           290,
+           60
+          ]
+         },
+         {
+          "k": "a",
+          "x": 284,
+          "y": 60,
+          "x2": 292,
+          "y2": 60,
+          "c": "neg"
+         },
+         {
+          "k": "t",
+          "x": 150,
+          "y": 150,
+          "t": "Every bump turns energy into heat.",
+          "c": "dim"
+         }
+        ]
+       }
       },
       {
        "h": "Ohm's law",
        "t": "Voltage equals current times resistance. You can rearrange it to I = V / R or R = V / I.",
-       "f": "V = I × R"
+       "f": "V = I × R",
+       "y": "Why is current proportional to voltage? Between bumps a bigger push speeds an electron up more, and each bump resets it. Double the push and the average drift speed doubles, so the current doubles. It holds for metals at steady temperature. Some parts, like diodes and glowing bulb filaments, do not follow it.",
+       "fig": {
+        "w": 300,
+        "h": 135,
+        "cap": "Cover the one you want. Cover V: I × R. Cover I: V / R.",
+        "i": [
+         {
+          "k": "p",
+          "p": [
+           150,
+           12,
+           250,
+           125,
+           50,
+           125,
+           150,
+           12
+          ]
+         },
+         {
+          "k": "l",
+          "x": 95,
+          "y": 75,
+          "x2": 205,
+          "y2": 75
+         },
+         {
+          "k": "l",
+          "x": 150,
+          "y": 75,
+          "x2": 150,
+          "y2": 125
+         },
+         {
+          "k": "t",
+          "x": 150,
+          "y": 50,
+          "t": "V",
+          "c": "acc",
+          "s": 18
+         },
+         {
+          "k": "t",
+          "x": 100,
+          "y": 103,
+          "t": "I",
+          "c": "warn",
+          "s": 18
+         },
+         {
+          "k": "t",
+          "x": 200,
+          "y": 103,
+          "t": "R",
+          "c": "neg",
+          "s": 18
+         }
+        ]
+       }
+      },
+      {
+       "h": "Reading the graph",
+       "t": "Plot voltage against current for a resistor and you get a straight line. The slope is the resistance. A steeper line means a larger resistance, because you need more voltage for the same current.",
+       "fig": {
+        "w": 320,
+        "h": 160,
+        "cap": "For a resistor the graph is a straight line. A steeper line means more resistance.",
+        "i": [
+         {
+          "k": "l",
+          "x": 40,
+          "y": 135,
+          "x2": 285,
+          "y2": 135,
+          "c": "dim"
+         },
+         {
+          "k": "l",
+          "x": 40,
+          "y": 135,
+          "x2": 40,
+          "y2": 12,
+          "c": "dim"
+         },
+         {
+          "k": "t",
+          "x": 34,
+          "y": 12,
+          "t": "V",
+          "s": 12,
+          "a": "r"
+         },
+         {
+          "k": "t",
+          "x": 285,
+          "y": 150,
+          "t": "I",
+          "s": 12,
+          "a": "r"
+         },
+         {
+          "k": "a",
+          "x": 40,
+          "y": 135,
+          "x2": 240,
+          "y2": 35,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 40,
+          "y": 135,
+          "x2": 240,
+          "y2": 100,
+          "c": "warn"
+         },
+         {
+          "k": "t",
+          "x": 246,
+          "y": 35,
+          "t": "large R",
+          "c": "acc",
+          "a": "l"
+         },
+         {
+          "k": "t",
+          "x": 246,
+          "y": 100,
+          "t": "small R",
+          "c": "warn",
+          "a": "l"
+         }
+        ]
+       }
       },
       {
        "h": "Worked example",
@@ -295,6 +2311,22 @@
         "Halves",
         "Stays the same"
        ]
+      },
+      {
+       "q": "Why does a hot wire resist more?",
+       "a": "Its atoms vibrate harder and block the electrons more",
+       "w": [
+        "It gains more electrons",
+        "It becomes thicker"
+       ]
+      },
+      {
+       "q": "On a graph of V against I for a resistor, a steeper line means...",
+       "a": "A larger resistance",
+       "w": [
+        "A smaller resistance",
+        "A larger current for the same voltage"
+       ]
       }
      ]
     },
@@ -304,12 +2336,171 @@
       {
        "h": "Series",
        "t": "Components in one line. The same current flows through all of them, and the battery voltage is shared between them. The total resistance adds up.",
-       "f": "R = R₁ + R₂ + R₃"
+       "f": "R = R₁ + R₂ + R₃",
+       "y": "Why is the current the same everywhere in a series loop? There is nowhere else for the charge to go. If more arrived than left, charge would pile up and its repulsion would slow the new arrivals, so the flow evens out at once.",
+       "fig": {
+        "w": 330,
+        "h": 130,
+        "cap": "Series: one path. Parallel: separate branches, each with the full battery voltage.",
+        "i": [
+         {
+          "k": "t",
+          "x": 80,
+          "y": 14,
+          "t": "Series: same current"
+         },
+         {
+          "k": "t",
+          "x": 250,
+          "y": 14,
+          "t": "Parallel: same voltage"
+         },
+         {
+          "k": "l",
+          "x": 20,
+          "y": 50,
+          "x2": 140,
+          "y2": 50
+         },
+         {
+          "k": "l",
+          "x": 140,
+          "y": 50,
+          "x2": 140,
+          "y2": 110
+         },
+         {
+          "k": "l",
+          "x": 140,
+          "y": 110,
+          "x2": 20,
+          "y2": 110
+         },
+         {
+          "k": "l",
+          "x": 20,
+          "y": 50,
+          "x2": 20,
+          "y2": 76
+         },
+         {
+          "k": "l",
+          "x": 20,
+          "y": 84,
+          "x2": 20,
+          "y2": 110
+         },
+         {
+          "k": "r",
+          "x": 45,
+          "y": 42,
+          "w": 32,
+          "h": 16,
+          "c": "warn",
+          "t": "R1",
+          "s": 10
+         },
+         {
+          "k": "r",
+          "x": 88,
+          "y": 42,
+          "w": 32,
+          "h": 16,
+          "c": "warn",
+          "t": "R2",
+          "s": 10
+         },
+         {
+          "k": "l",
+          "x": 10,
+          "y": 76,
+          "x2": 30,
+          "y2": 76
+         },
+         {
+          "k": "l",
+          "x": 15,
+          "y": 84,
+          "x2": 25,
+          "y2": 84
+         },
+         {
+          "k": "l",
+          "x": 190,
+          "y": 50,
+          "x2": 300,
+          "y2": 50
+         },
+         {
+          "k": "l",
+          "x": 190,
+          "y": 110,
+          "x2": 300,
+          "y2": 110
+         },
+         {
+          "k": "l",
+          "x": 300,
+          "y": 50,
+          "x2": 300,
+          "y2": 110
+         },
+         {
+          "k": "l",
+          "x": 190,
+          "y": 50,
+          "x2": 190,
+          "y2": 76
+         },
+         {
+          "k": "l",
+          "x": 190,
+          "y": 84,
+          "x2": 190,
+          "y2": 110
+         },
+         {
+          "k": "r",
+          "x": 225,
+          "y": 42,
+          "w": 32,
+          "h": 16,
+          "c": "warn",
+          "t": "R1",
+          "s": 10
+         },
+         {
+          "k": "r",
+          "x": 225,
+          "y": 102,
+          "w": 32,
+          "h": 16,
+          "c": "warn",
+          "t": "R2",
+          "s": 10
+         },
+         {
+          "k": "l",
+          "x": 180,
+          "y": 76,
+          "x2": 200,
+          "y2": 76
+         },
+         {
+          "k": "l",
+          "x": 185,
+          "y": 84,
+          "x2": 195,
+          "y2": 84
+         }
+        ]
+       }
       },
       {
        "h": "Parallel",
        "t": "Components on separate branches. Each branch gets the full voltage, and the currents add up. The total resistance is smaller than the smallest branch.",
-       "f": "1/R = 1/R₁ + 1/R₂ + ..."
+       "f": "1/R = 1/R₁ + 1/R₂ + ...",
+       "y": "Why is the total smaller? Each extra branch is one more path for the current. More paths means more current for the same voltage, which is the same as less resistance. A new branch also never takes anything from the others, because each one is connected straight across the battery."
       },
       {
        "h": "Examples",
@@ -317,7 +2508,8 @@
       },
       {
        "h": "At home",
-       "t": "Sockets at home are wired in parallel, so each device gets the full mains voltage and switching one off does not stop the others. In a series string of old lights, one broken bulb breaks the whole loop."
+       "t": "Sockets at home are wired in parallel, so each device gets the full mains voltage and switching one off does not stop the others. In a series string of old lights, one broken bulb breaks the whole loop.",
+       "y": "Why do the others stay on in parallel? Each branch is its own loop to the supply. Cutting one loop leaves the others complete."
       }
      ],
      "quiz": [
@@ -352,6 +2544,14 @@
         "It makes the current the same in every device",
         "It makes the wires cheaper"
        ]
+      },
+      {
+       "q": "Why does adding a resistor in parallel lower the total resistance?",
+       "a": "It gives the current an extra path",
+       "w": [
+        "It removes the battery",
+        "It makes every resistor smaller"
+       ]
       }
      ]
     },
@@ -365,12 +2565,139 @@
       {
        "h": "The junction rule",
        "t": "At any junction, the current flowing in equals the current flowing out. Charge cannot pile up. If 5 A arrives and 2 A leaves along one branch, then 3 A leaves along the other.",
-       "f": "I in = I out"
+       "f": "I in = I out",
+       "y": "Why? A junction is just a point in a wire, not a store. If more came in than went out, it would charge up, and the repulsion of that charge would push back until in equals out, almost instantly.",
+       "fig": {
+        "w": 330,
+        "h": 150,
+        "cap": "5 A = 2 A + 3 A. Charge does not pile up.",
+        "i": [
+         {
+          "k": "o",
+          "x": 150,
+          "y": 75,
+          "r": 4,
+          "f": "fg"
+         },
+         {
+          "k": "a",
+          "x": 30,
+          "y": 75,
+          "x2": 144,
+          "y2": 75,
+          "c": "acc"
+         },
+         {
+          "k": "t",
+          "x": 60,
+          "y": 62,
+          "t": "5 A in",
+          "c": "acc",
+          "s": 12
+         },
+         {
+          "k": "a",
+          "x": 156,
+          "y": 75,
+          "x2": 255,
+          "y2": 35,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 156,
+          "y": 75,
+          "x2": 255,
+          "y2": 115,
+          "c": "acc"
+         },
+         {
+          "k": "t",
+          "x": 262,
+          "y": 35,
+          "t": "2 A out",
+          "c": "acc",
+          "s": 12,
+          "a": "l"
+         },
+         {
+          "k": "t",
+          "x": 262,
+          "y": 115,
+          "t": "3 A out",
+          "c": "acc",
+          "s": 12,
+          "a": "l"
+         }
+        ]
+       }
       },
       {
        "h": "The loop rule",
        "t": "Going once around any closed loop, the voltage gained from batteries equals the voltage dropped across resistors. With a 12 V battery and two resistors in series, V₁ + V₂ = 12 V.",
-       "f": "Σ V = 0 around a loop"
+       "f": "Σ V = 0 around a loop",
+       "y": "Why? Energy is conserved. A charge that goes round a loop comes back to where it started with the same energy it began with. Whatever the battery gave it, the resistors took away. It is like walking a loop over hills: the total climbing equals the total descending.",
+       "fig": {
+        "w": 270,
+        "h": 150,
+        "cap": "Voltage gained equals voltage used around the loop.",
+        "i": [
+         {
+          "k": "r",
+          "x": 40,
+          "y": 20,
+          "w": 60,
+          "h": 100,
+          "c": "acc",
+          "f": "acc",
+          "t": "12 V",
+          "s": 13
+         },
+         {
+          "k": "r",
+          "x": 170,
+          "y": 20,
+          "w": 60,
+          "h": 33,
+          "c": "neg",
+          "f": "neg",
+          "t": "4 V",
+          "s": 12
+         },
+         {
+          "k": "r",
+          "x": 170,
+          "y": 53,
+          "w": 60,
+          "h": 67,
+          "c": "warn",
+          "f": "warn",
+          "t": "8 V",
+          "s": 12
+         },
+         {
+          "k": "t",
+          "x": 70,
+          "y": 136,
+          "t": "battery gives",
+          "c": "dim"
+         },
+         {
+          "k": "t",
+          "x": 200,
+          "y": 136,
+          "t": "resistors use",
+          "c": "dim"
+         },
+         {
+          "k": "t",
+          "x": 135,
+          "y": 75,
+          "t": "=",
+          "s": 20
+         }
+        ]
+       }
       },
       {
        "h": "Using them",
@@ -409,6 +2736,14 @@
         "6 A",
         "0.5 A"
        ]
+      },
+      {
+       "q": "Why do the voltage gains and drops around a loop add to zero?",
+       "a": "Energy is conserved",
+       "w": [
+        "Charge is created at the battery",
+        "Resistors store voltage"
+       ]
       }
      ]
     },
@@ -418,11 +2753,22 @@
       {
        "h": "Power",
        "t": "Power is how fast energy is used. Its unit is the watt (W), which is one joule per second. Using Ohm's law, you can also write it in two other ways.",
-       "f": "P = V × I = I² × R = V² / R"
+       "f": "P = V × I = I² × R = V² / R",
+       "y": "Why P = V × I? Voltage is joules per coulomb. Current is coulombs per second. Multiply them and the coulombs cancel, leaving joules per second, which is watts."
       },
       {
        "h": "Example",
        "t": "A kettle on 230 V that draws 10 A has a power of 230 × 10 = 2,300 W, which is 2.3 kW."
+      },
+      {
+       "h": "Why wires get hot",
+       "t": "Heat in a wire is the energy lost in the electron bumps from the resistance lesson. Since P = I² × R, doubling the current makes four times the heat.",
+       "y": "This is why thin wires carrying big currents can start fires, and why fuses exist. It is also why power lines use very high voltage. The same power P = V × I needs only a small current if V is large. 100 times the voltage means 1/100 of the current and 1/10,000 of the heat lost.",
+       "go": {
+        "c": "magnetism",
+        "l": 5,
+        "n": "How transformers raise and lower the voltage"
+       }
       },
       {
        "h": "Energy",
@@ -466,6 +2812,22 @@
         "The joule",
         "The ampere"
        ]
+      },
+      {
+       "q": "The current in a wire doubles. The heat lost in it becomes...",
+       "a": "Four times bigger",
+       "w": [
+        "Twice as big",
+        "The same"
+       ]
+      },
+      {
+       "q": "Why do power lines use very high voltage?",
+       "a": "The same power needs less current, so less heat is lost",
+       "w": [
+        "High voltage is cheaper to make",
+        "It makes electrons move faster"
+       ]
       }
      ]
     },
@@ -474,19 +2836,280 @@
      "blocks": [
       {
        "h": "DC and AC",
-       "t": "Direct current (DC) flows one way, like from a battery. Alternating current (AC) keeps reversing. Mains power is AC. In Malaysia it is about 230 to 240 volts at a frequency of 50 hertz, meaning 50 full cycles every second."
+       "t": "Direct current (DC) flows one way, like from a battery. Alternating current (AC) keeps reversing. Mains power is AC. In Malaysia it is about 230 volts at a frequency of 50 hertz, meaning 50 full cycles every second.",
+       "y": "Why is mains AC? A generator is a coil spinning in a magnetic field. As each side of the coil goes up and then down through the field, the voltage naturally reverses. AC is what a spinning generator gives for free.",
+       "fig": {
+        "w": 300,
+        "h": 155,
+        "cap": "Voltage against time.",
+        "i": [
+         {
+          "k": "t",
+          "x": 20,
+          "y": 10,
+          "t": "DC: constant",
+          "c": "acc",
+          "a": "l"
+         },
+         {
+          "k": "l",
+          "x": 20,
+          "y": 25,
+          "x2": 285,
+          "y2": 25,
+          "c": "acc"
+         },
+         {
+          "k": "l",
+          "x": 20,
+          "y": 118,
+          "x2": 285,
+          "y2": 118,
+          "c": "dim"
+         },
+         {
+          "k": "t",
+          "x": 20,
+          "y": 78,
+          "t": "AC: keeps reversing",
+          "c": "warn",
+          "a": "l"
+         },
+         {
+          "k": "p",
+          "c": "warn",
+          "p": [
+           20.0,
+           118.0,
+           22.6,
+           114.2,
+           25.3,
+           110.5,
+           27.9,
+           107.0,
+           30.6,
+           103.5,
+           33.2,
+           100.4,
+           35.9,
+           97.5,
+           38.5,
+           94.9,
+           41.2,
+           92.7,
+           43.8,
+           90.9,
+           46.5,
+           89.5,
+           49.1,
+           88.5,
+           51.8,
+           88.1,
+           54.4,
+           88.1,
+           57.1,
+           88.5,
+           59.8,
+           89.5,
+           62.4,
+           90.9,
+           65.0,
+           92.7,
+           67.7,
+           94.9,
+           70.3,
+           97.5,
+           73.0,
+           100.4,
+           75.7,
+           103.5,
+           78.3,
+           107.0,
+           80.9,
+           110.5,
+           83.6,
+           114.2,
+           86.2,
+           118.0,
+           88.9,
+           121.8,
+           91.5,
+           125.5,
+           94.2,
+           129.0,
+           96.8,
+           132.5,
+           99.5,
+           135.6,
+           102.1,
+           138.5,
+           104.8,
+           141.1,
+           107.5,
+           143.3,
+           110.1,
+           145.1,
+           112.8,
+           146.5,
+           115.4,
+           147.5,
+           118.0,
+           147.9,
+           120.7,
+           147.9,
+           123.3,
+           147.5,
+           126.0,
+           146.5,
+           128.6,
+           145.1,
+           131.3,
+           143.3,
+           133.9,
+           141.1,
+           136.6,
+           138.5,
+           139.2,
+           135.6,
+           141.9,
+           132.5,
+           144.6,
+           129.0,
+           147.2,
+           125.5,
+           149.8,
+           121.8,
+           152.5,
+           118.0,
+           155.2,
+           114.2,
+           157.8,
+           110.5,
+           160.4,
+           107.0,
+           163.1,
+           103.5,
+           165.8,
+           100.4,
+           168.4,
+           97.5,
+           171.0,
+           94.9,
+           173.7,
+           92.7,
+           176.3,
+           90.9,
+           179.0,
+           89.5,
+           181.7,
+           88.5,
+           184.3,
+           88.1,
+           186.9,
+           88.1,
+           189.6,
+           88.5,
+           192.2,
+           89.5,
+           194.9,
+           90.9,
+           197.5,
+           92.7,
+           200.2,
+           94.9,
+           202.8,
+           97.5,
+           205.5,
+           100.4,
+           208.2,
+           103.5,
+           210.8,
+           107.0,
+           213.4,
+           110.5,
+           216.1,
+           114.2,
+           218.8,
+           118.0,
+           221.4,
+           121.8,
+           224.0,
+           125.5,
+           226.7,
+           129.0,
+           229.3,
+           132.5,
+           232.0,
+           135.6,
+           234.7,
+           138.5,
+           237.3,
+           141.1,
+           239.9,
+           143.3,
+           242.6,
+           145.1,
+           245.2,
+           146.5,
+           247.9,
+           147.5,
+           250.5,
+           147.9,
+           253.2,
+           147.9,
+           255.8,
+           147.5,
+           258.5,
+           146.5,
+           261.1,
+           145.1,
+           263.8,
+           143.3,
+           266.4,
+           141.1,
+           269.1,
+           138.5,
+           271.8,
+           135.6,
+           274.4,
+           132.5,
+           277.1,
+           129.0,
+           279.7,
+           125.5,
+           282.3,
+           121.8,
+           285.0,
+           118.0
+          ]
+         }
+        ]
+       },
+       "go": {
+        "c": "magnetism",
+        "l": 4,
+        "n": "How a generator makes AC"
+       }
       },
       {
        "h": "Why AC?",
-       "t": "AC voltage can be raised or lowered easily with a transformer. Power stations send it at very high voltage to lose little energy, then step it down for homes."
+       "t": "AC voltage can be raised or lowered easily with a transformer. Power stations send it at very high voltage to lose little energy, then step it down for homes.",
+       "y": "Why do transformers need AC? The second coil only gets a voltage when the magnetic field through it is changing. AC keeps the field changing all the time. With DC the field is steady, so apart from the moment of switching on, nothing is produced.",
+       "go": {
+        "c": "magnetism",
+        "l": 5,
+        "n": "How a transformer works"
+       }
       },
       {
        "h": "Fuses and earth",
-       "t": "A fuse holds a thin wire that melts when the current is too high, cutting the circuit. The earth wire gives leaking current an easy path to the ground, so a faulty metal case does not stay live."
+       "t": "A fuse holds a thin wire that melts when the current is too high, cutting the circuit. The earth wire gives leaking current an easy path to the ground, so a faulty metal case does not stay live.",
+       "y": "Why does the fuse wire melt first? It is the thinnest part, so it has the most resistance and heats the most (P = I²R). A fuse is a planned weak spot that gives way before the cables do."
       },
       {
        "h": "Staying safe",
-       "t": "It is the current through your body that harms you. Wet skin has lower resistance, so the same voltage pushes more current. Keep water away from live electrics, do not overload sockets, and switch off the supply before fixing anything."
+       "t": "It is the current through your body that harms you. Wet skin has lower resistance, so the same voltage pushes more current. Keep water away from live electrics, do not overload sockets, and switch off the supply before fixing anything.",
+       "y": "Very roughly, dry skin might be 100,000 Ω and wet skin 1,000 Ω. At 230 V that is I = 230 / 100,000 = 2.3 mA (barely felt) against 230 / 1,000 = 230 mA (can be deadly). Real body resistance varies a lot, so treat these as an illustration, not a safe limit."
       }
      ],
      "quiz": [
@@ -520,6 +3143,22 @@
        "w": [
         "It creates extra voltage",
         "It is a better insulator"
+       ]
+      },
+      {
+       "q": "Why do transformers need AC?",
+       "a": "They need a changing magnetic field",
+       "w": [
+        "They need a steady current",
+        "They only work with batteries"
+       ]
+      },
+      {
+       "q": "Very roughly, 230 V across 1,000 Ω of wet skin gives a current of...",
+       "a": "0.23 A",
+       "w": [
+        "23 A",
+        "2.3 mA"
        ]
       }
      ]
@@ -597,7 +3236,611 @@
       },
       {
        "h": "Field lines",
-       "t": "We draw lines that leave the north pole and enter the south pole. Lines close together mean a strong field. The line shows the direction a compass north would point."
+       "t": "We draw lines that leave the north pole and enter the south pole. Lines close together mean a strong field. The line shows the direction a compass north would point.",
+       "fig": {
+        "w": 320,
+        "h": 160,
+        "cap": "Field lines leave the north pole and enter the south pole. They never cross.",
+        "i": [
+         {
+          "k": "p",
+          "c": "dim",
+          "p": [
+           215.0,
+           80.0,
+           214.8,
+           77.8,
+           214.3,
+           75.6,
+           213.5,
+           73.5,
+           212.3,
+           71.3,
+           210.8,
+           69.3,
+           209.0,
+           67.3,
+           206.9,
+           65.4,
+           204.5,
+           63.5,
+           201.8,
+           61.8,
+           198.9,
+           60.2,
+           195.7,
+           58.7,
+           192.3,
+           57.3,
+           188.7,
+           56.1,
+           185.0,
+           55.1,
+           181.0,
+           54.1,
+           177.0,
+           53.4,
+           172.8,
+           52.8,
+           168.6,
+           52.3,
+           164.3,
+           52.1,
+           160.0,
+           52.0,
+           155.7,
+           52.1,
+           151.4,
+           52.3,
+           147.2,
+           52.8,
+           143.0,
+           53.4,
+           139.0,
+           54.1,
+           135.0,
+           55.1,
+           131.3,
+           56.1,
+           127.7,
+           57.3,
+           124.3,
+           58.7,
+           121.1,
+           60.2,
+           118.2,
+           61.8,
+           115.5,
+           63.5,
+           113.1,
+           65.4,
+           111.0,
+           67.3,
+           109.2,
+           69.3,
+           107.7,
+           71.3,
+           106.5,
+           73.5,
+           105.7,
+           75.6,
+           105.2,
+           77.8,
+           105.0,
+           80.0
+          ]
+         },
+         {
+          "k": "a",
+          "x": 172.8394950120748,
+          "y": 52.77364222886506,
+          "x2": 164.31525026503147,
+          "y2": 52.08631465547242,
+          "c": "dim"
+         },
+         {
+          "k": "p",
+          "c": "dim",
+          "p": [
+           215.0,
+           80.0,
+           214.8,
+           82.2,
+           214.3,
+           84.4,
+           213.5,
+           86.5,
+           212.3,
+           88.7,
+           210.8,
+           90.7,
+           209.0,
+           92.7,
+           206.9,
+           94.6,
+           204.5,
+           96.5,
+           201.8,
+           98.2,
+           198.9,
+           99.8,
+           195.7,
+           101.3,
+           192.3,
+           102.7,
+           188.7,
+           103.9,
+           185.0,
+           104.9,
+           181.0,
+           105.9,
+           177.0,
+           106.6,
+           172.8,
+           107.2,
+           168.6,
+           107.7,
+           164.3,
+           107.9,
+           160.0,
+           108.0,
+           155.7,
+           107.9,
+           151.4,
+           107.7,
+           147.2,
+           107.2,
+           143.0,
+           106.6,
+           139.0,
+           105.9,
+           135.0,
+           104.9,
+           131.3,
+           103.9,
+           127.7,
+           102.7,
+           124.3,
+           101.3,
+           121.1,
+           99.8,
+           118.2,
+           98.2,
+           115.5,
+           96.5,
+           113.1,
+           94.6,
+           111.0,
+           92.7,
+           109.2,
+           90.7,
+           107.7,
+           88.7,
+           106.5,
+           86.5,
+           105.7,
+           84.4,
+           105.2,
+           82.2,
+           105.0,
+           80.0
+          ]
+         },
+         {
+          "k": "a",
+          "x": 172.8394950120748,
+          "y": 107.22635777113494,
+          "x2": 164.31525026503147,
+          "y2": 107.91368534452758,
+          "c": "dim"
+         },
+         {
+          "k": "p",
+          "c": "dim",
+          "p": [
+           245.0,
+           80.0,
+           244.7,
+           76.1,
+           244.0,
+           72.2,
+           242.7,
+           68.3,
+           240.8,
+           64.5,
+           238.5,
+           60.9,
+           235.7,
+           57.3,
+           232.5,
+           53.9,
+           228.8,
+           50.6,
+           224.6,
+           47.5,
+           220.1,
+           44.6,
+           215.2,
+           42.0,
+           210.0,
+           39.5,
+           204.4,
+           37.4,
+           198.6,
+           35.4,
+           192.5,
+           33.8,
+           186.3,
+           32.4,
+           179.8,
+           31.4,
+           173.3,
+           30.6,
+           166.7,
+           30.2,
+           160.0,
+           30.0,
+           153.3,
+           30.2,
+           146.7,
+           30.6,
+           140.2,
+           31.4,
+           133.7,
+           32.4,
+           127.5,
+           33.8,
+           121.4,
+           35.4,
+           115.6,
+           37.4,
+           110.0,
+           39.5,
+           104.8,
+           42.0,
+           99.9,
+           44.6,
+           95.4,
+           47.5,
+           91.2,
+           50.6,
+           87.5,
+           53.9,
+           84.3,
+           57.3,
+           81.5,
+           60.9,
+           79.2,
+           64.5,
+           77.3,
+           68.3,
+           76.0,
+           72.2,
+           75.3,
+           76.1,
+           75.0,
+           80.0
+          ]
+         },
+         {
+          "k": "a",
+          "x": 179.84285592775197,
+          "y": 31.38150398011617,
+          "x2": 166.66902313686683,
+          "y2": 30.1541333133436,
+          "c": "dim"
+         },
+         {
+          "k": "p",
+          "c": "dim",
+          "p": [
+           245.0,
+           80.0,
+           244.7,
+           83.9,
+           244.0,
+           87.8,
+           242.7,
+           91.7,
+           240.8,
+           95.5,
+           238.5,
+           99.1,
+           235.7,
+           102.7,
+           232.5,
+           106.1,
+           228.8,
+           109.4,
+           224.6,
+           112.5,
+           220.1,
+           115.4,
+           215.2,
+           118.0,
+           210.0,
+           120.5,
+           204.4,
+           122.6,
+           198.6,
+           124.6,
+           192.5,
+           126.2,
+           186.3,
+           127.6,
+           179.8,
+           128.6,
+           173.3,
+           129.4,
+           166.7,
+           129.8,
+           160.0,
+           130.0,
+           153.3,
+           129.8,
+           146.7,
+           129.4,
+           140.2,
+           128.6,
+           133.7,
+           127.6,
+           127.5,
+           126.2,
+           121.4,
+           124.6,
+           115.6,
+           122.6,
+           110.0,
+           120.5,
+           104.8,
+           118.0,
+           99.9,
+           115.4,
+           95.4,
+           112.5,
+           91.2,
+           109.4,
+           87.5,
+           106.1,
+           84.3,
+           102.7,
+           81.5,
+           99.1,
+           79.2,
+           95.5,
+           77.3,
+           91.7,
+           76.0,
+           87.8,
+           75.3,
+           83.9,
+           75.0,
+           80.0
+          ]
+         },
+         {
+          "k": "a",
+          "x": 179.84285592775197,
+          "y": 128.61849601988382,
+          "x2": 166.66902313686683,
+          "y2": 129.8458666866564,
+          "c": "dim"
+         },
+         {
+          "k": "p",
+          "c": "dim",
+          "p": [
+           275.0,
+           80.0,
+           274.6,
+           74.4,
+           273.6,
+           68.7,
+           271.8,
+           63.2,
+           269.4,
+           57.8,
+           266.2,
+           52.4,
+           262.5,
+           47.3,
+           258.1,
+           42.4,
+           253.0,
+           37.7,
+           247.4,
+           33.2,
+           241.3,
+           29.1,
+           234.7,
+           25.3,
+           227.6,
+           21.8,
+           220.1,
+           18.6,
+           212.2,
+           15.8,
+           204.0,
+           13.5,
+           195.5,
+           11.5,
+           186.8,
+           10.0,
+           178.0,
+           8.9,
+           169.0,
+           8.2,
+           160.0,
+           8.0,
+           151.0,
+           8.2,
+           142.0,
+           8.9,
+           133.2,
+           10.0,
+           124.5,
+           11.5,
+           116.0,
+           13.5,
+           107.8,
+           15.8,
+           99.9,
+           18.6,
+           92.4,
+           21.8,
+           85.3,
+           25.3,
+           78.7,
+           29.1,
+           72.6,
+           33.2,
+           67.0,
+           37.7,
+           61.9,
+           42.4,
+           57.5,
+           47.3,
+           53.8,
+           52.4,
+           50.6,
+           57.8,
+           48.2,
+           63.2,
+           46.4,
+           68.7,
+           45.4,
+           74.4,
+           45.0,
+           80.0
+          ]
+         },
+         {
+          "k": "a",
+          "x": 186.84621684342912,
+          "y": 9.989365731367286,
+          "x2": 169.0227960087022,
+          "y2": 8.221951971214793,
+          "c": "dim"
+         },
+         {
+          "k": "p",
+          "c": "dim",
+          "p": [
+           275.0,
+           80.0,
+           274.6,
+           85.6,
+           273.6,
+           91.3,
+           271.8,
+           96.8,
+           269.4,
+           102.2,
+           266.2,
+           107.6,
+           262.5,
+           112.7,
+           258.1,
+           117.6,
+           253.0,
+           122.3,
+           247.4,
+           126.8,
+           241.3,
+           130.9,
+           234.7,
+           134.7,
+           227.6,
+           138.2,
+           220.1,
+           141.4,
+           212.2,
+           144.2,
+           204.0,
+           146.5,
+           195.5,
+           148.5,
+           186.8,
+           150.0,
+           178.0,
+           151.1,
+           169.0,
+           151.8,
+           160.0,
+           152.0,
+           151.0,
+           151.8,
+           142.0,
+           151.1,
+           133.2,
+           150.0,
+           124.5,
+           148.5,
+           116.0,
+           146.5,
+           107.8,
+           144.2,
+           99.9,
+           141.4,
+           92.4,
+           138.2,
+           85.3,
+           134.7,
+           78.7,
+           130.9,
+           72.6,
+           126.8,
+           67.0,
+           122.3,
+           61.9,
+           117.6,
+           57.5,
+           112.7,
+           53.8,
+           107.6,
+           50.6,
+           102.2,
+           48.2,
+           96.8,
+           46.4,
+           91.3,
+           45.4,
+           85.6,
+           45.0,
+           80.0
+          ]
+         },
+         {
+          "k": "a",
+          "x": 186.84621684342912,
+          "y": 150.0106342686327,
+          "x2": 169.0227960087022,
+          "y2": 151.7780480287852,
+          "c": "dim"
+         },
+         {
+          "k": "r",
+          "x": 115,
+          "y": 70,
+          "w": 45,
+          "h": 20,
+          "c": "neg",
+          "f": "neg",
+          "t": "S"
+         },
+         {
+          "k": "r",
+          "x": 160,
+          "y": 70,
+          "w": 45,
+          "h": 20,
+          "c": "pos",
+          "f": "pos",
+          "t": "N"
+         }
+        ]
+       },
+       "y": "Why can field lines never cross? At any point the field has exactly one direction. If two lines crossed, there would be two directions at one point."
       },
       {
        "h": "Field strength",
@@ -773,7 +4016,12 @@
       },
       {
        "h": "Generators",
-       "t": "A generator spins a coil in a magnetic field. The changing flux makes an alternating voltage. Power stations turn the coils with steam, falling water or wind."
+       "t": "A generator spins a coil in a magnetic field. The changing flux makes an alternating voltage. Power stations turn the coils with steam, falling water or wind.",
+       "go": {
+        "c": "electricity",
+        "l": 8,
+        "n": "Why mains power is AC"
+       }
       }
      ],
      "quiz": [
@@ -830,7 +4078,12 @@
       },
       {
        "h": "Power lines",
-       "t": "Power lost in a cable is I² × R. High voltage means low current for the same power, so far less is lost as heat. Substations step the voltage down near towns."
+       "t": "Power lost in a cable is I² × R. High voltage means low current for the same power, so far less is lost as heat. Substations step the voltage down near towns.",
+       "go": {
+        "c": "electricity",
+        "l": 7,
+        "n": "Why heat loss grows as the current squared"
+       }
       }
      ],
      "quiz": [
@@ -937,7 +4190,106 @@
      "blocks": [
       {
        "h": "Transfer",
-       "t": "A metal atom gives electrons to a non-metal atom. Sodium (1 outer electron) gives it to chlorine (7 outer electrons). Sodium becomes Na⁺ and chlorine becomes Cl⁻."
+       "t": "A metal atom gives electrons to a non-metal atom. Sodium (1 outer electron) gives it to chlorine (7 outer electrons). Sodium becomes Na⁺ and chlorine becomes Cl⁻.",
+       "fig": {
+        "w": 320,
+        "h": 150,
+        "cap": "An electron jumps from sodium to chlorine.",
+        "i": [
+         {
+          "k": "t",
+          "x": 75,
+          "y": 10,
+          "t": "Sodium (Na)"
+         },
+         {
+          "k": "t",
+          "x": 245,
+          "y": 10,
+          "t": "Chlorine (Cl)"
+         },
+         {
+          "k": "o",
+          "x": 75,
+          "y": 70,
+          "r": 30,
+          "c": "dim"
+         },
+         {
+          "k": "o",
+          "x": 75,
+          "y": 70,
+          "r": 10,
+          "c": "warn",
+          "f": "warn",
+          "t": "Na",
+          "s": 9
+         },
+         {
+          "k": "o",
+          "x": 245,
+          "y": 70,
+          "r": 40,
+          "c": "dim"
+         },
+         {
+          "k": "o",
+          "x": 245,
+          "y": 70,
+          "r": 12,
+          "c": "warn",
+          "f": "warn",
+          "t": "Cl",
+          "s": 9
+         },
+         {
+          "k": "o",
+          "x": 105,
+          "y": 70,
+          "r": 5,
+          "c": "neg",
+          "f": "neg"
+         },
+         {
+          "k": "a",
+          "x": 110,
+          "y": 56,
+          "x2": 208,
+          "y2": 56,
+          "c": "neg"
+         },
+         {
+          "k": "t",
+          "x": 160,
+          "y": 42,
+          "t": "electron moves",
+          "c": "neg"
+         },
+         {
+          "k": "t",
+          "x": 75,
+          "y": 118,
+          "t": "Na⁺ (lost one)",
+          "c": "pos",
+          "s": 12
+         },
+         {
+          "k": "t",
+          "x": 245,
+          "y": 118,
+          "t": "Cl⁻ (gained one)",
+          "c": "neg",
+          "s": 12
+         },
+         {
+          "k": "t",
+          "x": 160,
+          "y": 140,
+          "t": "opposite charges attract: ionic bond",
+          "c": "dim"
+         }
+        ]
+       }
       },
       {
        "h": "Ions attract",
@@ -992,7 +4344,87 @@
      "blocks": [
       {
        "h": "Sharing",
-       "t": "Non-metal atoms share pairs of electrons. Each shared pair is one covalent bond. In water, oxygen shares one pair with each of two hydrogen atoms: H₂O."
+       "t": "Non-metal atoms share pairs of electrons. Each shared pair is one covalent bond. In water, oxygen shares one pair with each of two hydrogen atoms: H₂O.",
+       "fig": {
+        "w": 280,
+        "h": 140,
+        "cap": "Two hydrogen atoms share a pair of electrons.",
+        "i": [
+         {
+          "k": "o",
+          "x": 110,
+          "y": 60,
+          "r": 32,
+          "c": "dim"
+         },
+         {
+          "k": "o",
+          "x": 170,
+          "y": 60,
+          "r": 32,
+          "c": "dim"
+         },
+         {
+          "k": "o",
+          "x": 110,
+          "y": 60,
+          "r": 6,
+          "c": "pos",
+          "f": "pos",
+          "t": "H",
+          "s": 8
+         },
+         {
+          "k": "o",
+          "x": 170,
+          "y": 60,
+          "r": 6,
+          "c": "pos",
+          "f": "pos",
+          "t": "H",
+          "s": 8
+         },
+         {
+          "k": "o",
+          "x": 140,
+          "y": 50,
+          "r": 4,
+          "c": "neg",
+          "f": "neg"
+         },
+         {
+          "k": "o",
+          "x": 140,
+          "y": 70,
+          "r": 4,
+          "c": "neg",
+          "f": "neg"
+         },
+         {
+          "k": "t",
+          "x": 140,
+          "y": 100,
+          "t": "shared pair",
+          "c": "neg",
+          "s": 12
+         },
+         {
+          "k": "l",
+          "x": 140,
+          "y": 86,
+          "x2": 140,
+          "y2": 76,
+          "c": "neg"
+         },
+         {
+          "k": "t",
+          "x": 140,
+          "y": 125,
+          "t": "Each atom counts both electrons as its own.",
+          "c": "dim"
+         }
+        ]
+       }
       },
       {
        "h": "Single, double, triple",
@@ -1047,7 +4479,12 @@
      "blocks": [
       {
        "h": "A sea of electrons",
-       "t": "In a metal, atoms release their outer electrons. The atoms become positive ions in a regular pattern, surrounded by a sea of free electrons. The attraction between the ions and the sea is the metallic bond."
+       "t": "In a metal, atoms release their outer electrons. The atoms become positive ions in a regular pattern, surrounded by a sea of free electrons. The attraction between the ions and the sea is the metallic bond.",
+       "go": {
+        "c": "electricity",
+        "l": 0,
+        "n": "Why free electrons make metals conduct"
+       }
       },
       {
        "h": "Properties",
@@ -1278,7 +4715,72 @@
      "blocks": [
       {
        "h": "Equal and opposite",
-       "t": "Whenever object A pushes on object B, object B pushes back on A with a force of the same size in the opposite direction."
+       "t": "Whenever object A pushes on object B, object B pushes back on A with a force of the same size in the opposite direction.",
+       "fig": {
+        "w": 340,
+        "h": 150,
+        "cap": "Action and reaction.",
+        "i": [
+         {
+          "k": "r",
+          "x": 20,
+          "y": 45,
+          "w": 70,
+          "h": 60,
+          "c": "dim",
+          "t": "Wall",
+          "s": 12
+         },
+         {
+          "k": "r",
+          "x": 250,
+          "y": 45,
+          "w": 70,
+          "h": 60,
+          "c": "dim",
+          "t": "Person",
+          "s": 12
+         },
+         {
+          "k": "a",
+          "x": 250,
+          "y": 68,
+          "x2": 92,
+          "y2": 68,
+          "c": "pos"
+         },
+         {
+          "k": "t",
+          "x": 171,
+          "y": 53,
+          "t": "person pushes wall",
+          "c": "pos"
+         },
+         {
+          "k": "a",
+          "x": 92,
+          "y": 86,
+          "x2": 248,
+          "y2": 86,
+          "c": "neg"
+         },
+         {
+          "k": "t",
+          "x": 171,
+          "y": 102,
+          "t": "wall pushes person back",
+          "c": "neg"
+         },
+         {
+          "k": "t",
+          "x": 170,
+          "y": 135,
+          "t": "Equal size, opposite direction, different objects.",
+          "c": "dim",
+          "s": 10
+         }
+        ]
+       }
       },
       {
        "h": "Examples",
