@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "skills": [
+    {
+      "id": "plank2",
+      "name": "Plank to 2 minutes",
+      "level": "Beginner",
+      "goal": "Hold a straight plank for 2 minutes",
+      "blurb": "Build core endurance in small steps.",
+      "sessions": [
+        { "name": "Short holds", "items": [
+          { "name": "Forearm plank", "sets": 3, "reps": "20 s" },
+          { "name": "Dead bug", "sets": 3, "reps": "8 reps each side" } ] },
+        { "name": "Longer holds", "items": [
+          { "name": "Forearm plank", "sets": 3, "reps": "40 s" },
+          { "name": "Hollow hold", "sets": 3, "reps": "15 s" } ] },
+        { "name": "One minute", "items": [
+          { "name": "Forearm plank", "sets": 3, "reps": "60 s" },
+          { "name": "Side plank", "sets": 2, "reps": "20 s each side" } ] },
+        { "name": "Two minutes", "items": [
+          { "name": "Forearm plank", "sets": 2, "reps": "120 s" },
+          { "name": "Side plank", "sets": 2, "reps": "30 s each side" } ] }
+      ]
+    }
+  ]
+}
