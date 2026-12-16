@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "facts": [
   {
    "tag": "Space",
@@ -648,6 +648,1315 @@
    "wrong": [
     "1927",
     "1889"
+   ]
+  },
+  {
+   "tag": "Space",
+   "title": "Jupiter outweighs every other planet combined",
+   "text": "Jupiter has more than twice the mass of all the other planets put together.",
+   "question": "Which planet is heavier than all the other planets combined?",
+   "answer": "Jupiter",
+   "wrong": [
+    "Saturn",
+    "Neptune"
+   ]
+  },
+  {
+   "tag": "Space",
+   "title": "The Sun is almost the whole solar system",
+   "text": "The Sun holds about 99.8 percent of all the mass in the solar system.",
+   "question": "About how much of the solar system's mass is the Sun?",
+   "answer": "99.8 percent",
+   "wrong": [
+    "75 percent",
+    "90 percent"
+   ]
+  },
+  {
+   "tag": "Space",
+   "title": "A teaspoon of neutron star weighs a billion tonnes",
+   "text": "Neutron stars squeeze more than the mass of the Sun into a ball about 20 km across.",
+   "question": "Which kind of star is so dense that a teaspoon of it would weigh about a billion tonnes?",
+   "answer": "A neutron star",
+   "wrong": [
+    "A red giant",
+    "A white dwarf"
+   ]
+  },
+  {
+   "tag": "Space",
+   "title": "Pluto lost its planet status in 2006",
+   "text": "The International Astronomical Union reclassified Pluto as a dwarf planet.",
+   "question": "In which year was Pluto reclassified as a dwarf planet?",
+   "answer": "2006",
+   "wrong": [
+    "1998",
+    "2015"
+   ]
+  },
+  {
+   "tag": "Space",
+   "title": "Voyager 1 is the farthest thing we have built",
+   "text": "Launched in 1977, Voyager 1 entered interstellar space in 2012 and is still sending data.",
+   "question": "Which spacecraft launched in 1977 is the farthest human-made object from Earth?",
+   "answer": "Voyager 1",
+   "wrong": [
+    "Pioneer 10",
+    "Cassini"
+   ]
+  },
+  {
+   "tag": "Space",
+   "title": "The space station circles Earth every 90 minutes",
+   "text": "The International Space Station travels at about 28,000 km/h, so its crew see about 16 sunrises a day.",
+   "question": "About how long does the International Space Station take to orbit the Earth once?",
+   "answer": "About 90 minutes",
+   "wrong": [
+    "About 24 hours",
+    "About 6 hours"
+   ]
+  },
+  {
+   "tag": "Space",
+   "title": "The biggest volcano is on Mars",
+   "text": "Olympus Mons is about 22 km high, nearly three times the height of Everest above sea level.",
+   "question": "On which planet is Olympus Mons, the largest volcano in the solar system?",
+   "answer": "Mars",
+   "wrong": [
+    "Venus",
+    "Mercury"
+   ]
+  },
+  {
+   "tag": "Space",
+   "title": "Venus is hotter than Mercury",
+   "text": "Thick carbon dioxide air traps heat, so Venus reaches about 465 degrees Celsius.",
+   "question": "Which planet has the hottest surface?",
+   "answer": "Venus",
+   "wrong": [
+    "Mercury",
+    "Mars"
+   ]
+  },
+  {
+   "tag": "Body",
+   "title": "Bone marrow makes your blood",
+   "text": "Your bone marrow makes about two million red blood cells every second.",
+   "question": "Where are most of your red blood cells made?",
+   "answer": "In the bone marrow",
+   "wrong": [
+    "In the liver",
+    "In the spleen"
+   ]
+  },
+  {
+   "tag": "Body",
+   "title": "The thigh bone is the longest",
+   "text": "The femur is the longest and strongest bone in the human body.",
+   "question": "Which is the longest bone in the human body?",
+   "answer": "The femur",
+   "wrong": [
+    "The tibia",
+    "The humerus"
+   ]
+  },
+  {
+   "tag": "Body",
+   "title": "Any two people share 99.9 percent of their DNA",
+   "text": "The tiny difference is what makes each of us unique.",
+   "question": "How much of your DNA is the same as any other person's?",
+   "answer": "About 99.9 percent",
+   "wrong": [
+    "About 90 percent",
+    "About 75 percent"
+   ]
+  },
+  {
+   "tag": "Body",
+   "title": "Adults need seven or more hours of sleep",
+   "text": "Sleep experts advise at least 7 hours a night for adults. Less is linked to poorer focus and health.",
+   "question": "How many hours of sleep do experts suggest adults get at least?",
+   "answer": "7 hours",
+   "wrong": [
+    "4 hours",
+    "10 hours"
+   ]
+  },
+  {
+   "tag": "Body",
+   "title": "Rest your eyes with the 20-20-20 rule",
+   "text": "Every 20 minutes, look at something about 20 feet (6 metres) away for 20 seconds to ease screen strain.",
+   "question": "In the 20-20-20 rule, how long do you look into the distance?",
+   "answer": "20 seconds",
+   "wrong": [
+    "2 minutes",
+    "5 seconds"
+   ]
+  },
+  {
+   "tag": "Body",
+   "title": "Your liver can regrow",
+   "text": "A liver can regrow much of itself after part is removed or damaged.",
+   "question": "Which organ can regrow much of itself after damage?",
+   "answer": "The liver",
+   "wrong": [
+    "The heart",
+    "The brain"
+   ]
+  },
+  {
+   "tag": "Body",
+   "title": "You have 46 chromosomes",
+   "text": "Most human cells hold 23 pairs of chromosomes, 46 in total.",
+   "question": "How many chromosomes are in most human cells?",
+   "answer": "46",
+   "wrong": [
+    "32",
+    "48"
+   ]
+  },
+  {
+   "tag": "Animals",
+   "title": "An elephant pregnancy lasts almost two years",
+   "text": "Elephants carry their calf for about 22 months, the longest of any land animal.",
+   "question": "Which land animal is pregnant for about 22 months?",
+   "answer": "The elephant",
+   "wrong": [
+    "The giraffe",
+    "The rhinoceros"
+   ]
+  },
+  {
+   "tag": "Animals",
+   "title": "Some snails can sleep for years",
+   "text": "In a drought, certain snails seal themselves in and can sleep for up to three years.",
+   "question": "How long can some snails sleep through a drought?",
+   "answer": "Up to three years",
+   "wrong": [
+    "Up to a week",
+    "Up to a month"
+   ]
+  },
+  {
+   "tag": "Animals",
+   "title": "Ants lift many times their own weight",
+   "text": "Depending on the species, an ant can carry 10 to 50 times its body weight.",
+   "question": "About how many times its own weight can an ant lift?",
+   "answer": "10 to 50 times",
+   "wrong": [
+    "2 times",
+    "Exactly its own weight"
+   ]
+  },
+  {
+   "tag": "Animals",
+   "title": "Axolotls regrow limbs",
+   "text": "This Mexican salamander can regrow legs, parts of its heart and even parts of its brain.",
+   "question": "Which salamander can regrow whole limbs?",
+   "answer": "The axolotl",
+   "wrong": [
+    "The komodo dragon",
+    "The chameleon"
+   ]
+  },
+  {
+   "tag": "Animals",
+   "title": "The cheetah is the fastest on land",
+   "text": "A cheetah can reach over 100 km/h in short sprints.",
+   "question": "Which is the fastest land animal?",
+   "answer": "The cheetah",
+   "wrong": [
+    "The lion",
+    "The greyhound"
+   ]
+  },
+  {
+   "tag": "Animals",
+   "title": "The peregrine falcon dives at 300 km/h",
+   "text": "In a dive it is the fastest animal on Earth.",
+   "question": "Which bird is the fastest animal in a dive?",
+   "answer": "The peregrine falcon",
+   "wrong": [
+    "The golden eagle",
+    "The ostrich"
+   ]
+  },
+  {
+   "tag": "Animals",
+   "title": "Crocodiles cannot stick out their tongues",
+   "text": "A membrane holds the tongue in place, so crocodiles cannot move it out.",
+   "question": "Which animal cannot stick out its tongue?",
+   "answer": "The crocodile",
+   "wrong": [
+    "The chameleon",
+    "The anteater"
+   ]
+  },
+  {
+   "tag": "Animals",
+   "title": "A sloth digests very slowly",
+   "text": "A meal can take a week or more to digest, sometimes up to a month.",
+   "question": "Which animal can take a week or longer to digest one meal?",
+   "answer": "The sloth",
+   "wrong": [
+    "The cheetah",
+    "The hummingbird"
+   ]
+  },
+  {
+   "tag": "Animals",
+   "title": "Wombats make cube-shaped droppings",
+   "text": "The cubes stop the droppings from rolling away, helping wombats mark their territory.",
+   "question": "Which animal makes cube-shaped droppings?",
+   "answer": "The wombat",
+   "wrong": [
+    "The koala",
+    "The kangaroo"
+   ]
+  },
+  {
+   "tag": "Animals",
+   "title": "A tiger's stripes are on its skin too",
+   "text": "If you shaved a tiger, you would still see the pattern.",
+   "question": "Where are a tiger's stripes?",
+   "answer": "On both skin and fur",
+   "wrong": [
+    "Only in the fur",
+    "Only on the face"
+   ]
+  },
+  {
+   "tag": "Malaysia",
+   "title": "Two tigers guard Malaysia's coat of arms",
+   "text": "The Malayan tiger is the national animal, shown twice holding up the shield.",
+   "question": "Which animal appears twice on Malaysia's coat of arms?",
+   "answer": "The tiger",
+   "wrong": [
+    "The elephant",
+    "The hornbill"
+   ]
+  },
+  {
+   "tag": "Malaysia",
+   "title": "Putrajaya is the administrative capital",
+   "text": "Kuala Lumpur is the capital, but government offices moved to Putrajaya in the late 1990s.",
+   "question": "Which city is Malaysia's administrative capital?",
+   "answer": "Putrajaya",
+   "wrong": [
+    "Johor Bahru",
+    "Ipoh"
+   ]
+  },
+  {
+   "tag": "Malaysia",
+   "title": "Durian is the king of fruits",
+   "text": "In Malaysia and its neighbours, durian is called the king of fruits for its size and strong smell.",
+   "question": "Which fruit is called the king of fruits in Malaysia?",
+   "answer": "Durian",
+   "wrong": [
+    "Mangosteen",
+    "Rambutan"
+   ]
+  },
+  {
+   "tag": "Malaysia",
+   "title": "Merdeka was declared in 1957",
+   "text": "Malaya became independent on 31 August 1957. Malaysia was formed in 1963.",
+   "question": "In which year did Malaya become independent?",
+   "answer": "1957",
+   "wrong": [
+    "1963",
+    "1946"
+   ]
+  },
+  {
+   "tag": "Malaysia",
+   "title": "Nasi lemak is often called the national dish",
+   "text": "Rice cooked in coconut milk is served with sambal, anchovies, peanuts and egg.",
+   "question": "Which dish is often called Malaysia's national dish?",
+   "answer": "Nasi lemak",
+   "wrong": [
+    "Roti canai",
+    "Laksa"
+   ]
+  },
+  {
+   "tag": "Malaysia",
+   "title": "Borneo is the third largest island",
+   "text": "Borneo is shared by Malaysia, Indonesia and Brunei. Only Greenland and New Guinea are bigger.",
+   "question": "Where does Borneo rank among the world's islands by size?",
+   "answer": "Third",
+   "wrong": [
+    "First",
+    "Fifth"
+   ]
+  },
+  {
+   "tag": "Malaysia",
+   "title": "Malay can be written in Jawi",
+   "text": "Besides Latin letters (Rumi), Malay has a long history of being written in the Arabic-based Jawi script.",
+   "question": "Which script, besides Latin letters, is also used for Malay?",
+   "answer": "Jawi",
+   "wrong": [
+    "Devanagari",
+    "Hangul"
+   ]
+  },
+  {
+   "tag": "Geography",
+   "title": "Canada has the longest coastline",
+   "text": "Its coastline is over 200,000 km long, counting its many islands.",
+   "question": "Which country has the longest coastline?",
+   "answer": "Canada",
+   "wrong": [
+    "Russia",
+    "Australia"
+   ]
+  },
+  {
+   "tag": "Geography",
+   "title": "Australia is wider than the Moon",
+   "text": "Australia spans about 4,000 km from east to west. The Moon is about 3,474 km across.",
+   "question": "Which is wider: Australia or the Moon?",
+   "answer": "Australia",
+   "wrong": [
+    "The Moon",
+    "They are the same"
+   ]
+  },
+  {
+   "tag": "Geography",
+   "title": "The Pacific is bigger than all the land",
+   "text": "The Pacific Ocean covers more area than all of Earth's land put together.",
+   "question": "Which ocean is bigger than all the land on Earth combined?",
+   "answer": "The Pacific",
+   "wrong": [
+    "The Atlantic",
+    "The Indian Ocean"
+   ]
+  },
+  {
+   "tag": "Geography",
+   "title": "Antarctica is the largest desert",
+   "text": "A desert is defined by low rainfall, not heat. Antarctica gets very little precipitation.",
+   "question": "What is the world's largest desert?",
+   "answer": "Antarctica",
+   "wrong": [
+    "The Sahara",
+    "The Gobi"
+   ]
+  },
+  {
+   "tag": "Geography",
+   "title": "Lake Baikal holds a fifth of the fresh water",
+   "text": "This Siberian lake is the deepest on Earth, over 1,600 m deep.",
+   "question": "Which lake holds about a fifth of the world's unfrozen fresh surface water?",
+   "answer": "Lake Baikal",
+   "wrong": [
+    "Lake Superior",
+    "Lake Victoria"
+   ]
+  },
+  {
+   "tag": "Geography",
+   "title": "Istanbul sits on two continents",
+   "text": "The Bosphorus strait splits the city between Europe and Asia.",
+   "question": "Which big city lies on both Europe and Asia?",
+   "answer": "Istanbul",
+   "wrong": [
+    "Moscow",
+    "Athens"
+   ]
+  },
+  {
+   "tag": "Geography",
+   "title": "Greenland is the largest island",
+   "text": "Australia is bigger but counts as a continent, so Greenland is the largest island.",
+   "question": "Which is the largest island in the world?",
+   "answer": "Greenland",
+   "wrong": [
+    "Borneo",
+    "Madagascar"
+   ]
+  },
+  {
+   "tag": "Nature",
+   "title": "Bamboo can grow almost a metre in a day",
+   "text": "Some bamboo species grow up to 90 cm in 24 hours.",
+   "question": "Which plant can grow nearly a metre in one day?",
+   "answer": "Bamboo",
+   "wrong": [
+    "Oak",
+    "Rose"
+   ]
+  },
+  {
+   "tag": "Nature",
+   "title": "Ocean plankton make half our oxygen",
+   "text": "Tiny sea plants and algae produce roughly half of the oxygen in the air.",
+   "question": "Who makes about half of the oxygen we breathe?",
+   "answer": "Ocean plankton and algae",
+   "wrong": [
+    "The Amazon rainforest alone",
+    "Desert plants"
+   ]
+  },
+  {
+   "tag": "Nature",
+   "title": "A rainbow is really a full circle",
+   "text": "From the ground the horizon hides the lower part, but from a plane you can see a whole circle.",
+   "question": "What shape is a rainbow really?",
+   "answer": "A full circle",
+   "wrong": [
+    "A half circle",
+    "A straight line"
+   ]
+  },
+  {
+   "tag": "Nature",
+   "title": "Most fresh water is frozen",
+   "text": "About two thirds of Earth's fresh water is locked in ice caps and glaciers.",
+   "question": "Where is most of Earth's fresh water stored?",
+   "answer": "In ice caps and glaciers",
+   "wrong": [
+    "In lakes",
+    "In rivers"
+   ]
+  },
+  {
+   "tag": "History",
+   "title": "Krakatoa was heard 4,800 km away",
+   "text": "The 1883 eruption of Krakatoa in Indonesia was one of the loudest sounds in recorded history.",
+   "question": "The 1883 eruption of which volcano was heard thousands of kilometres away?",
+   "answer": "Krakatoa",
+   "wrong": [
+    "Vesuvius",
+    "Mount St. Helens"
+   ]
+  },
+  {
+   "tag": "Science",
+   "title": "Water boils at lower temperatures on mountains",
+   "text": "Air pressure is lower at height, so water boils below 100 degrees Celsius.",
+   "question": "Why does water boil at a lower temperature on a mountain?",
+   "answer": "The air pressure is lower",
+   "wrong": [
+    "The air is colder",
+    "There is less oxygen"
+   ]
+  },
+  {
+   "tag": "Science",
+   "title": "Light travels about 300,000 km every second",
+   "text": "That is fast enough to circle the Earth about seven times in a second.",
+   "question": "About how fast does light travel?",
+   "answer": "300,000 km per second",
+   "wrong": [
+    "30,000 km per second",
+    "3,000,000 km per second"
+   ]
+  },
+  {
+   "tag": "Science",
+   "title": "Atoms are mostly empty space",
+   "text": "If an atom were a stadium, the nucleus would be a marble in the middle.",
+   "question": "What fills most of an atom?",
+   "answer": "Empty space",
+   "wrong": [
+    "Solid protons",
+    "Packed electrons"
+   ]
+  },
+  {
+   "tag": "Science",
+   "title": "Helium is the second most common element",
+   "text": "After hydrogen, helium is the most abundant element in the universe.",
+   "question": "Which element is second most common in the universe?",
+   "answer": "Helium",
+   "wrong": [
+    "Oxygen",
+    "Carbon"
+   ]
+  },
+  {
+   "tag": "Science",
+   "title": "Space is silent",
+   "text": "Sound needs matter like air or water to travel through, and space is almost empty.",
+   "question": "Why can you not hear sound in space?",
+   "answer": "There is no air to carry it",
+   "wrong": [
+    "It is too cold",
+    "Gravity is too weak"
+   ]
+  },
+  {
+   "tag": "Science",
+   "title": "A hammer and a feather fall together on the Moon",
+   "text": "Astronaut David Scott showed in 1971 that without air they land at the same time.",
+   "question": "In a vacuum, a hammer and a feather fall...",
+   "answer": "At the same rate",
+   "wrong": [
+    "The hammer faster",
+    "The feather faster"
+   ]
+  },
+  {
+   "tag": "Science",
+   "title": "Salt melts ice by lowering its freezing point",
+   "text": "That is why roads are salted in winter.",
+   "question": "Why is salt spread on icy roads?",
+   "answer": "It lowers the freezing point of water",
+   "wrong": [
+    "It heats the road",
+    "It makes the ice thicker"
+   ]
+  },
+  {
+   "tag": "Science",
+   "title": "Mendeleev published the periodic table in 1869",
+   "text": "He left gaps for elements not yet discovered and predicted their properties.",
+   "question": "In which year did Mendeleev publish his periodic table?",
+   "answer": "1869",
+   "wrong": [
+    "1789",
+    "1905"
+   ]
+  },
+  {
+   "tag": "Food",
+   "title": "Chocolate is harmful to dogs",
+   "text": "Chocolate contains theobromine, which dogs process very slowly.",
+   "question": "Which compound in chocolate is harmful to dogs?",
+   "answer": "Theobromine",
+   "wrong": [
+    "Gluten",
+    "Lactose"
+   ]
+  },
+  {
+   "tag": "Food",
+   "title": "Old carrots were purple and yellow",
+   "text": "Orange carrots were developed in Europe later, in the 1600s.",
+   "question": "Before orange varieties spread, carrots were commonly which colours?",
+   "answer": "Purple or yellow",
+   "wrong": [
+    "Green",
+    "Red"
+   ]
+  },
+  {
+   "tag": "Food",
+   "title": "A coffee bean is a seed",
+   "text": "It sits inside a red fruit called the coffee cherry.",
+   "question": "What is a coffee bean?",
+   "answer": "The seed of a fruit",
+   "wrong": [
+    "A legume",
+    "A nut"
+   ]
+  },
+  {
+   "tag": "Tech",
+   "title": "Computers use only two digits",
+   "text": "Binary uses 0 and 1, which match a switch being off or on.",
+   "question": "How many digits does the binary system use?",
+   "answer": "Two",
+   "wrong": [
+    "Ten",
+    "Eight"
+   ]
+  },
+  {
+   "tag": "Tech",
+   "title": "QWERTY comes from the typewriter",
+   "text": "The layout was designed in the 1870s for mechanical typewriters.",
+   "question": "Which machine gave us the QWERTY keyboard layout?",
+   "answer": "The typewriter",
+   "wrong": [
+    "The telegraph",
+    "The printing press"
+   ]
+  },
+  {
+   "tag": "Tech",
+   "title": "Wi-Fi does not stand for anything",
+   "text": "It is just a brand name. Wireless fidelity is a popular myth.",
+   "question": "What does Wi-Fi stand for?",
+   "answer": "Nothing, it is a brand name",
+   "wrong": [
+    "Wireless Fidelity",
+    "Wide Frequency"
+   ]
+  },
+  {
+   "tag": "Tech",
+   "title": "The first iPhone came out in 2007",
+   "text": "It launched in the United States in June 2007.",
+   "question": "In which year did the first iPhone launch?",
+   "answer": "2007",
+   "wrong": [
+    "2004",
+    "2010"
+   ]
+  },
+  {
+   "tag": "Tech",
+   "title": "Infinite scroll was invented in 2006",
+   "text": "Designer Aza Raskin made it and later said he regretted how it keeps people scrolling.",
+   "question": "Who invented the infinite scroll?",
+   "answer": "Aza Raskin",
+   "wrong": [
+    "Mark Zuckerberg",
+    "Jack Dorsey"
+   ]
+  },
+  {
+   "tag": "History",
+   "title": "The Great Pyramid is about 4,500 years old",
+   "text": "It was built for Pharaoh Khufu around 2560 BC and was the tallest structure for almost 4,000 years.",
+   "question": "About how old is the Great Pyramid of Giza?",
+   "answer": "About 4,500 years",
+   "wrong": [
+    "About 2,000 years",
+    "About 7,000 years"
+   ]
+  },
+  {
+   "tag": "History",
+   "title": "The Great Wall is not visible from space",
+   "text": "It is long but narrow, so astronauts cannot pick it out with the naked eye from orbit.",
+   "question": "Can you see the Great Wall of China from space with the naked eye?",
+   "answer": "No, it is too narrow",
+   "wrong": [
+    "Yes, clearly",
+    "Only at night"
+   ]
+  },
+  {
+   "tag": "History",
+   "title": "World War II ended in 1945",
+   "text": "Germany surrendered in May and Japan in August and September 1945.",
+   "question": "In which year did World War II end?",
+   "answer": "1945",
+   "wrong": [
+    "1943",
+    "1948"
+   ]
+  },
+  {
+   "tag": "History",
+   "title": "The Titanic sank in 1912",
+   "text": "It hit an iceberg on its first voyage in April 1912.",
+   "question": "In which year did the Titanic sink?",
+   "answer": "1912",
+   "wrong": [
+    "1905",
+    "1921"
+   ]
+  },
+  {
+   "tag": "History",
+   "title": "Apollo 11 landed in 1969",
+   "text": "Neil Armstrong and Buzz Aldrin walked on the Moon on 20 July 1969.",
+   "question": "In which year did humans first walk on the Moon?",
+   "answer": "1969",
+   "wrong": [
+    "1965",
+    "1972"
+   ]
+  },
+  {
+   "tag": "History",
+   "title": "The ancient Olympics began in Greece",
+   "text": "The Games were held at Olympia from 776 BC.",
+   "question": "In which country did the ancient Olympic Games start?",
+   "answer": "Greece",
+   "wrong": [
+    "Italy",
+    "Egypt"
+   ]
+  },
+  {
+   "tag": "History",
+   "title": "Napoleon was not short",
+   "text": "He was about 1.69 m tall, average or a bit above for a Frenchman of his time.",
+   "question": "How tall was Napoleon?",
+   "answer": "About average for his time",
+   "wrong": [
+    "Very short, about 1.5 m",
+    "Very tall, over 1.9 m"
+   ]
+  },
+  {
+   "tag": "Language",
+   "title": "E is the most common letter in English",
+   "text": "Then come T and A.",
+   "question": "Which letter appears most often in English text?",
+   "answer": "E",
+   "wrong": [
+    "T",
+    "A"
+   ]
+  },
+  {
+   "tag": "Language",
+   "title": "Over 7,000 languages exist",
+   "text": "Roughly half of them are at risk of disappearing this century.",
+   "question": "About how many languages are spoken in the world?",
+   "answer": "About 7,000",
+   "wrong": [
+    "About 700",
+    "About 70,000"
+   ]
+  },
+  {
+   "tag": "Language",
+   "title": "Spanish has the second most native speakers",
+   "text": "Mandarin is first, then Spanish.",
+   "question": "Which language has the second most native speakers?",
+   "answer": "Spanish",
+   "wrong": [
+    "English",
+    "Hindi"
+   ]
+  },
+  {
+   "tag": "Math",
+   "title": "A googol is 1 followed by 100 zeros",
+   "text": "The search company Google took its name from a misspelling of googol.",
+   "question": "How many zeros does a googol have?",
+   "answer": "100",
+   "wrong": [
+    "10",
+    "1,000"
+   ]
+  },
+  {
+   "tag": "Math",
+   "title": "Fibonacci numbers add the last two",
+   "text": "1, 1, 2, 3, 5, 8, 13... Each number is the sum of the two before it.",
+   "question": "What comes after 1, 1, 2, 3, 5, 8 in the Fibonacci sequence?",
+   "answer": "13",
+   "wrong": [
+    "11",
+    "12"
+   ]
+  },
+  {
+   "tag": "Math",
+   "title": "Two is the only even prime",
+   "text": "Every other even number can be divided by 2, so it is not prime.",
+   "question": "Which is the only even prime number?",
+   "answer": "2",
+   "wrong": [
+    "4",
+    "1"
+   ]
+  },
+  {
+   "tag": "Mind",
+   "title": "The Pomodoro method is named after a tomato",
+   "text": "Francesco Cirillo used a tomato-shaped kitchen timer in the late 1980s for 25-minute work blocks.",
+   "question": "What kitchen item inspired the name of the Pomodoro technique?",
+   "answer": "A tomato-shaped timer",
+   "wrong": [
+    "A pressure cooker",
+    "A pizza oven"
+   ]
+  },
+  {
+   "tag": "Mind",
+   "title": "A new habit takes about two months",
+   "text": "A 2009 study found it took 66 days on average to make a behaviour automatic, with a wide range.",
+   "question": "In a well-known 2009 study, about how many days did a habit take to form on average?",
+   "answer": "66 days",
+   "wrong": [
+    "21 days",
+    "10 days"
+   ]
+  },
+  {
+   "tag": "Mind",
+   "title": "Ebbinghaus mapped how we forget",
+   "text": "In 1885 Hermann Ebbinghaus showed memories fade fast at first, then slowly.",
+   "question": "Who studied the forgetting curve in 1885?",
+   "answer": "Hermann Ebbinghaus",
+   "wrong": [
+    "Ivan Pavlov",
+    "Sigmund Freud"
+   ]
+  },
+  {
+   "tag": "Mind",
+   "title": "Spaced review beats cramming",
+   "text": "Short reviews spread over days stick better than one long session.",
+   "question": "Which study style helps long-term memory more?",
+   "answer": "Short reviews spread over days",
+   "wrong": [
+    "One long cramming night",
+    "Rereading once"
+   ]
+  },
+  {
+   "tag": "Mind",
+   "title": "Multitasking is really task switching",
+   "text": "On demanding tasks the brain switches rapidly, and each switch costs time and accuracy.",
+   "question": "When people multitask on demanding tasks, what is the brain mostly doing?",
+   "answer": "Switching quickly between tasks",
+   "wrong": [
+    "Doing both at full speed",
+    "Resting one of them"
+   ]
+  },
+  {
+   "tag": "Mind",
+   "title": "Adults need 150 minutes of exercise a week",
+   "text": "The World Health Organization advises at least 150 minutes of moderate activity weekly.",
+   "question": "How many minutes of moderate activity a week does the WHO advise for adults?",
+   "answer": "At least 150",
+   "wrong": [
+    "At least 30",
+    "At least 400"
+   ]
+  },
+  {
+   "tag": "Tech",
+   "title": "Tap cards have no battery",
+   "text": "The reader's changing magnetic field pushes a current through the coil in the card, which is enough to power the chip, much like wireless phone charging.",
+   "question": "What powers a contactless card?",
+   "answer": "The reader's magnetic field",
+   "wrong": [
+    "A tiny battery",
+    "A solar strip"
+   ]
+  },
+  {
+   "tag": "Tech",
+   "title": "A card stripe is a tiny magnetic tape",
+   "text": "The dark stripe holds millions of magnetic particles, the same idea as a cassette tape. Swiping makes the changing field induce a voltage in the reader.",
+   "question": "What stores the data in a card's magnetic stripe?",
+   "answer": "Tiny magnetic particles",
+   "wrong": [
+    "A printed code",
+    "A small battery"
+   ]
+  },
+  {
+   "tag": "Tech",
+   "title": "Tap-to-pay works only a few centimetres away",
+   "text": "The magnetic field fades extremely fast with distance, so NFC works only within about 4 cm.",
+   "question": "About how close must a phone be for NFC?",
+   "answer": "A few centimetres",
+   "wrong": [
+    "About one metre",
+    "About ten metres"
+   ]
+  },
+  {
+   "tag": "Tech",
+   "title": "Metal can stop a card from working",
+   "text": "A metal plate behind a tag gets circulating currents that cancel the reader's field, so tags made for metal include a ferrite layer.",
+   "question": "Why can a tag fail when stuck directly on metal?",
+   "answer": "The metal cancels the reader's magnetic field",
+   "wrong": [
+    "Metal erases its memory",
+    "Metal makes the chip too hot"
+   ]
+  },
+  {
+   "tag": "Tech",
+   "title": "Chip payments use a new code every time",
+   "text": "The chip mixes the payment details with a secret key to make a code that is only valid once, so a recorded code is useless.",
+   "question": "Why can a recorded chip payment not be reused?",
+   "answer": "The code works only for that payment",
+   "wrong": [
+    "Codes expire after a week",
+    "The code is always the same"
+   ]
+  },
+  {
+   "tag": "Tech",
+   "title": "Many car park barriers sense cars with a wire in the road",
+   "text": "A loop of wire under the road rings at a set frequency. A car's metal changes it, and the detector notices.",
+   "question": "How does a car park barrier often know a car is under it?",
+   "answer": "A wire loop in the road senses the metal",
+   "wrong": [
+    "A camera in the barrier",
+    "A scale under the road"
+   ]
+  },
+  {
+   "tag": "Tech",
+   "title": "The last digit of a card number is a check",
+   "text": "It is worked out from the other digits using the Luhn method, so a typing mistake is caught at once.",
+   "question": "What is the last digit of a card number for?",
+   "answer": "To catch typing mistakes",
+   "wrong": [
+    "To show the bank's country",
+    "To show the expiry date"
+   ]
+  },
+  {
+   "tag": "Tech",
+   "title": "Visa card numbers start with a 4",
+   "text": "The first digit shows the card network. Mastercard numbers usually start with 5 or 2.",
+   "question": "Which digit do Visa card numbers start with?",
+   "answer": "4",
+   "wrong": [
+    "5",
+    "3"
+   ]
+  },
+  {
+   "tag": "Tech",
+   "title": "Old 125 kHz door fobs just announce a number",
+   "text": "They send the same ID to any reader that asks, so a cheap copier can repeat it. Newer cards use challenge and response.",
+   "question": "What does a basic 125 kHz fob send?",
+   "answer": "The same ID number every time",
+   "wrong": [
+    "A new code each time",
+    "Nothing until you press a button"
+   ]
+  },
+  {
+   "tag": "Tech",
+   "title": "A chip can keep a secret it cannot be asked for",
+   "text": "A card chip holds a secret key. There is no command to read it out, only to use it to make answers.",
+   "question": "What does a chip card keep inside that cannot be read out?",
+   "answer": "A secret key",
+   "wrong": [
+    "A copy of your PIN in plain text",
+    "Your photo"
+   ]
+  },
+  {
+   "tag": "Science",
+   "title": "A pool looks shallower than it is",
+   "text": "Light bends as it leaves the water, so the bottom seems about a quarter closer to the surface.",
+   "question": "How does the bottom of a pool look from above?",
+   "answer": "Shallower than it really is",
+   "wrong": [
+    "Deeper than it really is",
+    "Exactly as deep"
+   ]
+  },
+  {
+   "tag": "Science",
+   "title": "Light is slower in water",
+   "text": "Light travels at about 225,000 km/s in water, a quarter slower than in a vacuum.",
+   "question": "In which of these does light travel slowest?",
+   "answer": "Water",
+   "wrong": [
+    "Air",
+    "Empty space"
+   ]
+  },
+  {
+   "tag": "Science",
+   "title": "A cut diamond traps light",
+   "text": "Diamond bends light so strongly that light inside is reflected totally at most surfaces and returns out of the top. That is the sparkle.",
+   "question": "Why does a cut diamond sparkle so much?",
+   "answer": "Light is trapped by total internal reflection",
+   "wrong": [
+    "It makes its own light",
+    "It is coated in silver"
+   ]
+  },
+  {
+   "tag": "Tech",
+   "title": "Optical fibres carry the internet as light",
+   "text": "Pulses of light bounce down thin glass threads by total internal reflection. Most intercontinental data crosses the oceans this way.",
+   "question": "What keeps light inside an optical fibre?",
+   "answer": "Total internal reflection",
+   "wrong": [
+    "A mirror coating",
+    "Magnets"
+   ]
+  },
+  {
+   "tag": "Science",
+   "title": "The second rainbow has its colours reversed",
+   "text": "A faint second bow forms when light reflects twice inside the raindrops. Red ends up on the inside.",
+   "question": "In a double rainbow, the outer bow's colours are...",
+   "answer": "In reverse order",
+   "wrong": [
+    "In the same order",
+    "All white"
+   ]
+  },
+  {
+   "tag": "Science",
+   "title": "Metals are shiny because of free electrons",
+   "text": "Free electrons in a metal respond to light and send it back out, which is why polished metal makes a good mirror.",
+   "question": "Why are metals shiny?",
+   "answer": "Free electrons send the light back",
+   "wrong": [
+    "They are always warm",
+    "They contain tiny mirrors"
+   ]
+  },
+  {
+   "tag": "Science",
+   "title": "A mirage is bent light",
+   "text": "Hot air near a road bends light from the sky upward into your eyes, so it looks like a pool of water.",
+   "question": "What causes a mirage on a hot road?",
+   "answer": "Hot air bends light from the sky",
+   "wrong": [
+    "Real puddles that dry fast",
+    "Dust that glows"
+   ]
+  },
+  {
+   "tag": "Space",
+   "title": "You still see the Sun after it has set",
+   "text": "The atmosphere bends sunlight over the horizon by about the Sun's own width, so you see it slightly after it has really dipped below.",
+   "question": "Why does the Sun seem to be above the horizon after it has set?",
+   "answer": "The atmosphere bends its light",
+   "wrong": [
+    "Light reflects off the Moon",
+    "The Sun moves faster at sunset"
+   ]
+  },
+  {
+   "tag": "Space",
+   "title": "Mirrors on the Moon measure its distance",
+   "text": "Apollo astronauts left reflectors on the Moon. Lasers bounced off them measure the distance to within centimetres.",
+   "question": "How do we measure the Moon's distance to within centimetres?",
+   "answer": "Lasers bounced off mirrors left on the Moon",
+   "wrong": [
+    "A very long tape measure",
+    "Radio from passing planes"
+   ]
+  },
+  {
+   "tag": "Nature",
+   "title": "Antibiotic resistance is evolution happening now",
+   "text": "A few bacteria already have a mutation that lets them survive a drug. The drug kills the rest, and the survivors multiply.",
+   "question": "Why do bacteria become resistant to antibiotics?",
+   "answer": "Resistant ones survive and multiply",
+   "wrong": [
+    "Each bacterium learns to resist",
+    "The drug turns into food"
+   ]
+  },
+  {
+   "tag": "Animals",
+   "title": "A mule is a horse and a donkey",
+   "text": "A horse has 64 chromosomes and a donkey 62, so a mule has 63. The odd number means it is nearly always sterile.",
+   "question": "A mule is the offspring of which two animals?",
+   "answer": "A horse and a donkey",
+   "wrong": [
+    "A horse and a zebra",
+    "A cow and a horse"
+   ]
+  },
+  {
+   "tag": "Animals",
+   "title": "A liger is a lion and a tiger",
+   "text": "A liger has a male lion father and a tigress mother. A tigon has a tiger father and a lioness mother.",
+   "question": "What do you call the offspring of a male lion and a tigress?",
+   "answer": "A liger",
+   "wrong": [
+    "A tigon",
+    "A leopon"
+   ]
+  },
+  {
+   "tag": "Animals",
+   "title": "Humans and chimps share an ancestor",
+   "text": "We did not come from chimps. Both lines split from a common ancestor about 6 to 7 million years ago.",
+   "question": "Did humans evolve from chimpanzees?",
+   "answer": "No, we share a common ancestor",
+   "wrong": [
+    "Yes, directly",
+    "No, chimps came from humans"
+   ]
+  },
+  {
+   "tag": "Animals",
+   "title": "Whales are related to hippos",
+   "text": "The closest living relatives of whales are hippos. Their common ancestor was a land animal.",
+   "question": "Which land animal is the whale's closest living relative?",
+   "answer": "The hippopotamus",
+   "wrong": [
+    "The elephant",
+    "The seal"
+   ]
+  },
+  {
+   "tag": "Animals",
+   "title": "Darwin's finches all came from one ancestor",
+   "text": "About 15 finch species live on the Galápagos Islands, all descended from one species that arrived there.",
+   "question": "How many ancestor species did Darwin's finches come from?",
+   "answer": "One",
+   "wrong": [
+    "Fifteen",
+    "Three"
+   ]
+  },
+  {
+   "tag": "Nature",
+   "title": "Some plants form a new species in one generation",
+   "text": "If a plant's chromosomes double, it is at once cut off from its parent species, since their hybrids are sterile.",
+   "question": "What can make a new plant species in a single generation?",
+   "answer": "Doubling its chromosomes",
+   "wrong": [
+    "Growing taller",
+    "Getting more sunlight"
+   ]
+  },
+  {
+   "tag": "Science",
+   "title": "Scientists have watched bacteria evolve for decades",
+   "text": "Since 1988, Richard Lenski's team has grown E. coli for over 75,000 generations, and seen new traits appear.",
+   "question": "Which organism was grown for over 75,000 generations in a famous experiment?",
+   "answer": "E. coli bacteria",
+   "wrong": [
+    "Fruit flies",
+    "Yeast"
+   ]
+  },
+  {
+   "tag": "Body",
+   "title": "Adults digesting milk is a recent change",
+   "text": "In groups with a long history of dairy farming, the ability to digest milk as an adult became common in just the last 10,000 years or so.",
+   "question": "Which adult ability spread in dairy-farming groups in the last 10,000 years?",
+   "answer": "Digesting milk",
+   "wrong": [
+    "Seeing in the dark",
+    "Breathing underwater"
+   ]
+  },
+  {
+   "tag": "Animals",
+   "title": "Tiktaalik was a fish with wrist bones",
+   "text": "This fossil, about 375 million years old, had a neck and wrist-like bones, a step between fish and four-legged animals.",
+   "question": "Which 375 million year old fossil fish had wrist-like bones?",
+   "answer": "Tiktaalik",
+   "wrong": [
+    "Pakicetus",
+    "Archaeopteryx"
+   ]
+  },
+  {
+   "tag": "Nature",
+   "title": "Most species have no name yet",
+   "text": "Scientists have named about 2 million species, but estimates of the total run to many millions more.",
+   "question": "About how many species have scientists named?",
+   "answer": "About 2 million",
+   "wrong": [
+    "About 200,000",
+    "About 20 million"
+   ]
+  },
+  {
+   "tag": "Tech",
+   "title": "Ada Lovelace wrote the first published program",
+   "text": "In 1843 she published a method for Charles Babbage's Analytical Engine to calculate Bernoulli numbers.",
+   "question": "Who published the first computer program in 1843?",
+   "answer": "Ada Lovelace",
+   "wrong": [
+    "Alan Turing",
+    "Grace Hopper"
+   ]
+  },
+  {
+   "tag": "Tech",
+   "title": "Grace Hopper made one of the first compilers",
+   "text": "In 1952 her team's A-0 system turned a program into machine code, an early step toward languages like English.",
+   "question": "Who led the team that built one of the first compilers in 1952?",
+   "answer": "Grace Hopper",
+   "wrong": [
+    "Ada Lovelace",
+    "Dennis Ritchie"
+   ]
+  },
+  {
+   "tag": "Tech",
+   "title": "JavaScript was first prototyped in about ten days",
+   "text": "Brendan Eich made the first version at Netscape in May 1995.",
+   "question": "About how long did the first JavaScript prototype take?",
+   "answer": "About ten days",
+   "wrong": [
+    "About ten months",
+    "About ten years"
+   ]
+  },
+  {
+   "tag": "Tech",
+   "title": "Python is named after a comedy group",
+   "text": "Creator Guido van Rossum named it after Monty Python, not the snake.",
+   "question": "After what is Python named?",
+   "answer": "The Monty Python comedy group",
+   "wrong": [
+    "The snake",
+    "A Greek god"
+   ]
+  },
+  {
+   "tag": "Tech",
+   "title": "A processor only runs machine code",
+   "text": "Every other language is translated into machine code, or run by a program that is.",
+   "question": "What does a processor actually run?",
+   "answer": "Machine code",
+   "wrong": [
+    "Python code",
+    "Plain English"
+   ]
+  },
+  {
+   "tag": "Tech",
+   "title": "A compiler can be written in its own language",
+   "text": "Once a language works, its compiler is often rewritten in it. The old one builds the new, which then compiles itself. This is called bootstrapping.",
+   "question": "What is it called when a compiler is used to build a better version of itself?",
+   "answer": "Bootstrapping",
+   "wrong": [
+    "Debugging",
+    "Refactoring"
+   ]
+  },
+  {
+   "tag": "Tech",
+   "title": "Lua means moon in Portuguese",
+   "text": "Lua was made in Brazil in 1993. Roblox's language, Luau, is built from it.",
+   "question": "What does Lua mean in Portuguese?",
+   "answer": "Moon",
+   "wrong": [
+    "Star",
+    "Game"
+   ]
+  },
+  {
+   "tag": "Tech",
+   "title": "Kotlin is named after an island",
+   "text": "It is named after Kotlin Island near Saint Petersburg, where JetBrains has a team.",
+   "question": "Kotlin is named after an island near which city?",
+   "answer": "Saint Petersburg",
+   "wrong": [
+    "Moscow",
+    "Vladivostok"
+   ]
+  },
+  {
+   "tag": "Tech",
+   "title": "Python uses indentation as part of its syntax",
+   "text": "The lexer turns the spaces at the start of a line into tokens that mark where blocks of code begin and end.",
+   "question": "Which language uses indentation to mark blocks of code?",
+   "answer": "Python",
+   "wrong": [
+    "C",
+    "Java"
+   ]
+  },
+  {
+   "tag": "Tech",
+   "title": "Thousands of programming languages exist",
+   "text": "Thousands have been created, most by small teams or one person. Only a few dozen are widely used.",
+   "question": "About how many programming languages have been created?",
+   "answer": "Thousands",
+   "wrong": [
+    "About 20",
+    "About 100"
    ]
   }
  ]
