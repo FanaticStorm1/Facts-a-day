@@ -271,7 +271,12 @@
       {
        "h": "Why a balloon sticks to a wall",
        "t": "A charged balloon sticks to a wall that has no charge at all. The balloon's negative charge pushes the wall's electrons a tiny distance away, so the wall surface nearest the balloon becomes slightly positive. Opposite charges attract. The near side is closer than the far side, and closer charges pull harder, so the pull wins.",
-       "y": "Nothing new was added to the wall. Its charge only shifted a little. This is called polarisation, and it is why charged objects can pick up neutral bits of paper."
+       "y": "Nothing new was added to the wall. Its charge only shifted a little. This is called polarisation, and it is why charged objects can pick up neutral bits of paper.",
+       "go": {
+        "c": "polarization",
+        "l": 4,
+        "n": "Polarization of matter: charges shifting in a field"
+       }
       },
       {
        "h": "Conductors and insulators",
@@ -1903,7 +1908,12 @@
       {
        "h": "The water analogy",
        "t": "Think of a water pump. Voltage is like the pressure, and current is like the flow. A bigger pressure pushes more flow through the same pipe. Another picture is height: water runs downhill only if there is a height difference.",
-       "y": "Why does current need a voltage difference? Without a difference there is no push, like water in a level pond. This is why a bird on a single power line is safe. Both feet are at the same voltage, so almost no current goes through it."
+       "y": "Why does current need a voltage difference? Without a difference there is no push, like water in a level pond. This is why a bird on a single power line is safe. Both feet are at the same voltage, so almost no current goes through it.",
+       "go": {
+        "c": "phyto",
+        "l": 2,
+        "n": "A plant root runs on voltage"
+       }
       },
       {
        "h": "Measuring voltage",
@@ -4328,7 +4338,12 @@
       },
       {
        "h": "Ions attract",
-       "t": "Charged atoms are called ions. Positive and negative ions attract each other strongly. Many ions pack into a regular lattice, like sodium chloride (table salt), NaCl."
+       "t": "Charged atoms are called ions. Positive and negative ions attract each other strongly. Many ions pack into a regular lattice, like sodium chloride (table salt), NaCl.",
+       "go": {
+        "c": "polarization",
+        "l": 4,
+        "n": "Why water pulls ionic crystals apart"
+       }
       },
       {
        "h": "Properties",
@@ -4592,11 +4607,21 @@
       },
       {
        "h": "Polar molecules",
-       "t": "A molecule is polar if its bond polarities do not cancel out. Water is polar. CO₂ has polar bonds but it is linear and symmetrical, so they cancel and the molecule is non-polar overall."
+       "t": "A molecule is polar if its bond polarities do not cancel out. Water is polar. CO₂ has polar bonds but it is linear and symmetrical, so they cancel and the molecule is non-polar overall.",
+       "go": {
+        "c": "polarization",
+        "l": 5,
+        "n": "Polar molecules: shape, dipoles and log Kow"
+       }
       },
       {
        "h": "Forces between molecules",
-       "t": "Polar molecules attract each other more. Water molecules form hydrogen bonds, where a hydrogen attached to oxygen is attracted to a lone pair on another molecule. That is why water, a small molecule, boils as high as 100 °C."
+       "t": "Polar molecules attract each other more. Water molecules form hydrogen bonds, where a hydrogen attached to oxygen is attracted to a lone pair on another molecule. That is why water, a small molecule, boils as high as 100 °C.",
+       "go": {
+        "c": "phyto",
+        "l": 4,
+        "n": "Why polarity decides what a plant can take up"
+       }
       }
      ],
      "quiz": [
@@ -7525,7 +7550,12 @@
       {
        "h": "Light as rays",
        "t": "A light wave spreads out, but objects like mirrors, lenses and people are thousands of times bigger than its wavelength. At that size we can draw light as straight lines called rays, which is easier. In one clear material light travels in straight lines, which is why shadows have sharp edges.",
-       "y": "When does the ray picture fail? When light meets something about as small as its wavelength, such as a very narrow slit. Then the wave spreads out, which is called diffraction. It is why a CD shows colours."
+       "y": "When does the ray picture fail? When light meets something about as small as its wavelength, such as a very narrow slit. Then the wave spreads out, which is called diffraction. It is why a CD shows colours.",
+       "go": {
+        "c": "polarization",
+        "l": 0,
+        "n": "Light waves have a direction: polarization"
+       }
       },
       {
        "h": "The visible slice",
@@ -7785,6 +7815,11 @@
           "s": 10
          }
         ]
+       },
+       "go": {
+        "c": "polarization",
+        "l": 2,
+        "n": "Reflected light is polarized: Brewster's angle"
        }
       },
       {
@@ -8206,6 +8241,11 @@
           "s": 10
          }
         ]
+       },
+       "go": {
+        "c": "polarization",
+        "l": 3,
+        "n": "Crystals that bend two polarizations differently"
        }
       },
       {
@@ -8477,6 +8517,11 @@
           "a": "r"
          }
         ]
+       },
+       "go": {
+        "c": "polarization",
+        "l": 4,
+        "n": "Why water has n = 1.33 but a dielectric constant of 80"
        }
       },
       {
@@ -11936,6 +11981,3684 @@
        "w": [
         "C",
         "Assembly"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phyto",
+   "title": "Phytoremediation: cleaning ground with plants",
+   "tag": "Environment",
+   "level": "Intermediate",
+   "summary": "How plants and root microbes take up, break down or lock away metals and chemical pollutants. The chemistry and physics inside the root, the plants that break the rules, what went wrong, and real case studies.",
+   "lessons": [
+    {
+     "title": "The idea and how it began",
+     "blocks": [
+      {
+       "h": "The idea",
+       "t": "Phytoremediation comes from the Greek phyto, plant, and the Latin remedium, to restore. It means using living plants, together with the microbes that live around their roots, to remove, break down, hold in place or make harmless the contaminants in soil, water or air. The method needs no engine. The energy comes from sunlight.",
+       "y": "Why would a plant do this? It does not do it to help us. Roots take in whatever dissolved substances are in the water they need, and chemicals that look like nutrients get taken in by accident. A plant also feeds the microbes around its roots with sugar. Phytoremediation is the art of finding where those side effects are useful.",
+       "fig": {
+        "w": 320,
+        "h": 160,
+        "cap": "Five ways plants are used. Most real projects mix several.",
+        "i": [
+         {
+          "k": "r",
+          "x": 10,
+          "y": 12,
+          "w": 94,
+          "h": 56,
+          "c": "acc"
+         },
+         {
+          "k": "t",
+          "x": 57,
+          "y": 24,
+          "t": "Extraction",
+          "s": 10
+         },
+         {
+          "k": "t",
+          "x": 57,
+          "y": 42,
+          "t": "roots take it up,",
+          "c": "dim",
+          "s": 8
+         },
+         {
+          "k": "t",
+          "x": 57,
+          "y": 54,
+          "t": "plant is harvested",
+          "c": "dim",
+          "s": 8
+         },
+         {
+          "k": "r",
+          "x": 113,
+          "y": 12,
+          "w": 94,
+          "h": 56,
+          "c": "acc"
+         },
+         {
+          "k": "t",
+          "x": 160,
+          "y": 24,
+          "t": "Stabilization",
+          "s": 10
+         },
+         {
+          "k": "t",
+          "x": 160,
+          "y": 42,
+          "t": "roots hold it",
+          "c": "dim",
+          "s": 8
+         },
+         {
+          "k": "t",
+          "x": 160,
+          "y": 54,
+          "t": "in place",
+          "c": "dim",
+          "s": 8
+         },
+         {
+          "k": "r",
+          "x": 216,
+          "y": 12,
+          "w": 94,
+          "h": 56,
+          "c": "acc"
+         },
+         {
+          "k": "t",
+          "x": 263,
+          "y": 24,
+          "t": "Rhizofiltration",
+          "s": 10
+         },
+         {
+          "k": "t",
+          "x": 263,
+          "y": 42,
+          "t": "roots clean",
+          "c": "dim",
+          "s": 8
+         },
+         {
+          "k": "t",
+          "x": 263,
+          "y": 54,
+          "t": "flowing water",
+          "c": "dim",
+          "s": 8
+         },
+         {
+          "k": "r",
+          "x": 62,
+          "y": 84,
+          "w": 94,
+          "h": 56,
+          "c": "acc"
+         },
+         {
+          "k": "t",
+          "x": 109,
+          "y": 96,
+          "t": "Degradation",
+          "s": 10
+         },
+         {
+          "k": "t",
+          "x": 109,
+          "y": 114,
+          "t": "microbes and enzymes",
+          "c": "dim",
+          "s": 8
+         },
+         {
+          "k": "t",
+          "x": 109,
+          "y": 126,
+          "t": "break it down",
+          "c": "dim",
+          "s": 8
+         },
+         {
+          "k": "r",
+          "x": 168,
+          "y": 84,
+          "w": 94,
+          "h": 56,
+          "c": "acc"
+         },
+         {
+          "k": "t",
+          "x": 215,
+          "y": 96,
+          "t": "Volatilization",
+          "s": 10
+         },
+         {
+          "k": "t",
+          "x": 215,
+          "y": 114,
+          "t": "leaves release",
+          "c": "dim",
+          "s": 8
+         },
+         {
+          "k": "t",
+          "x": 215,
+          "y": 126,
+          "t": "it as a gas",
+          "c": "dim",
+          "s": 8
+         }
+        ]
+       }
+      },
+      {
+       "h": "How people found out",
+       "t": "Long before the cleanup idea, prospectors used plants as signposts. In Katanga, in the Democratic Republic of the Congo, certain flowers grow only on copper-rich ground, and were called copper flowers. In 1885 a German researcher, Baumann, reported plants growing on zinc ores that held a surprising amount of zinc. In 1948 two Italian botanists found a Tuscan plant, Alyssum bertolonii, that held nickel in its leaves. In 1976 French scientists showed that a New Caledonian tree, Sebertia acuminata, had a blue-green latex that was about 25 percent nickel by dry weight. In 1977 Robert Brooks gave such plants a name: hyperaccumulators.",
+       "y": "Then came the leap. In 1983 Rufus Chaney suggested that these plants could be used to clean metal-polluted soil. The word phytoremediation spread in the early 1990s, and the first companies and field trials followed. That was about a century after the first zinc plant was reported."
+      },
+      {
+       "h": "Why plants and not diggers",
+       "t": "The standard way to clean soil is dig and dump: excavate it and truck it to a landfill, or wash it. It works at once, but it is costly, destroys the soil's structure and life, and often just moves the problem. Groundwater is usually cleaned by pump and treat. Plants work in place. They cost little to run, cover bare ground so wind and rain do not spread the contamination, and make the site look alive. The price is time and reach: plants clean slowly, only as deep as their roots go, and only where the contamination is not so strong that it kills them.",
+       "y": "Why is soil so hard to clean at all? Soil is not an empty box. It is a mix of mineral grains, rotting plant matter, water, air and living things, and contaminants stick to it in complicated ways. That sticking is the subject of the next lesson."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "What does phytoremediation mean?",
+       "a": "Using plants to clean contaminated soil or water",
+       "w": [
+        "Growing food in factories",
+        "Burning waste to make power"
+       ]
+      },
+      {
+       "q": "Why do plants take up contaminants?",
+       "a": "They take any dissolved substance in their water, including look-alikes of nutrients",
+       "w": [
+        "They are trying to clean the soil",
+        "They need the contaminants as food"
+       ]
+      },
+      {
+       "q": "Which method releases the contaminant as a gas?",
+       "a": "Volatilization",
+       "w": [
+        "Stabilization",
+        "Rhizofiltration"
+       ]
+      },
+      {
+       "q": "Which method holds the contaminant in place?",
+       "a": "Stabilization",
+       "w": [
+        "Extraction",
+        "Volatilization"
+       ]
+      },
+      {
+       "q": "What was unusual about Sebertia acuminata?",
+       "a": "Its latex is about 25 percent nickel",
+       "w": [
+        "It grows underwater",
+        "It makes its own light"
+       ]
+      },
+      {
+       "q": "What is the main weakness of phytoremediation compared with digging?",
+       "a": "It is slow and only reaches as deep as the roots",
+       "w": [
+        "It is always more costly",
+        "It needs a big power supply"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "What is in the ground and why it stays there",
+     "blocks": [
+      {
+       "h": "Two kinds of problem",
+       "t": "Contaminants fall into two groups that need opposite approaches. Elements, such as lead, cadmium, arsenic, zinc and mercury, and radioactive atoms like cesium-137, cannot be destroyed. You can only move them, lock them up, or change their chemical form. Organic compounds, such as oil, solvents like TCE, pesticides and explosives like TNT, are molecules built on carbon. They can be broken into carbon dioxide and water. So for metals the aim is to remove or immobilise, and for organics the aim is to destroy.",
+       "y": "Why can metals not be destroyed? A chemical reaction rearranges atoms but never changes them. Only nuclear decay changes an atom, and radioactive atoms decay on their own clock. Cesium-137 has a half-life of about 30 years, and no plant can speed that up. All a plant can do is move the cesium out of the soil.",
+       "go": {
+        "c": "bonding",
+        "l": 0,
+        "n": "Atoms and electrons: why atoms do not change in reactions"
+       }
+      },
+      {
+       "h": "What soil really is",
+       "t": "A good loam is roughly 45 percent mineral grains, 5 percent organic matter, and the rest air and water in equal shares. Clay particles are tiny plates, less than 2 micrometres across, whose surface carries a negative charge. Humus, the dark rotted matter, is also negatively charged. Opposite charges attract, so positive ions such as Zn²⁺, Cd²⁺, Pb²⁺, Cu²⁺ and Cs⁺ are held on these surfaces. The amount of positive charge a soil can hold is its cation exchange capacity. Sand holds little. Clay and humus hold a lot.",
+       "y": "Why is the attraction held loosely? These ions are not bonded to the clay. They sit on the surface held by the attraction of charges, the same kind of force as a charged balloon on a wall. Other positive ions, especially H⁺ in acid, can take their places. That swap is what releases metals.",
+       "fig": {
+        "w": 320,
+        "h": 125,
+        "cap": "Negatively charged clay holds positive metal ions.",
+        "i": [
+         {
+          "k": "r",
+          "x": 15,
+          "y": 70,
+          "w": 290,
+          "h": 26,
+          "c": "dim",
+          "f": "dim"
+         },
+         {
+          "k": "t",
+          "x": 160,
+          "y": 83,
+          "t": "clay plate: surface carries negative charge",
+          "c": "dim",
+          "s": 9
+         },
+         {
+          "k": "t",
+          "x": 30,
+          "y": 62,
+          "t": "−",
+          "c": "neg",
+          "s": 12
+         },
+         {
+          "k": "t",
+          "x": 60,
+          "y": 62,
+          "t": "−",
+          "c": "neg",
+          "s": 12
+         },
+         {
+          "k": "t",
+          "x": 90,
+          "y": 62,
+          "t": "−",
+          "c": "neg",
+          "s": 12
+         },
+         {
+          "k": "t",
+          "x": 120,
+          "y": 62,
+          "t": "−",
+          "c": "neg",
+          "s": 12
+         },
+         {
+          "k": "t",
+          "x": 150,
+          "y": 62,
+          "t": "−",
+          "c": "neg",
+          "s": 12
+         },
+         {
+          "k": "t",
+          "x": 180,
+          "y": 62,
+          "t": "−",
+          "c": "neg",
+          "s": 12
+         },
+         {
+          "k": "t",
+          "x": 210,
+          "y": 62,
+          "t": "−",
+          "c": "neg",
+          "s": 12
+         },
+         {
+          "k": "t",
+          "x": 240,
+          "y": 62,
+          "t": "−",
+          "c": "neg",
+          "s": 12
+         },
+         {
+          "k": "t",
+          "x": 270,
+          "y": 62,
+          "t": "−",
+          "c": "neg",
+          "s": 12
+         },
+         {
+          "k": "o",
+          "x": 45,
+          "y": 46,
+          "r": 7,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 9
+         },
+         {
+          "k": "o",
+          "x": 105,
+          "y": 46,
+          "r": 7,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 9
+         },
+         {
+          "k": "o",
+          "x": 225,
+          "y": 46,
+          "r": 7,
+          "c": "pos",
+          "f": "pos",
+          "t": "+",
+          "s": 9
+         },
+         {
+          "k": "t",
+          "x": 160,
+          "y": 14,
+          "t": "metal ions held on the plate by electric attraction",
+          "c": "dim",
+          "s": 10
+         },
+         {
+          "k": "t",
+          "x": 160,
+          "y": 112,
+          "t": "acid (extra H⁺) swaps places with the metal ions and sets them free",
+          "c": "acc",
+          "s": 10
+         }
+        ]
+       },
+       "go": {
+        "c": "electricity",
+        "l": 1,
+        "n": "Coulomb's law: the force that holds ions on clay"
+       }
+      },
+      {
+       "h": "Bioavailability: what a plant can reach",
+       "t": "The total amount of a metal in soil is not what a plant can take. Roughly, a metal is in one of four places: dissolved in the soil water, held loosely on surfaces (exchangeable), bound to iron oxides and organic matter, or locked inside mineral grains. Roots and microbes reach the first two. This is why a soil test that says 500 mg/kg of lead may mean almost nothing for a plant.",
+       "y": "What controls it? Mostly pH. In acid soil there is plenty of H⁺ to push metals off the clay, so cadmium and zinc become far more available below about pH 6. In alkaline soil they form insoluble hydroxides and carbonates. Lead is held very strongly by organic matter and phosphate, which is why it is among the hardest metals to pull out with plants. And over the years the contaminants creep into the smallest pores and bind harder. This is called aging, and it is why old contamination is often harder to clean than fresh."
+      },
+      {
+       "h": "Form matters as much as amount",
+       "t": "Many elements have forms with very different behaviour. Chromium as Cr(VI) is toxic and dissolves easily, but Cr(III) is much less toxic and mostly insoluble. Arsenic as arsenate and as arsenite uses different routes into plants. Mercury can be turned by microbes into methylmercury, which builds up in fish. So some cleanups do not remove the element at all. They change it to a form that is less toxic or less mobile.",
+       "y": "What does this tell you about a cleanup? You cannot judge it by one number. A good plan asks what form the element is in now, what form it will be in after the plants and microbes work on it, and where it ends up."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "Why can plants not destroy lead or cadmium?",
+       "a": "They are elements, and chemical reactions do not change atoms",
+       "w": [
+        "Plants have no enzymes",
+        "The elements are too heavy"
+       ]
+      },
+      {
+       "q": "Why does clay hold metal ions?",
+       "a": "Clay carries a negative charge that attracts positive ions",
+       "w": [
+        "Clay is magnetic",
+        "Clay is sticky like glue"
+       ]
+      },
+      {
+       "q": "What does lower pH do to metals on clay?",
+       "a": "Releases them, because H⁺ replaces them on the surface",
+       "w": [
+        "Locks them in place",
+        "Destroys them"
+       ]
+      },
+      {
+       "q": "Why can a soil test of 500 mg/kg mean little for a plant?",
+       "a": "Most of the metal may be bound where roots cannot reach",
+       "w": [
+        "The test is always wrong",
+        "Plants cannot take up metals at all"
+       ]
+      },
+      {
+       "q": "Which is true of cesium-137?",
+       "a": "It decays with a half-life of about 30 years whatever the plants do",
+       "w": [
+        "Plants can destroy it",
+        "It is not an element"
+       ]
+      },
+      {
+       "q": "Which form of chromium is mobile and toxic?",
+       "a": "Cr(VI)",
+       "w": [
+        "Cr(III)",
+        "Neither"
+       ]
+      },
+      {
+       "q": "What is aging of contamination?",
+       "a": "Over time it binds tighter in tiny pores and becomes harder to reach",
+       "w": [
+        "It becomes more toxic",
+        "It evaporates"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How a root takes things in",
+     "blocks": [
+      {
+       "h": "From soil to xylem",
+       "t": "Water and the substances dissolved in it enter at the root hairs, tiny extensions that give the root huge surface area. Then they travel through the cortex toward the xylem, the plant's water pipes at the centre. There are two routes. In the apoplast the water flows through the cell walls and the spaces between cells, almost freely. In the symplast it goes through the cells themselves, from one to the next through tiny channels. But at the endodermis there is a checkpoint: a waxy band called the Casparian strip seals the walls, so even the apoplast flow must now cross a cell membrane.",
+       "y": "Why does the plant have a checkpoint? Membranes are where the plant chooses. Every substance must pass through a transporter protein or slip through the oily membrane itself. So a contaminant gets into the xylem only if it fits a transporter or is oily enough to pass. The rest of this course is about those two doors.",
+       "fig": {
+        "w": 320,
+        "h": 180,
+        "cap": "Looking down on a root. The Casparian strip makes everything cross a membrane.",
+        "i": [
+         {
+          "k": "o",
+          "x": 150,
+          "y": 80,
+          "r": 72,
+          "c": "dim"
+         },
+         {
+          "k": "o",
+          "x": 150,
+          "y": 80,
+          "r": 48,
+          "c": "dim"
+         },
+         {
+          "k": "o",
+          "x": 150,
+          "y": 80,
+          "r": 18,
+          "c": "acc",
+          "f": "acc"
+         },
+         {
+          "k": "t",
+          "x": 150,
+          "y": 80,
+          "t": "xylem",
+          "c": "dim",
+          "s": 8
+         },
+         {
+          "k": "l",
+          "x": 150,
+          "y": 8,
+          "x2": 150,
+          "y2": 32,
+          "c": "warn"
+         },
+         {
+          "k": "t",
+          "x": 215,
+          "y": 12,
+          "t": "Casparian strip",
+          "c": "warn",
+          "s": 10
+         },
+         {
+          "k": "a",
+          "x": 20,
+          "y": 56,
+          "x2": 106,
+          "y2": 56,
+          "c": "acc"
+         },
+         {
+          "k": "t",
+          "x": 30,
+          "y": 44,
+          "t": "apoplast: through walls",
+          "c": "acc",
+          "s": 9,
+          "a": "l"
+         },
+         {
+          "k": "a",
+          "x": 20,
+          "y": 106,
+          "x2": 106,
+          "y2": 106,
+          "c": "pos"
+         },
+         {
+          "k": "t",
+          "x": 30,
+          "y": 120,
+          "t": "symplast: through cells",
+          "c": "pos",
+          "s": 9,
+          "a": "l"
+         },
+         {
+          "k": "t",
+          "x": 150,
+          "y": 168,
+          "t": "water must cross a cell membrane at the endodermis",
+          "c": "dim",
+          "s": 10
+         }
+        ]
+       }
+      },
+      {
+       "h": "The pull from above",
+       "t": "Most of the flow in the xylem is pulled, not pushed. Water evaporates from the leaves through small pores called stomata. Because water molecules stick to each other, they are pulled up the narrow pipes in one connected column, a process called cohesion and tension. Dissolved ions and small molecules ride along in the transpiration stream. A sunflower may move a litre or so a day. A big tree on a hot day can move hundreds of litres.",
+       "y": "Why do water molecules stick together? Water is polar. Each molecule has a slightly negative oxygen end and slightly positive hydrogen ends, and these ends attract neighbouring molecules and form hydrogen bonds. It is strong enough to hold a column of water up a tree more than 100 m tall, like the coast redwoods.",
+       "go": {
+        "c": "polarization",
+        "l": 5,
+        "n": "Polar molecules and hydrogen bonds"
+       }
+      },
+      {
+       "h": "Electricity at the root",
+       "t": "A root cell keeps its inside about 120 mV or more negative compared with the soil water. It does this with proton pumps in the membrane, which use energy to push H⁺ ions out. Every H⁺ pumped out carries one positive charge away, which leaves the inside negative. A negative inside pulls positive ions in through channels and transporters. If an ion can flow freely, the voltage can hold a much higher concentration inside than outside: about 10 to the power of (charge × voltage / 59 mV).",
+       "f": "concentration ratio = 10^(z × V / 59 mV)",
+       "y": "How big is that? For a divalent ion like Zn²⁺ or Cd²⁺, z = 2. With V = 150 mV the ratio is 10^(2 × 150 / 59) = about 10⁵. In principle the voltage alone can hold the ion 100,000 times more concentrated inside the cell. This is why roots can collect metal from very dilute soil water. The pumps also make the soil next to the root more acid by one or two pH units, which, as you saw, frees metals from clay.",
+       "go": {
+        "c": "electricity",
+        "l": 3,
+        "n": "Voltage: energy given to each coulomb of charge"
+       }
+      },
+      {
+       "h": "Look-alikes: how toxic elements sneak in",
+       "t": "Transporters recognise size and charge, not toxicity. Cadmium Cd²⁺ looks like zinc Zn²⁺ and calcium Ca²⁺, so it enters by their transporters. Arsenate, AsO₄³⁻, looks like phosphate, PO₄³⁻, so it enters through the phosphate transporters. Arsenite, As(OH)₃, is neutral and slips in through water channels called aquaporins. Selenate looks like sulfate. Radiocesium Cs⁺ looks like potassium K⁺. Radiostrontium Sr²⁺ looks like calcium.",
+       "y": "What happened after Chernobyl? Farmers added potassium fertiliser to fields. The potassium K⁺ competes with Cs⁺ for the same transporters, so crops took up less radiocesium and less of it reached the food. It is a plain example of molecular mimicry used in reverse."
+      },
+      {
+       "h": "Roots change the soil around them",
+       "t": "Roots release acids (H⁺, and organic acids such as citrate, malate and oxalate), sugars, enzymes and, in grasses, molecules called phytosiderophores that grab iron and zinc. The thin zone of soil around the root, about 1 or 2 mm thick, is the rhizosphere. Microbes there are often 10 to 100 times more numerous than in the bulk soil, since they feed on the root's sugars. The acids and chelators can dissolve and carry off metals. A chelator is a molecule that grips a metal ion with several claws (the word comes from the Greek for claw) and holds it in a soluble complex.",
+       "y": "So the root is not a passive straw. It adjusts the soil chemistry next to it to reach what it needs. Hyperaccumulators and microbes use the same tricks harder."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "What does the Casparian strip do?",
+       "a": "Forces water and solutes to cross a cell membrane",
+       "w": [
+        "Stores metals",
+        "Blocks sunlight"
+       ]
+      },
+      {
+       "q": "What pulls water up the xylem?",
+       "a": "Evaporation from the leaves",
+       "w": [
+        "Pumping by the root",
+        "Gravity"
+       ]
+      },
+      {
+       "q": "Why does a root cell pull in positive ions?",
+       "a": "Its inside is negative compared with the soil",
+       "w": [
+        "It is magnetic",
+        "It is warm"
+       ]
+      },
+      {
+       "q": "With −150 mV, a divalent ion could in principle reach a concentration ratio of about...",
+       "a": "100,000 to 1",
+       "w": [
+        "2 to 1",
+        "150 to 1"
+       ]
+      },
+      {
+       "q": "Why does arsenate enter plants?",
+       "a": "It looks like phosphate and uses its transporters",
+       "w": [
+        "It looks like sodium",
+        "It is carried by wind"
+       ]
+      },
+      {
+       "q": "Why does potassium fertiliser reduce cesium uptake?",
+       "a": "K⁺ and Cs⁺ compete for the same transporters",
+       "w": [
+        "K⁺ makes Cs decay faster",
+        "K⁺ buries the cesium"
+       ]
+      },
+      {
+       "q": "What do organic acids from roots do to metals?",
+       "a": "Release them from soil particles and carry them off",
+       "w": [
+        "Destroy them",
+        "Make them radioactive"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Hyperaccumulators: plants that break the rules",
+     "blocks": [
+      {
+       "h": "What the word means",
+       "t": "A hyperaccumulator is a plant that stores a metal in its shoots at 100 times or more the level normal plants have. The usual thresholds, in milligrams per kilogram of dry leaf, are about 100 for cadmium, 1,000 for nickel, cobalt, copper, lead and arsenic, and 10,000 for zinc and manganese. About 700 species are known and most of them hyperaccumulate nickel. They grow on ground rich in that metal, especially serpentine (ultramafic) soils in New Caledonia, Cuba, Albania, Greece and Sabah in Malaysian Borneo, where researchers found nickel hyperaccumulators such as Phyllanthus balgooyi with more than 1 percent nickel in the leaves.",
+       "y": "Why is that remarkable? A normal plant is poisoned by a few hundred mg/kg of zinc in its leaves. A hyperaccumulator such as Noccaea (Thlaspi) caerulescens holds 30,000 mg/kg or more and thrives. It is not just tolerance. It actively collects it."
+      },
+      {
+       "h": "Four changes inside the plant",
+       "t": "Several steps differ from a normal plant. First, uptake: the root has many strong transporters such as the ZIP family for zinc and iron, and they are not switched off when the metal is plentiful. Second, loading: pumps such as HMA4 push the metal from the root into the xylem, so it travels to the shoot instead of staying in the root. Third, binding: inside the cells, chelators such as nicotianamine, citrate and, in nickel plants, the amino acid histidine, hold the ions so they cannot damage enzymes. Fourth, storage: transporters on the vacuole membrane, the tonoplast, pack the metal into the vacuole, or into leaf skin cells and hairs, away from the cells that photosynthesise.",
+       "y": "What is the control that changed? A normal plant senses its zinc level and turns uptake down when it has enough. In the hyperaccumulator Arabidopsis halleri the HMA4 gene has extra copies and is very strongly switched on, and its regulation acts as if the plant were always short of zinc. It keeps pulling the metal in whatever the supply.",
+       "fig": {
+        "w": 320,
+        "h": 95,
+        "cap": "Four changes that make a hyperaccumulator.",
+        "i": [
+         {
+          "k": "r",
+          "x": 8,
+          "y": 30,
+          "w": 68,
+          "h": 46,
+          "c": "acc"
+         },
+         {
+          "k": "t",
+          "x": 42,
+          "y": 40,
+          "t": "1 Uptake",
+          "s": 9
+         },
+         {
+          "k": "t",
+          "x": 42,
+          "y": 55,
+          "t": "many strong",
+          "c": "dim",
+          "s": 7
+         },
+         {
+          "k": "t",
+          "x": 42,
+          "y": 65,
+          "t": "transporters",
+          "c": "dim",
+          "s": 7
+         },
+         {
+          "k": "a",
+          "x": 76,
+          "y": 53,
+          "x2": 86,
+          "y2": 53,
+          "c": "dim"
+         },
+         {
+          "k": "r",
+          "x": 86,
+          "y": 30,
+          "w": 68,
+          "h": 46
+         },
+         {
+          "k": "t",
+          "x": 120,
+          "y": 40,
+          "t": "2 Loading",
+          "s": 9
+         },
+         {
+          "k": "t",
+          "x": 120,
+          "y": 55,
+          "t": "pumps send",
+          "c": "dim",
+          "s": 7
+         },
+         {
+          "k": "t",
+          "x": 120,
+          "y": 65,
+          "t": "metal upward",
+          "c": "dim",
+          "s": 7
+         },
+         {
+          "k": "a",
+          "x": 154,
+          "y": 53,
+          "x2": 164,
+          "y2": 53,
+          "c": "dim"
+         },
+         {
+          "k": "r",
+          "x": 164,
+          "y": 30,
+          "w": 68,
+          "h": 46
+         },
+         {
+          "k": "t",
+          "x": 198,
+          "y": 40,
+          "t": "3 Binding",
+          "s": 9
+         },
+         {
+          "k": "t",
+          "x": 198,
+          "y": 55,
+          "t": "chelators",
+          "c": "dim",
+          "s": 7
+         },
+         {
+          "k": "t",
+          "x": 198,
+          "y": 65,
+          "t": "hold the ions",
+          "c": "dim",
+          "s": 7
+         },
+         {
+          "k": "a",
+          "x": 232,
+          "y": 53,
+          "x2": 242,
+          "y2": 53,
+          "c": "dim"
+         },
+         {
+          "k": "r",
+          "x": 242,
+          "y": 30,
+          "w": 68,
+          "h": 46,
+          "c": "acc"
+         },
+         {
+          "k": "t",
+          "x": 276,
+          "y": 40,
+          "t": "4 Storage",
+          "s": 9
+         },
+         {
+          "k": "t",
+          "x": 276,
+          "y": 55,
+          "t": "locked in",
+          "c": "dim",
+          "s": 7
+         },
+         {
+          "k": "t",
+          "x": 276,
+          "y": 65,
+          "t": "vacuoles",
+          "c": "dim",
+          "s": 7
+         },
+         {
+          "k": "t",
+          "x": 42,
+          "y": 14,
+          "t": "root",
+          "c": "dim",
+          "s": 10
+         },
+         {
+          "k": "t",
+          "x": 120,
+          "y": 14,
+          "t": "root to shoot",
+          "c": "dim",
+          "s": 10
+         },
+         {
+          "k": "t",
+          "x": 280,
+          "y": 14,
+          "t": "leaf cell",
+          "c": "dim",
+          "s": 10
+         }
+        ]
+       }
+      },
+      {
+       "h": "Why would evolution make this?",
+       "t": "Several ideas have support. The strongest is elemental defence: leaves with a lot of nickel or zinc poison or deter insects and some pathogens. In experiments, caterpillars and aphids did worse on high-metal leaves. Others are that metals dropped in leaf litter hurt neighbouring plants, that storing a metal is a way to cope with a soil that has too much of it, and that it helps in drought. The first step was probably tolerance, and accumulation followed when it paid off.",
+       "y": "Is it an arms race? Probably in some cases. A few insects that feed on hyperaccumulators have evolved to tolerate the metal. That is natural selection working on both sides.",
+       "go": {
+        "c": "evolution",
+        "l": 1,
+        "n": "Natural selection: how a trait spreads if it helps"
+       }
+      },
+      {
+       "h": "The arithmetic of cleanup",
+       "t": "The amount removed each year is concentration times biomass. Take a hectare, with the top 20 cm of soil weighing about 2,600 tonnes. Suppose zinc must come down by 200 mg/kg, which means taking out 200 mg/kg × 2,600,000 kg = 520 kg of zinc. A hyperaccumulator at 2 percent zinc growing 4 tonnes per hectare per year takes out 4,000 kg × 0.02 = 80 kg a year, so 6.5 years. Maize at 500 mg/kg zinc growing 12 tonnes takes out 6 kg a year, so about 87 years. Two measures help compare plants: the bioconcentration factor (plant concentration divided by soil concentration) and the translocation factor (shoot divided by root). Hyperaccumulators have both above 1.",
+       "f": "metal removed per year = concentration in plant × dry biomass per hectare",
+       "y": "Why not just breed a big hyperaccumulator? Hyperaccumulators are small and slow, and size and accumulation seem to trade off. Attempts to move the genes into high-biomass plants such as tobacco and poplar have given gains in the lab and much less in the field. Some projects use in-between plants such as Indian mustard or willow, which hold less metal but grow big.",
+       "fig": {
+        "w": 320,
+        "h": 122,
+        "cap": "What matters is concentration times how much plant you grow.",
+        "i": [
+         {
+          "k": "t",
+          "x": 160,
+          "y": 12,
+          "t": "Years to remove 520 kg of zinc from one hectare",
+          "c": "dim",
+          "s": 10
+         },
+         {
+          "k": "r",
+          "x": 110,
+          "y": 28,
+          "w": 11.6,
+          "h": 24,
+          "c": "acc",
+          "f": "acc"
+         },
+         {
+          "k": "t",
+          "x": 105,
+          "y": 40,
+          "t": "hyperaccumulator",
+          "c": "dim",
+          "s": 10,
+          "a": "r"
+         },
+         {
+          "k": "t",
+          "x": 127.6,
+          "y": 40,
+          "t": "6.5 years",
+          "c": "acc",
+          "s": 10,
+          "a": "l"
+         },
+         {
+          "k": "r",
+          "x": 110,
+          "y": 68,
+          "w": 154.7,
+          "h": 24,
+          "c": "warn",
+          "f": "warn"
+         },
+         {
+          "k": "t",
+          "x": 105,
+          "y": 80,
+          "t": "maize",
+          "c": "dim",
+          "s": 10,
+          "a": "r"
+         },
+         {
+          "k": "t",
+          "x": 260.7,
+          "y": 80,
+          "t": "87 years",
+          "c": "dim",
+          "s": 10,
+          "a": "r"
+         },
+         {
+          "k": "t",
+          "x": 160,
+          "y": 108,
+          "t": "2 % Zn in 4 t/ha   against   0.05 % Zn in 12 t/ha",
+          "c": "dim",
+          "s": 9
+         }
+        ]
+       }
+      },
+      {
+       "h": "Phytomining: crops as ore",
+       "t": "If a hyperaccumulator is rich enough in a valuable metal, you can harvest the plants, burn them, and smelt the ash. The ash is a bio-ore and can hold more than 10 percent nickel. This is called phytomining or agromining. Nickel agromining has been tested with Alyssum murale in Albania and Greece, with yields reported above 100 kg of nickel per hectare per year, and with tropical hyperaccumulators in Sabah. It turns a cleanup cost into a crop. The economics depend on the metal price and are still being worked out."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "What is a hyperaccumulator?",
+       "a": "A plant that holds a metal at 100 times or more the normal level in its shoots",
+       "w": [
+        "A plant that grows very fast",
+        "A plant that makes metal"
+       ]
+      },
+      {
+       "q": "Which gene pumps metal from root to xylem in hyperaccumulators?",
+       "a": "HMA4",
+       "w": [
+        "ZIP",
+        "Rubisco"
+       ]
+      },
+      {
+       "q": "Where does the plant store the metal to keep it from damaging cells?",
+       "a": "In the vacuole",
+       "w": [
+        "In the nucleus",
+        "In the chloroplast"
+       ]
+      },
+      {
+       "q": "What is the best-supported reason for hyperaccumulation?",
+       "a": "Elemental defence against herbivores and pathogens",
+       "w": [
+        "To clean soil for people",
+        "To grow faster"
+       ]
+      },
+      {
+       "q": "Removal per year equals...",
+       "a": "Concentration in the plant × biomass",
+       "w": [
+        "Soil depth × rainfall",
+        "Root length × leaf area"
+       ]
+      },
+      {
+       "q": "2 % Zn × 4 t/ha gives how much zinc each year?",
+       "a": "80 kg",
+       "w": [
+        "8 kg",
+        "800 kg"
+       ]
+      },
+      {
+       "q": "What is a bio-ore?",
+       "a": "The ash from burning metal-rich plants",
+       "w": [
+        "A fossil",
+        "A fertiliser"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Breaking down organic poisons",
+     "blocks": [
+      {
+       "h": "Different rules for organics",
+       "t": "An organic contaminant does not need to be stored. It can be changed into something harmless. There are three routes: inside the plant (phytodegradation), around the roots by microbes (rhizodegradation), or release to the air (phytovolatilization). Which route is used depends first on whether the chemical can get into the plant at all, and that depends on how polar it is, meaning how much it likes water against how much it likes oil."
+      },
+      {
+       "h": "Can it get in? The log Kow rule",
+       "t": "Chemists measure polarity by shaking a chemical between octanol (oily) and water and comparing the concentrations. The ratio is Kow, and log Kow is its logarithm. Log Kow = 0 means equal. Ethanol is −0.3, phenol 1.5, benzene 2.1, TCE 2.4, DDT 6.9. Chemicals below about 0.5 are very polar, and mostly cannot cross the oily cell membranes except by a transporter. Chemicals above about 3.5 stick to the organic matter in soil and to the root surface, and little goes up the xylem. The ones in between, with a peak near 2, get into the roots and ride the transpiration stream. This bell-shaped pattern was shown by Briggs and colleagues in 1982 and in later experiments on poplar.",
+       "y": "Why a bell? There are two obstacles. The membrane is oily, so a very polar chemical cannot cross it. The xylem sap is water, so a very oily chemical will not dissolve in it and stays stuck to fats. Only a chemical in the middle passes both.",
+       "fig": {
+        "w": 320,
+        "h": 162,
+        "cap": "Uptake into the transpiration stream peaks at moderate polarity.",
+        "i": [
+         {
+          "k": "l",
+          "x": 70,
+          "y": 112,
+          "x2": 290,
+          "y2": 112,
+          "c": "dim"
+         },
+         {
+          "k": "l",
+          "x": 70,
+          "y": 112,
+          "x2": 70,
+          "y2": 25,
+          "c": "dim"
+         },
+         {
+          "k": "p",
+          "p": [
+           70.0,
+           109.4,
+           76.9,
+           107.4,
+           83.8,
+           104.6,
+           90.6,
+           100.4,
+           97.5,
+           94.9,
+           104.4,
+           88.0,
+           111.2,
+           80.0,
+           118.1,
+           71.4,
+           125.0,
+           63.1,
+           131.9,
+           56.1,
+           138.8,
+           51.3,
+           145.6,
+           49.3,
+           152.5,
+           50.5,
+           159.4,
+           54.7,
+           166.2,
+           61.3,
+           173.1,
+           69.3,
+           180.0,
+           77.9,
+           186.9,
+           86.1,
+           193.8,
+           93.3,
+           200.6,
+           99.2,
+           207.5,
+           103.7,
+           214.4,
+           106.9,
+           221.2,
+           109.0,
+           228.1,
+           110.3,
+           235.0,
+           111.1,
+           241.9,
+           111.5,
+           248.8,
+           111.8,
+           255.6,
+           111.9,
+           262.5,
+           112.0,
+           269.4,
+           112.0,
+           276.2,
+           112.0,
+           283.1,
+           112.0,
+           290.0,
+           112.0
+          ],
+          "c": "acc"
+         },
+         {
+          "k": "l",
+          "x": 89.2,
+          "y": 112,
+          "x2": 89.2,
+          "y2": 118,
+          "c": "dim"
+         },
+         {
+          "k": "t",
+          "x": 89.2,
+          "y": 126,
+          "t": "ethanol",
+          "c": "dim",
+          "s": 8
+         },
+         {
+          "k": "l",
+          "x": 138.8,
+          "y": 112,
+          "x2": 138.8,
+          "y2": 118,
+          "c": "dim"
+         },
+         {
+          "k": "t",
+          "x": 135.8,
+          "y": 124,
+          "t": "phenol",
+          "c": "dim",
+          "s": 8,
+          "a": "r"
+         },
+         {
+          "k": "l",
+          "x": 155.2,
+          "y": 112,
+          "x2": 155.2,
+          "y2": 118,
+          "c": "dim"
+         },
+         {
+          "k": "t",
+          "x": 155.2,
+          "y": 136,
+          "t": "benzene",
+          "c": "dim",
+          "s": 8
+         },
+         {
+          "k": "l",
+          "x": 163.5,
+          "y": 112,
+          "x2": 163.5,
+          "y2": 118,
+          "c": "dim"
+         },
+         {
+          "k": "t",
+          "x": 166.5,
+          "y": 124,
+          "t": "TCE",
+          "c": "dim",
+          "s": 8,
+          "a": "l"
+         },
+         {
+          "k": "l",
+          "x": 287.2,
+          "y": 112,
+          "x2": 287.2,
+          "y2": 118,
+          "c": "dim"
+         },
+         {
+          "k": "t",
+          "x": 287.2,
+          "y": 126,
+          "t": "DDT",
+          "c": "dim",
+          "s": 8
+         },
+         {
+          "k": "t",
+          "x": 180,
+          "y": 16,
+          "t": "uptake into the shoot",
+          "c": "dim",
+          "s": 10
+         },
+         {
+          "k": "t",
+          "x": 180,
+          "y": 152,
+          "t": "log Kow (0 = equal in oil and water)",
+          "c": "dim",
+          "s": 9
+         },
+         {
+          "k": "t",
+          "x": 76,
+          "y": 40,
+          "t": "too polar",
+          "c": "dim",
+          "s": 8,
+          "a": "l"
+         },
+         {
+          "k": "t",
+          "x": 250,
+          "y": 60,
+          "t": "too oily",
+          "c": "dim",
+          "s": 8,
+          "a": "r"
+         },
+         {
+          "k": "t",
+          "x": 138,
+          "y": 32,
+          "t": "best",
+          "c": "acc",
+          "s": 9
+         }
+        ]
+       },
+       "go": {
+        "c": "polarization",
+        "l": 5,
+        "n": "Polar molecules and log Kow"
+       }
+      },
+      {
+       "h": "The green liver",
+       "t": "Heinrich Sandermann proposed in 1994 that plants treat foreign organic chemicals like a liver does. In phase I, enzymes called cytochrome P450 oxidise the molecule, usually adding an –OH group, which makes it more polar. For TNT the first steps reduce its nitro groups to amino groups. In phase II, other enzymes such as glutathione S-transferase attach a sugar or glutathione, making it even more soluble. In phase III the conjugate is pumped into the vacuole by ABC transporters, or bound into the cell wall and lignin as bound residue. A plant cannot excrete, so it stores.",
+       "y": "What does that mean for cleanup? Plants alone rarely break a pollutant all the way down to carbon dioxide. They detoxify it and lock it away. Complete destruction usually needs microbes.",
+       "fig": {
+        "w": 320,
+        "h": 112,
+        "cap": "The green liver: how a plant deals with a foreign organic chemical.",
+        "i": [
+         {
+          "k": "r",
+          "x": 10,
+          "y": 30,
+          "w": 92,
+          "h": 46,
+          "c": "acc"
+         },
+         {
+          "k": "t",
+          "x": 56,
+          "y": 42,
+          "t": "Phase I",
+          "s": 10
+         },
+         {
+          "k": "t",
+          "x": 56,
+          "y": 57,
+          "t": "add –OH:",
+          "c": "dim",
+          "s": 8
+         },
+         {
+          "k": "t",
+          "x": 56,
+          "y": 67,
+          "t": "more polar",
+          "c": "dim",
+          "s": 8
+         },
+         {
+          "k": "a",
+          "x": 102,
+          "y": 52,
+          "x2": 114,
+          "y2": 52,
+          "c": "dim"
+         },
+         {
+          "k": "r",
+          "x": 114,
+          "y": 30,
+          "w": 92,
+          "h": 46
+         },
+         {
+          "k": "t",
+          "x": 160,
+          "y": 42,
+          "t": "Phase II",
+          "s": 10
+         },
+         {
+          "k": "t",
+          "x": 160,
+          "y": 57,
+          "t": "attach sugar or",
+          "c": "dim",
+          "s": 8
+         },
+         {
+          "k": "t",
+          "x": 160,
+          "y": 67,
+          "t": "glutathione",
+          "c": "dim",
+          "s": 8
+         },
+         {
+          "k": "a",
+          "x": 206,
+          "y": 52,
+          "x2": 218,
+          "y2": 52,
+          "c": "dim"
+         },
+         {
+          "k": "r",
+          "x": 218,
+          "y": 30,
+          "w": 92,
+          "h": 46
+         },
+         {
+          "k": "t",
+          "x": 264,
+          "y": 42,
+          "t": "Phase III",
+          "s": 10
+         },
+         {
+          "k": "t",
+          "x": 264,
+          "y": 57,
+          "t": "store in vacuole",
+          "c": "dim",
+          "s": 8
+         },
+         {
+          "k": "t",
+          "x": 264,
+          "y": 67,
+          "t": "or cell wall",
+          "c": "dim",
+          "s": 8
+         },
+         {
+          "k": "t",
+          "x": 160,
+          "y": 98,
+          "t": "each step makes the molecule more polar and more water-soluble",
+          "c": "dim",
+          "s": 9
+         },
+         {
+          "k": "t",
+          "x": 160,
+          "y": 12,
+          "t": "organic pollutant → harmless-looking stored product",
+          "c": "dim",
+          "s": 10
+         }
+        ]
+       }
+      },
+      {
+       "h": "Microbes do the heavy lifting",
+       "t": "A plant may release as much as about a fifth of the carbon it fixes into the soil around its roots as sugars, amino acids and organic acids. That feeds a dense microbial community. Some of those microbes break down oil hydrocarbons, PAHs, and PCBs. In 1994 researchers showed that substances from mulberry roots could encourage PCB-degrading bacteria, probably because the root chemicals look like the pollutant and switch on the same enzymes. Wetland plants also push oxygen down into waterlogged mud, which lets oxygen-using microbes work there. Some bacteria even live inside plants. A bacterium isolated from poplar, Burkholderia cepacia VM1468, was reported in 2009 to help the plant tolerate TCE and to reduce how much of it escaped through the leaves.",
+       "y": "Where is the plant's role? It is a delivery service: it feeds the microbes, aerates the soil, moves water through, and brings the pollutant to them."
+      },
+      {
+       "h": "Letting it go: phytovolatilization",
+       "t": "Some chemicals pass through the plant and leave as gas from the leaves. TCE does this in poplars, though only part of it, since some is transformed on the way. Selenium is turned by some plants and wetland plants into dimethylselenide, which is reported to be hundreds of times less toxic than selenate. For TCE the air then finishes the job, since sunlight chemistry breaks it down. But volatilization is a debated route, because for some pollutants it only moves the problem into the air.",
+       "y": "Why is TCE a concern at all? It is a widely used solvent that leaks into groundwater, is classed as carcinogenic to humans, and in oxygen-poor soil microbes can turn it into dichloroethene and vinyl chloride, which are even more toxic. This is why partial breakdown is not always good news."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "What does log Kow measure?",
+       "a": "How a chemical splits between oil and water",
+       "w": [
+        "How heavy it is",
+        "How hot it burns"
+       ]
+      },
+      {
+       "q": "Which chemical is taken up best by roots into the xylem?",
+       "a": "One with log Kow near 2",
+       "w": [
+        "One with log Kow of 7",
+        "One with log Kow of −5"
+       ]
+      },
+      {
+       "q": "Why are very oily chemicals not taken up well?",
+       "a": "They stick to soil organic matter and root surfaces",
+       "w": [
+        "They are too hot",
+        "They are too heavy to float"
+       ]
+      },
+      {
+       "q": "What does phase I of the green liver do?",
+       "a": "Adds a group like –OH, making the molecule more polar",
+       "w": [
+        "Stores it in the vacuole",
+        "Burns it"
+       ]
+      },
+      {
+       "q": "Where does the plant put the product in phase III?",
+       "a": "In the vacuole or bound into the cell wall",
+       "w": [
+        "In the air",
+        "In the flower"
+       ]
+      },
+      {
+       "q": "Why can partial breakdown of TCE be worse?",
+       "a": "It can form more toxic vinyl chloride",
+       "w": [
+        "It makes TCE heavier",
+        "It makes TCE colourless"
+       ]
+      },
+      {
+       "q": "What do plants give the microbes at the roots?",
+       "a": "Sugars and other food, plus oxygen and water flow",
+       "w": [
+        "Metals",
+        "Electricity"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Engineering it, and what goes wrong",
+     "blocks": [
+      {
+       "h": "Match the plant to the problem",
+       "t": "Each problem needs a different plant. Shallow metals: hyperaccumulators or high-biomass crops that you can harvest. Deep groundwater with solvents: deep-rooted trees such as poplar and willow, which act as solar-powered pumps. Oil in the top soil: grasses with fine fibrous roots, such as ryegrass and fescue, which feed microbes. Wastewater and excess nutrients: floating or wetland plants such as reeds, cattails and vetiver. Mine waste with no soil: tough grasses, together with lime and compost, to hold the ground in place. Radiocesium in soil: hardly any plant helps, since clay holds the cesium."
+      },
+      {
+       "h": "The depth problem",
+       "t": "A plant cleans only where its roots go. Grass roots mostly stay in the top 30 to 50 cm. Poplar roots can go several metres down if they find water. Planting methods help: cuttings are put into deep holes, or in sleeves, so the roots start near the water table. But a plume 15 m down or a very salty aquifer is out of reach. This is the biggest practical limit.",
+       "y": "Why do trees reach groundwater? Poplars and willows are phreatophytes, plants that evolved to follow the water table down. They put roots where the water is, and a stand of them may lower the water table or divert the plume of contaminated groundwater, which is called hydraulic control."
+      },
+      {
+       "h": "Harvest and disposal",
+       "t": "Metal-rich plants become hazardous waste once harvested. The options are composting to cut the volume, burning to make a small amount of ash, taking the ash to a smelter or a secure landfill, or making charcoal by pyrolysis. The crop must be cut before leaf fall, since leaf litter puts the metal right back in the soil. Fences stop animals from grazing the plants and carrying the metal up the food chain.",
+       "y": "How much does burning shrink it? The ash is a small fraction of the dry mass, often well under a tenth, which is why a plant that concentrates metal 100 times and is burned gives a concentrate worth handling."
+      },
+      {
+       "h": "What goes wrong",
+       "t": "Poor growth: the contamination is too strong and kills the plants. Slowness: years to decades, during which the land cannot be used. Chelate-assisted extraction: in the late 1990s, adding EDTA to soil made lead soluble, so Indian mustard took up much more. But it also let the lead wash past the roots toward groundwater, and the approach fell out of favour. Food chain: animals eating the plants. Incomplete degradation: the toxic intermediates mentioned earlier. Invasive plants: water hyacinth and giant reed spread aggressively. And measurement: soil is patchy, so one sample before and one after can make a drop appear that is just sampling luck.",
+       "y": "How do you prove it worked? You need a mass balance: how much was removed in the harvest, how much was broken down, and how much just moved, plus many samples and a control plot. Many early claims did not have that."
+      },
+      {
+       "h": "Making it better",
+       "t": "Researchers add help. Plant growth-promoting bacteria make a hormone like auxin, grab iron with siderophores, and carry the enzyme ACC deaminase, which lowers the plant's stress signal ethylene, so the plant grows better in bad soil. Mycorrhizal fungi extend the root system. Soil amendments such as lime, compost and biochar adjust pH and binding. Genetic engineering has put mammalian cytochrome P450 2E1 into tobacco and poplar, which metabolised TCE faster in lab tests. And electric fields can be applied in the soil: electrodes with a low direct current move water by electro-osmosis and ions by electromigration, which can bring contaminants toward the roots or away from where they are not wanted.",
+       "y": "Why do electric fields move things in soil? Clay surfaces carry charge, so a thin layer of water next to them carries the opposite charge. An electric field pulls on that layer and drags the water with it. The same field pushes ions toward the electrode of opposite charge.",
+       "go": {
+        "c": "polarization",
+        "l": 4,
+        "n": "Electric fields and charges in materials"
+       }
+      }
+     ],
+     "quiz": [
+      {
+       "q": "Which plant fits a deep solvent plume?",
+       "a": "A deep-rooted poplar",
+       "w": [
+        "A shallow grass",
+        "A moss"
+       ]
+      },
+      {
+       "q": "Which plants suit oil in topsoil?",
+       "a": "Grasses with fibrous roots that feed microbes",
+       "w": [
+        "Hyperaccumulators",
+        "Trees with taproots only"
+       ]
+      },
+      {
+       "q": "What went wrong with EDTA?",
+       "a": "It made lead soluble and let it leach toward groundwater",
+       "w": [
+        "It killed the mustard",
+        "It was too costly to buy"
+       ]
+      },
+      {
+       "q": "Why cut the crop before leaf fall?",
+       "a": "Leaf litter returns the metal to the soil",
+       "w": [
+        "Leaves are heavy",
+        "Leaves burn badly"
+       ]
+      },
+      {
+       "q": "Why can one sample before and one after mislead?",
+       "a": "Soil is patchy, so a drop may be sampling luck",
+       "w": [
+        "Soil is liquid",
+        "Samples are too heavy"
+       ]
+      },
+      {
+       "q": "What does ACC deaminase do?",
+       "a": "Lowers the plant's stress signal ethylene",
+       "w": [
+        "Makes the plant glow",
+        "Breaks down lead"
+       ]
+      },
+      {
+       "q": "What moves water in soil when an electric field is applied?",
+       "a": "Electro-osmosis along charged clay surfaces",
+       "w": [
+        "Gravity",
+        "Magnets"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "What actually happened: case studies",
+     "blocks": [
+      {
+       "h": "Chernobyl and Fukushima: the sunflower story",
+       "t": "After the 1986 disaster, ponds near Chernobyl held radiocesium and radiostrontium. In 1996 a company, Phytotech, floated sunflowers on rafts with their roots in the water. Sunflowers grow fast and have big root surfaces, and in tests they took radioactive isotopes out of pond water. In Ohio they did the same with uranium in water. The method works for water. But for soil it works badly, because cesium is held tightly between the layers of clay. In 2011, after the Fukushima accident, volunteers planted many sunflowers, and trials found they removed only a tiny share of the cesium from the soil. The main cleanup used removing the top layer of soil, deep ploughing, and potassium fertiliser.",
+       "y": "What is the lesson? Not that the plants failed, but that bioavailability decides. Cesium on clay is not available. Cesium dissolved in water is. This is the point of the first lesson.",
+       "go": {
+        "c": "phyto",
+        "l": 1,
+        "n": "Bioavailability: what a plant can reach"
+       }
+      },
+      {
+       "h": "Poplars over a solvent plume: Aberdeen and Carswell",
+       "t": "In the mid-1990s, hybrid poplars were planted at Aberdeen Proving Ground in Maryland and at Carswell Air Force Base in Texas, where shallow groundwater was contaminated with chlorinated solvents such as TCE. The roots reached the groundwater, the trees drew large amounts of water, and TCE was found inside the wood and leaves, showing uptake. Some of it was transformed and some evaporated. The results varied: at some sites the trees mostly gave hydraulic control by pumping and cut the plume's spread, and the effect on concentrations took years. Related work in those years produced a useful tool, phytoscreening: a core taken from a tree trunk shows if the groundwater beneath is contaminated.",
+       "y": "Why does a trunk show it? The solvent rides the transpiration stream and the xylem keeps a record of what the roots meet. You can map a plume with a thin drill and a gas analyser without drilling wells."
+      },
+      {
+       "h": "The arsenic fern: Florida, 2001",
+       "t": "Lena Ma and colleagues at the University of Florida were studying an old wood-treatment site contaminated with chromated copper arsenate when they noticed a fern, Pteris vittata, the Chinese brake fern, growing happily on it. They found it held up to 2.3 percent arsenic in its fronds, about 22,000 mg/kg, and reported it in Nature in 2001. It takes arsenate through phosphate transporters, converts it inside the plant to arsenite, and stores that in the vacuoles of the fronds. Field trials followed, including large trials in China. But the soil's arsenic was removed only in small percentages per year, so it works best for moderate contamination and with patience.",
+       "y": "So did it work? It showed the science was real. The fern really does concentrate arsenic from soil, and the machinery is what you learned in the last lessons. The yield equation then says how long it takes. A related fern, Pityrogramma calomelanos, has also been found on tin-mining soils in Southeast Asia."
+      },
+      {
+       "h": "Putrajaya Wetland, Malaysia",
+       "t": "Putrajaya, the administrative capital, has a constructed wetland of about 200 hectares, built in the late 1990s, which treats water before it reaches Putrajaya Lake. The water flows slowly through shallow cells planted with aquatic plants such as reeds and sedges. The slowness lets particles settle. The plant stems give a huge surface for microbial films. The plants take up nutrients and shade the water so algae grow less. This is rhizofiltration and wetland treatment at scale.",
+       "y": "What really does the work? The plants take up a part of the nitrogen and phosphorus, but most of the nitrogen is removed by microbes on the stems and roots, which turn nitrate into nitrogen gas. The plants provide the home and the oxygen."
+      },
+      {
+       "h": "Sabah nickel: from forest to farm",
+       "t": "Sabah's ultramafic soils are rich in nickel and support several nickel hyperaccumulators. In the 2010s researchers began trials of growing them as crops on degraded land, harvesting the leaves and recovering the nickel from the ash. If the economics work, such farms could give an income from land that is poor for ordinary farming. The work is still at the trial stage, so check the latest results before relying on any number."
+      },
+      {
+       "h": "What the cases teach",
+       "t": "Phytoremediation works best where the contamination is shallow and moderate, the site is large, there is no hurry, and the contaminant is available to plants. It works for organics through microbes and trees, for metals if bioavailability allows, and for water through wetlands. It is poor for deep or very strong contamination and for strongly bound elements like cesium on clay. The best projects measure results with a proper mass balance and combine plants with other methods.",
+       "y": "So are plants a miracle cure? No. They are a slow, cheap, solar-powered tool that suits some jobs very well and others not at all. The skill is knowing which."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "Why do sunflowers work in pond water but poorly in Fukushima soil?",
+       "a": "Cesium on clay is not available, while cesium in water is",
+       "w": [
+        "Sunflowers cannot grow in soil",
+        "Fukushima had no sunlight"
+       ]
+      },
+      {
+       "q": "What is phytoscreening?",
+       "a": "Testing a tree core to see if the groundwater is contaminated",
+       "w": [
+        "Growing plants in a screen",
+        "Filtering water with leaves"
+       ]
+      },
+      {
+       "q": "How does Pteris vittata take up arsenic?",
+       "a": "Through phosphate transporters, then stores arsenite in the vacuole",
+       "w": [
+        "Through its leaves only",
+        "By eating insects"
+       ]
+      },
+      {
+       "q": "What removes most nitrogen in a constructed wetland?",
+       "a": "Microbes turning nitrate into nitrogen gas",
+       "w": [
+        "The leaves falling off",
+        "The plants alone"
+       ]
+      },
+      {
+       "q": "When does phytoremediation work best?",
+       "a": "Shallow, moderate contamination on a large site with no hurry",
+       "w": [
+        "Deep, strong contamination with an emergency",
+        "Where nothing grows"
+       ]
+      },
+      {
+       "q": "Which tool did the Aberdeen and Carswell work give us?",
+       "a": "A way to detect groundwater contamination from tree cores",
+       "w": [
+        "A new pesticide",
+        "A drilling machine"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "polarization",
+   "title": "Polarization",
+   "tag": "Physics",
+   "level": "Intermediate",
+   "summary": "Polarization of light, from Malus and Brewster to sunglasses, the sky and LCD screens. Then polarization of matter: how electric fields shift charges, why water dissolves salt, and why molecules are polar.",
+   "lessons": [
+    {
+     "title": "Light has a direction",
+     "blocks": [
+      {
+       "h": "Light has a direction",
+       "t": "Light is an electromagnetic wave. Its electric field swings at right angles to the way the light travels. The direction of that swing is the polarization. Light from the Sun or a lamp is a jumble of swings in all directions, which is unpolarized. If the swing is always in one line, the light is linearly polarized. If the direction turns steadily as the wave moves, it is circularly polarized.",
+       "y": "Why can sound not be polarized? Sound is a longitudinal wave: the air is pushed along the direction of travel, so there is only one direction to push. A wave that moves sideways, a transverse wave, has a choice of directions across its path. Polarization is the proof that light is transverse.",
+       "fig": {
+        "w": 320,
+        "h": 152,
+        "cap": "The arrows show which way the electric field swings.",
+        "i": [
+         {
+          "k": "t",
+          "x": 80,
+          "y": 12,
+          "t": "Unpolarized",
+          "c": "dim",
+          "s": 10
+         },
+         {
+          "k": "t",
+          "x": 240,
+          "y": 12,
+          "t": "Polarized",
+          "c": "dim",
+          "s": 10
+         },
+         {
+          "k": "o",
+          "x": 80,
+          "y": 70,
+          "r": 3,
+          "c": "dim",
+          "f": "dim"
+         },
+         {
+          "k": "o",
+          "x": 240,
+          "y": 70,
+          "r": 3,
+          "c": "dim",
+          "f": "dim"
+         },
+         {
+          "k": "a",
+          "x": 80,
+          "y": 70,
+          "x2": 114.0,
+          "y2": 70.0,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 80,
+          "y": 70,
+          "x2": 46.0,
+          "y2": 70.0,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 80,
+          "y": 70,
+          "x2": 109.4,
+          "y2": 87.0,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 80,
+          "y": 70,
+          "x2": 50.6,
+          "y2": 53.0,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 80,
+          "y": 70,
+          "x2": 97.0,
+          "y2": 99.4,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 80,
+          "y": 70,
+          "x2": 63.0,
+          "y2": 40.6,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 80,
+          "y": 70,
+          "x2": 80.0,
+          "y2": 104.0,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 80,
+          "y": 70,
+          "x2": 80.0,
+          "y2": 36.0,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 80,
+          "y": 70,
+          "x2": 63.0,
+          "y2": 99.4,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 80,
+          "y": 70,
+          "x2": 97.0,
+          "y2": 40.6,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 80,
+          "y": 70,
+          "x2": 50.6,
+          "y2": 87.0,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 80,
+          "y": 70,
+          "x2": 109.4,
+          "y2": 53.0,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 240,
+          "y": 70,
+          "x2": 240.0,
+          "y2": 104.0,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 240,
+          "y": 70,
+          "x2": 240.0,
+          "y2": 36.0,
+          "c": "acc"
+         },
+         {
+          "k": "t",
+          "x": 80,
+          "y": 120,
+          "t": "field swings every way",
+          "c": "dim",
+          "s": 9
+         },
+         {
+          "k": "t",
+          "x": 240,
+          "y": 120,
+          "t": "field swings one way only",
+          "c": "dim",
+          "s": 9
+         },
+         {
+          "k": "t",
+          "x": 160,
+          "y": 140,
+          "t": "looking head-on at a beam of light",
+          "c": "dim",
+          "s": 9
+         }
+        ]
+       }
+      },
+      {
+       "h": "How it was found",
+       "t": "In 1669 Erasmus Bartholin saw double images through a crystal of Iceland spar (calcite). Christiaan Huygens found in 1690 that the two beams behaved differently, as if they had sides. In 1808 Étienne-Louis Malus looked through a calcite crystal at the sun's reflection in the windows of the Luxembourg Palace in Paris. When he turned the crystal, one of the two images faded away. Light that has been reflected, he realised, had a sidedness it did not have before. He called it polarization.",
+       "y": "Why was it so important? Between 1817 and 1821 Thomas Young and Augustin Fresnel saw that sidedness could only mean that light vibrates across its path. That made light a transverse wave. Maxwell later showed the wave was one of electric and magnetic fields."
+      },
+      {
+       "h": "Where polarized light comes from",
+       "t": "Most sources, the Sun, flames and bulbs, give unpolarized light, because their atoms emit independently in random directions. Light becomes polarized when it is absorbed in one direction by a polarizer, when it is reflected, when it is scattered by air, and when it travels through certain crystals. Lasers are often polarized. The light from an LCD screen is polarized, which you can see by turning polarized sunglasses in front of one.",
+       "go": {
+        "c": "light",
+        "l": 0,
+        "n": "Light as a wave of electric and magnetic fields"
+       }
+      },
+      {
+       "h": "Two directions are enough",
+       "t": "Any polarization can be made from two perpendicular parts, say vertical and horizontal. If both swing in step with each other, you get a straight line at some angle, depending on their sizes. If the two are a quarter of a wave out of step, you get circular polarization. This is the idea behind all the rest: to know what a polarizer or a mirror does, split the field into the part along an axis and the part across it.",
+       "y": "Why does it work? The field is a vector, and any vector in a plane is the sum of its two components. The wave adds up the same way."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "What is the polarization of light?",
+       "a": "The direction its electric field swings",
+       "w": [
+        "Its colour",
+        "Its speed"
+       ]
+      },
+      {
+       "q": "Why can sound not be polarized?",
+       "a": "It is longitudinal, with only one direction of push",
+       "w": [
+        "It is too slow",
+        "It has no energy"
+       ]
+      },
+      {
+       "q": "Light from the Sun is mostly...",
+       "a": "Unpolarized",
+       "w": [
+        "Linearly polarized",
+        "Circularly polarized"
+       ]
+      },
+      {
+       "q": "What did Malus see in 1808?",
+       "a": "An image vanish as he turned a crystal looking at reflected light",
+       "w": [
+        "A rainbow",
+        "A shadow"
+       ]
+      },
+      {
+       "q": "What did polarization show about light?",
+       "a": "It is a transverse wave",
+       "w": [
+        "It is a particle only",
+        "It is a sound"
+       ]
+      },
+      {
+       "q": "Light made of two perpendicular parts a quarter wave out of step is...",
+       "a": "Circularly polarized",
+       "w": [
+        "Unpolarized",
+        "Linearly polarized"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Polarizers and Malus's law",
+     "blocks": [
+      {
+       "h": "How a polarizer works",
+       "t": "Polaroid film is made of long molecule chains stretched into line and soaked in iodine. Electrons can move along the chains. The part of the light's field that points along the chains pushes those electrons, and its energy is absorbed as heat. The part across the chains passes. So the transmission axis is across the chains. A wire grid does the same for radio waves and infrared: parallel wires reflect the field along them and pass the field across. Edwin Land made the first cheap sheet polarizers in the 1930s.",
+       "y": "Why do wires block the parallel field? Electrons in a wire move freely along it. The field shakes them, and they re-radiate a wave that cancels the original going forward and sends a reflected wave back. This is the same reason metals are shiny. Across the thin wire the electrons cannot move far, so the wave goes through. The door of a microwave oven is a mesh for the same reason: the holes are much smaller than the wavelength of 12 cm.",
+       "go": {
+        "c": "light",
+        "l": 1,
+        "n": "Why metals reflect light"
+       }
+      },
+      {
+       "h": "Malus's law",
+       "t": "A polarizer passes only the part of the field along its axis. If polarized light has its field at angle θ to the axis, the part that passes is E cos θ. Intensity goes with the square of the field, so the intensity passing is I = I₀ cos² θ. If the light starts unpolarized, the average of cos² over all directions is one half, so a polarizer takes it down to I₀/2.",
+       "f": "I = I₀ × cos²θ",
+       "y": "Example: polarized light of 100 W/m² meets a polarizer at 30°. I = 100 × cos² 30° = 100 × 0.75 = 75 W/m². At 60° it is 25 W/m². At 90° it is zero, and the polarizers are crossed."
+      },
+      {
+       "h": "The three polarizer puzzle",
+       "t": "Put two polarizers crossed at 90° and no light gets through. Now slide a third polarizer between them at 45°, and light comes back. Start with I₀ of unpolarized light. The first polarizer gives I₀/2, polarized vertically. The one at 45° gives I₀/2 × cos² 45° = I₀/4. The last, 45° from that, gives I₀/4 × cos² 45° = I₀/8.",
+       "y": "How can adding a filter add light? A polarizer does not just remove light. It rewrites the direction of the light that gets through, so it all points along its axis. The 45° sheet turns the polarization so that the last sheet can pass part of it. With 10 polarizers each turned 9° from the last, 78 percent of the light gets through the whole stack, even though the first and last are crossed.",
+       "fig": {
+        "w": 320,
+        "h": 124,
+        "cap": "A polarizer rewrites the direction. Adding the middle one brings light back.",
+        "i": [
+         {
+          "k": "t",
+          "x": 160,
+          "y": 10,
+          "t": "Light going through three polarizers",
+          "c": "dim",
+          "s": 10
+         },
+         {
+          "k": "r",
+          "x": 64,
+          "y": 28,
+          "w": 12,
+          "h": 64,
+          "c": "dim",
+          "f": "dim"
+         },
+         {
+          "k": "a",
+          "x": 70,
+          "y": 60,
+          "x2": 70.0,
+          "y2": 78.0,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 70,
+          "y": 60,
+          "x2": 70.0,
+          "y2": 42.0,
+          "c": "acc"
+         },
+         {
+          "k": "r",
+          "x": 144,
+          "y": 28,
+          "w": 12,
+          "h": 64,
+          "c": "dim",
+          "f": "dim"
+         },
+         {
+          "k": "a",
+          "x": 150,
+          "y": 60,
+          "x2": 162.7,
+          "y2": 72.7,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 150,
+          "y": 60,
+          "x2": 137.3,
+          "y2": 47.3,
+          "c": "acc"
+         },
+         {
+          "k": "r",
+          "x": 224,
+          "y": 28,
+          "w": 12,
+          "h": 64,
+          "c": "dim",
+          "f": "dim"
+         },
+         {
+          "k": "a",
+          "x": 230,
+          "y": 60,
+          "x2": 248.0,
+          "y2": 60.0,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 230,
+          "y": 60,
+          "x2": 212.0,
+          "y2": 60.0,
+          "c": "acc"
+         },
+         {
+          "k": "t",
+          "x": 20,
+          "y": 60,
+          "t": "I₀",
+          "c": "dim",
+          "s": 11
+         },
+         {
+          "k": "a",
+          "x": 30,
+          "y": 60,
+          "x2": 60,
+          "y2": 60,
+          "c": "dim"
+         },
+         {
+          "k": "a",
+          "x": 80,
+          "y": 60,
+          "x2": 140,
+          "y2": 60,
+          "c": "dim"
+         },
+         {
+          "k": "a",
+          "x": 160,
+          "y": 60,
+          "x2": 220,
+          "y2": 60,
+          "c": "dim"
+         },
+         {
+          "k": "a",
+          "x": 240,
+          "y": 60,
+          "x2": 290,
+          "y2": 60,
+          "c": "dim"
+         },
+         {
+          "k": "t",
+          "x": 110,
+          "y": 46,
+          "t": "I₀/2",
+          "c": "dim",
+          "s": 9
+         },
+         {
+          "k": "t",
+          "x": 190,
+          "y": 46,
+          "t": "I₀/4",
+          "c": "dim",
+          "s": 9
+         },
+         {
+          "k": "t",
+          "x": 280,
+          "y": 46,
+          "t": "I₀/8",
+          "c": "acc",
+          "s": 10
+         },
+         {
+          "k": "t",
+          "x": 70,
+          "y": 106,
+          "t": "vertical",
+          "c": "dim",
+          "s": 9
+         },
+         {
+          "k": "t",
+          "x": 150,
+          "y": 106,
+          "t": "45°",
+          "c": "dim",
+          "s": 9
+         },
+         {
+          "k": "t",
+          "x": 230,
+          "y": 106,
+          "t": "horizontal",
+          "c": "dim",
+          "s": 9
+         }
+        ]
+       }
+      },
+      {
+       "h": "Try it",
+       "t": "Two pairs of polarized sunglasses, or one pair and a phone or computer screen, are enough. Hold one lens in front of the other and rotate it. The view goes dark at 90° and bright again at 180°. Hold a clear sticky tape or a plastic ruler between two crossed lenses and colours appear in it, because the stressed plastic changes the polarization differently for each colour. The next lessons show why."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "What does a polarizer do to unpolarized light?",
+       "a": "Passes half of it, polarized along its axis",
+       "w": [
+        "Passes all of it",
+        "Blocks all of it"
+       ]
+      },
+      {
+       "q": "Polarized light of 100 W/m² meets a polarizer at 60°. What passes?",
+       "a": "25 W/m²",
+       "w": [
+        "50 W/m²",
+        "86 W/m²"
+       ]
+      },
+      {
+       "q": "Two crossed polarizers let through...",
+       "a": "No light",
+       "w": [
+        "All the light",
+        "Half the light"
+       ]
+      },
+      {
+       "q": "With a third polarizer at 45° between crossed ones, how much of I₀ passes (start unpolarized)?",
+       "a": "I₀/8",
+       "w": [
+        "I₀/2",
+        "None"
+       ]
+      },
+      {
+       "q": "Why does the middle polarizer bring light back?",
+       "a": "It rewrites the polarization direction",
+       "w": [
+        "It makes light brighter",
+        "It heats the others"
+       ]
+      },
+      {
+       "q": "Why does a microwave door mesh block microwaves?",
+       "a": "The holes are much smaller than the wavelength",
+       "w": [
+        "Metal absorbs heat",
+        "The mesh is magnetic"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Reflection and the sky",
+     "blocks": [
+      {
+       "h": "Glare is polarized",
+       "t": "Light reflecting from water, a road or a car bonnet is partly polarized, mostly with its field horizontal. The light entering the surface shakes the electrons in the material, and those shaken electrons send out the reflected light. A horizontal field shakes them along the surface, which sends out a strong reflected wave. A field in the plane of the ray shakes them partly along the reflected direction, and an oscillating charge sends out little in the direction it is moving along.",
+       "y": "Is that the same shaking you met in refraction? Yes. The jiggling electrons in glass that slow the light also make the reflected wave. Polarization shows the reflection more clearly, because the two directions behave differently.",
+       "go": {
+        "c": "light",
+        "l": 2,
+        "n": "Refraction: why light slows and bends in glass"
+       }
+      },
+      {
+       "h": "Brewster's angle",
+       "t": "At one particular angle the reflected light is completely polarized, horizontally. It is Brewster's angle, found by David Brewster in 1815, and it is the angle at which the reflected and refracted rays are at 90° to each other. Then the electrons shaking in the glass (along the line perpendicular to the refracted ray) point exactly along the reflected ray. They radiate nothing that way, so the in-plane part of the field is not reflected at all.",
+       "f": "tan θB = n₂ / n₁",
+       "y": "Example: air to glass (n = 1.5): θB = arctan 1.5 = 56.3°, and the refracted ray is at 33.7°. Add 56.3 and 33.7 and you get 90. For water (n = 1.33), θB = 53.1°.",
+       "fig": {
+        "w": 320,
+        "h": 160,
+        "cap": "At Brewster's angle the reflected and refracted rays are at 90°.",
+        "i": [
+         {
+          "k": "r",
+          "x": 20,
+          "y": 80,
+          "w": 280,
+          "h": 70,
+          "c": "dim",
+          "f": "dim"
+         },
+         {
+          "k": "l",
+          "x": 150,
+          "y": 15,
+          "x2": 150,
+          "y2": 150,
+          "c": "dim",
+          "d": 1
+         },
+         {
+          "k": "a",
+          "x": 83.4,
+          "y": 35.6,
+          "x2": 150,
+          "y2": 80,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 150,
+          "y": 80,
+          "x2": 216.6,
+          "y2": 35.6,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 150,
+          "y": 80,
+          "x2": 188.8,
+          "y2": 138.2,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 141.7,
+          "y": 116.2,
+          "x2": 178.3,
+          "y2": 91.8,
+          "c": "warn"
+         },
+         {
+          "k": "a",
+          "x": 178.3,
+          "y": 91.8,
+          "x2": 141.7,
+          "y2": 116.2,
+          "c": "warn"
+         },
+         {
+          "k": "t",
+          "x": 310,
+          "y": 150,
+          "t": "orange: electrons shake here",
+          "c": "warn",
+          "s": 9,
+          "a": "r"
+         },
+         {
+          "k": "t",
+          "x": 52,
+          "y": 30,
+          "t": "air",
+          "c": "dim",
+          "s": 11
+         },
+         {
+          "k": "t",
+          "x": 40,
+          "y": 110,
+          "t": "glass",
+          "c": "dim",
+          "s": 11
+         },
+         {
+          "k": "t",
+          "x": 141,
+          "y": 50,
+          "t": "56.3°",
+          "c": "acc",
+          "s": 8
+         },
+         {
+          "k": "t",
+          "x": 296,
+          "y": 22,
+          "t": "reflected: fully polarized",
+          "c": "acc",
+          "s": 9,
+          "a": "r"
+         },
+         {
+          "k": "t",
+          "x": 150,
+          "y": 8,
+          "t": "normal",
+          "c": "dim",
+          "s": 9
+         }
+        ]
+       }
+      },
+      {
+       "h": "Polarized sunglasses",
+       "t": "Polarized sunglasses have their transmission axis vertical. They block most of the horizontally polarized glare from water, wet roads and shop windows and let through the useful, unpolarized part of the light. That is why fishermen use them to see into water. Photographers use a circular polarizer on the lens to cut reflections and darken the sky. Normal sunlight is unpolarized, so a polarizer always takes about half of it, but the glare it takes away is a much larger share.",
+       "y": "Why do some screens go dark with them? An LCD screen emits polarized light. If your glasses' axis is across the screen's, the screen goes black. Tilting your head 90° makes it bright again."
+      },
+      {
+       "h": "The sky is polarized",
+       "t": "Sunlight shakes the electrons in air molecules, and each molecule radiates like a tiny antenna. This is Rayleigh scattering. At 90° to the Sun the scattered light is strongly polarized, up to about 75 percent in a clear sky, with its field across the plane that holds the Sun, the observer and the molecule. So the sky has a pattern of polarization in rings around the Sun. The same scattering favours blue: the strength goes as 1 / wavelength to the fourth power, so violet at 400 nm scatters (700/400)⁴ = about 9 times more than red at 700 nm.",
+       "y": "Why is the sky not violet then? The Sun gives less violet than blue, ozone and the upper air absorb some, and our eyes are less sensitive to violet. The result looks blue.",
+       "go": {
+        "c": "light",
+        "l": 0,
+        "n": "Wavelength and colour"
+       }
+      },
+      {
+       "h": "Animals that use it",
+       "t": "Honeybees use the polarization pattern of the sky as a compass, which Karl von Frisch showed in 1949. Desert ants (Cataglyphis) do too, and dung beetles use polarized moonlight. Mantis shrimps can see circular polarization. Cuttlefish see polarization, which may help them spot transparent prey. There is a story that Vikings used calcite sunstones to find the Sun on cloudy days. Experiments suggest it could work, but there is no proof that they did. A calcite crystal was found in a 16th-century shipwreck near Alderney.",
+       "y": "Why would an animal use it? The pattern depends only on where the Sun is, and it shows even through thin cloud or when the Sun is hidden behind a tree. It is a reliable compass with no extra tools."
+      }
+     ],
+     "quiz": [
+      {
+       "q": "Reflected glare from water is mostly polarized...",
+       "a": "Horizontally",
+       "w": [
+        "Vertically",
+        "Circularly"
+       ]
+      },
+      {
+       "q": "At Brewster's angle, the reflected and refracted rays are...",
+       "a": "At 90° to each other",
+       "w": [
+        "Parallel",
+        "Opposite"
+       ]
+      },
+      {
+       "q": "Brewster's angle for air to glass (n = 1.5) is about...",
+       "a": "56.3°",
+       "w": [
+        "41.8°",
+        "33.7°"
+       ]
+      },
+      {
+       "q": "Why do polarized sunglasses cut glare?",
+       "a": "Their axis is vertical and glare is horizontal",
+       "w": [
+        "They absorb all colours",
+        "They are very dark"
+       ]
+      },
+      {
+       "q": "Why is the sky blue?",
+       "a": "Short wavelengths scatter much more than long ones",
+       "w": [
+        "The sea reflects",
+        "Air is blue"
+       ]
+      },
+      {
+       "q": "Where is skylight most strongly polarized?",
+       "a": "90° from the Sun",
+       "w": [
+        "In the direction of the Sun",
+        "Directly overhead always"
+       ]
+      },
+      {
+       "q": "Which animal uses the polarization of the sky to navigate?",
+       "a": "The honeybee",
+       "w": [
+        "The mole",
+        "The octopus"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Crystals, sugar and screens",
+     "blocks": [
+      {
+       "h": "Double refraction",
+       "t": "A calcite crystal splits one ray into two. The two rays are polarized at right angles to each other and travel at different speeds, so they have different refractive indices: 1.658 for the ordinary ray and 1.486 for the extraordinary ray. In calcite the atoms are arranged unevenly, so electrons respond more easily in one direction than another. How fast light goes depends on which way its field swings. This is birefringence.",
+       "y": "This is the same cause as ordinary refraction. The speed of light in a material depends on how the electrons respond to its field. In a crystal that response depends on direction, so the speed depends on polarization.",
+       "go": {
+        "c": "light",
+        "l": 2,
+        "n": "Refraction: why light slows in a material"
+       }
+      },
+      {
+       "h": "Wave plates and stress",
+       "t": "A thin birefringent plate delays one polarization part against the other. A quarter-wave plate turns linear polarization into circular and the reverse. A half-wave plate rotates the direction of linear polarization. 3D cinemas use circular polarization of opposite hands for the two eyes, with matching glasses. Plastic and glass under stress become birefringent, so a stressed plastic model between crossed polarizers shows coloured bands. Engineers use this to see the stress in bridges and gears. The dark patterns you may see in a car's rear window with polarized sunglasses are the stress left in tempered glass.",
+       "y": "Why colours? The delay between the two parts depends on wavelength, so each colour gets rotated by a different amount, and the crossed polarizer passes some colours and blocks others."
+      },
+      {
+       "h": "Sugar and mirror molecules",
+       "t": "Some molecules and solutions turn the plane of polarization. They are chiral, which means they come in left and right forms that are mirror images, like hands. Sucrose turns light to the right. Fructose turns it to the left. The rotation is the specific rotation of the substance times the length of the tube (in decimetres) times the concentration (in g per mL). A 20 g per 100 mL sucrose solution in a 2 dm tube turns light by 66.5 × 2 × 0.20 = 26.6°. Sugar factories measure sucrose with a polarimeter.",
+       "f": "rotation = [α] × length (dm) × concentration (g/mL)",
+       "y": "What happened to the mirror molecules? In 1848 Louis Pasteur noticed two shapes of crystal in the salt of tartaric acid from wine. He sorted them by hand with tweezers and found the two kinds of solution turned light equal amounts in opposite directions. Living things use almost only one hand: left-handed amino acids and right-handed sugars. Nobody knows for sure why. Carvone is a neat example: one hand smells like spearmint and the other like caraway. Also, when sucrose splits into glucose and fructose, the mix turns light left, which is why it is called invert sugar."
+      },
+      {
+       "h": "Liquid crystal screens",
+       "t": "The molecules in a liquid crystal are long and polar. In a twisted-nematic cell they are arranged in a 90° spiral between two crossed polarizers. Light polarized by the first one follows the twist and comes out turned 90°, so the second polarizer passes it: the pixel is bright. Apply a voltage and the molecules line up with the electric field. The twist disappears, the light is not turned, and the second polarizer blocks it: the pixel is dark. A voltage in between gives grey. Modern screens use other layouts (IPS, VA) but still rely on two polarizers.",
+       "y": "Why does the electric field turn the molecules? Each molecule's charge is uneven, so the field pulls its ends in opposite directions and turns it into line, as in the next lesson. That is polarization of matter, not of light, and the two meet in this cell.",
+       "fig": {
+        "w": 320,
+        "h": 172,
+        "cap": "A twisted-nematic LCD cell between two crossed polarizers.",
+        "i": [
+         {
+          "k": "t",
+          "x": 160,
+          "y": 10,
+          "t": "One pixel, seen from the side. Light goes left to right.",
+          "c": "dim",
+          "s": 10
+         },
+         {
+          "k": "r",
+          "x": 30,
+          "y": 26,
+          "w": 20,
+          "h": 44,
+          "c": "dim",
+          "f": "dim"
+         },
+         {
+          "k": "r",
+          "x": 270,
+          "y": 26,
+          "w": 20,
+          "h": 44,
+          "c": "dim",
+          "f": "dim"
+         },
+         {
+          "k": "r",
+          "x": 70,
+          "y": 26,
+          "w": 180,
+          "h": 44,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 40,
+          "y": 48,
+          "x2": 40.0,
+          "y2": 60.0,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 40,
+          "y": 48,
+          "x2": 40.0,
+          "y2": 36.0,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 100,
+          "y": 48,
+          "x2": 104.7,
+          "y2": 59.0,
+          "c": "warn"
+         },
+         {
+          "k": "a",
+          "x": 100,
+          "y": 48,
+          "x2": 95.3,
+          "y2": 37.0,
+          "c": "warn"
+         },
+         {
+          "k": "a",
+          "x": 160,
+          "y": 48,
+          "x2": 168.5,
+          "y2": 56.5,
+          "c": "warn"
+         },
+         {
+          "k": "a",
+          "x": 160,
+          "y": 48,
+          "x2": 151.5,
+          "y2": 39.5,
+          "c": "warn"
+         },
+         {
+          "k": "a",
+          "x": 220,
+          "y": 48,
+          "x2": 231.1,
+          "y2": 52.5,
+          "c": "warn"
+         },
+         {
+          "k": "a",
+          "x": 220,
+          "y": 48,
+          "x2": 208.9,
+          "y2": 43.5,
+          "c": "warn"
+         },
+         {
+          "k": "a",
+          "x": 280,
+          "y": 48,
+          "x2": 292.0,
+          "y2": 48.0,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 280,
+          "y": 48,
+          "x2": 268.0,
+          "y2": 48.0,
+          "c": "acc"
+         },
+         {
+          "k": "t",
+          "x": 160,
+          "y": 82,
+          "t": "no voltage: twist guides the light, so it passes",
+          "c": "dim",
+          "s": 9
+         },
+         {
+          "k": "r",
+          "x": 30,
+          "y": 100,
+          "w": 20,
+          "h": 44,
+          "c": "dim",
+          "f": "dim"
+         },
+         {
+          "k": "r",
+          "x": 270,
+          "y": 100,
+          "w": 20,
+          "h": 44,
+          "c": "dim",
+          "f": "dim"
+         },
+         {
+          "k": "r",
+          "x": 70,
+          "y": 100,
+          "w": 180,
+          "h": 44,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 40,
+          "y": 122,
+          "x2": 40.0,
+          "y2": 134.0,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 40,
+          "y": 122,
+          "x2": 40.0,
+          "y2": 110.0,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 100,
+          "y": 122,
+          "x2": 100.0,
+          "y2": 134.0,
+          "c": "warn"
+         },
+         {
+          "k": "a",
+          "x": 100,
+          "y": 122,
+          "x2": 100.0,
+          "y2": 110.0,
+          "c": "warn"
+         },
+         {
+          "k": "a",
+          "x": 160,
+          "y": 122,
+          "x2": 160.0,
+          "y2": 134.0,
+          "c": "warn"
+         },
+         {
+          "k": "a",
+          "x": 160,
+          "y": 122,
+          "x2": 160.0,
+          "y2": 110.0,
+          "c": "warn"
+         },
+         {
+          "k": "a",
+          "x": 220,
+          "y": 122,
+          "x2": 220.0,
+          "y2": 134.0,
+          "c": "warn"
+         },
+         {
+          "k": "a",
+          "x": 220,
+          "y": 122,
+          "x2": 220.0,
+          "y2": 110.0,
+          "c": "warn"
+         },
+         {
+          "k": "a",
+          "x": 280,
+          "y": 122,
+          "x2": 280.0,
+          "y2": 134.0,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 280,
+          "y": 122,
+          "x2": 280.0,
+          "y2": 110.0,
+          "c": "acc"
+         },
+         {
+          "k": "t",
+          "x": 160,
+          "y": 156,
+          "t": "voltage: molecules line up, no twist, light blocked",
+          "c": "dim",
+          "s": 9
+         }
+        ]
+       },
+       "go": {
+        "c": "polarization",
+        "l": 4,
+        "n": "How electric fields turn molecules"
+       }
+      }
+     ],
+     "quiz": [
+      {
+       "q": "What does a calcite crystal do to light?",
+       "a": "Splits it into two rays with perpendicular polarizations",
+       "w": [
+        "Absorbs it",
+        "Turns it into sound"
+       ]
+      },
+      {
+       "q": "Why does the speed of light in calcite depend on polarization?",
+       "a": "The electrons respond differently along different directions",
+       "w": [
+        "Calcite is cold",
+        "Light has mass"
+       ]
+      },
+      {
+       "q": "What is a chiral molecule?",
+       "a": "One whose mirror image is a different molecule",
+       "w": [
+        "One that is magnetic",
+        "One that is radioactive"
+       ]
+      },
+      {
+       "q": "A 20 g/100 mL sucrose solution in a 2 dm tube, [α] = 66.5. The rotation is about...",
+       "a": "26.6°",
+       "w": [
+        "13.3°",
+        "133°"
+       ]
+      },
+      {
+       "q": "In a twisted-nematic LCD, what makes the pixel dark?",
+       "a": "A voltage that removes the twist, so the second polarizer blocks the light",
+       "w": [
+        "A magnet",
+        "Heat"
+       ]
+      },
+      {
+       "q": "What did Pasteur do in 1848?",
+       "a": "Sorted mirror-image crystals of tartrate by hand",
+       "w": [
+        "Invented the LCD",
+        "Measured the speed of light"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Polarization in materials",
+     "blocks": [
+      {
+       "h": "Charges shift in a field",
+       "t": "An insulator has no free charges, but its charges still move a little. In an electric field the electrons are pulled one way and the nuclei the other, so each atom becomes a tiny dipole: a positive and a negative charge a small distance apart. This is polarization of matter. The dipole moment is p = q × d. Polarization P is the dipole moment per unit volume. The charged balloon on a wall is exactly this: the wall's charge shifts slightly, so the wall nearest the balloon becomes the opposite charge.",
+       "y": "How big is the shift? Very small. In ordinary fields the electron cloud moves a tiny fraction of the width of the atom. But there are about 10²³ atoms in a cubic centimetre, so together the effect is big.",
+       "fig": {
+        "w": 320,
+        "h": 156,
+        "cap": "An atom in a field: the electron cloud shifts, the nucleus shifts the other way.",
+        "i": [
+         {
+          "k": "t",
+          "x": 80,
+          "y": 12,
+          "t": "No field",
+          "c": "dim",
+          "s": 10
+         },
+         {
+          "k": "t",
+          "x": 240,
+          "y": 12,
+          "t": "Field applied",
+          "c": "dim",
+          "s": 10
+         },
+         {
+          "k": "l",
+          "x": 160,
+          "y": 24,
+          "x2": 160,
+          "y2": 150,
+          "c": "dim",
+          "d": 1
+         },
+         {
+          "k": "o",
+          "x": 80.0,
+          "y": 48,
+          "r": 16,
+          "c": "neg"
+         },
+         {
+          "k": "o",
+          "x": 80,
+          "y": 48,
+          "r": 2.5,
+          "c": "pos",
+          "f": "pos"
+         },
+         {
+          "k": "o",
+          "x": 80.0,
+          "y": 100,
+          "r": 16,
+          "c": "neg"
+         },
+         {
+          "k": "o",
+          "x": 80,
+          "y": 100,
+          "r": 2.5,
+          "c": "pos",
+          "f": "pos"
+         },
+         {
+          "k": "o",
+          "x": 236.5,
+          "y": 48,
+          "r": 16,
+          "c": "neg"
+         },
+         {
+          "k": "o",
+          "x": 247,
+          "y": 48,
+          "r": 2.5,
+          "c": "pos",
+          "f": "pos"
+         },
+         {
+          "k": "o",
+          "x": 236.5,
+          "y": 100,
+          "r": 16,
+          "c": "neg"
+         },
+         {
+          "k": "o",
+          "x": 247,
+          "y": 100,
+          "r": 2.5,
+          "c": "pos",
+          "f": "pos"
+         },
+         {
+          "k": "a",
+          "x": 205,
+          "y": 134,
+          "x2": 275,
+          "y2": 134,
+          "c": "acc"
+         },
+         {
+          "k": "t",
+          "x": 240,
+          "y": 146,
+          "t": "electric field",
+          "c": "acc",
+          "s": 9
+         },
+         {
+          "k": "t",
+          "x": 80,
+          "y": 134,
+          "t": "cloud centred on nucleus",
+          "c": "dim",
+          "s": 9
+         },
+         {
+          "k": "t",
+          "x": 240,
+          "y": 36,
+          "t": "",
+          "c": "dim"
+         }
+        ]
+       },
+       "go": {
+        "c": "electricity",
+        "l": 0,
+        "n": "Why a balloon sticks to a wall"
+       }
+      },
+      {
+       "h": "Polar molecules turn",
+       "t": "Some molecules are dipoles all the time. Water is bent, with an angle of 104.5° between its two O–H bonds. The oxygen pulls the electrons toward itself, so it is slightly negative, and the hydrogens are slightly positive. Its dipole moment is about 1.85 debye. A field turns these molecules to line up, but the heat motion keeps shaking them, so the lining up is only partial. Stronger field gives more lining up. Higher temperature gives less.",
+       "fig": {
+        "w": 320,
+        "h": 158,
+        "cap": "Water molecules are permanent dipoles. A field turns them partly into line.",
+        "i": [
+         {
+          "k": "t",
+          "x": 80,
+          "y": 12,
+          "t": "No field: random",
+          "c": "dim",
+          "s": 10
+         },
+         {
+          "k": "t",
+          "x": 240,
+          "y": 12,
+          "t": "Field: partly lined up",
+          "c": "dim",
+          "s": 10
+         },
+         {
+          "k": "l",
+          "x": 160,
+          "y": 24,
+          "x2": 160,
+          "y2": 150,
+          "c": "dim",
+          "d": 1
+         },
+         {
+          "k": "a",
+          "x": 40,
+          "y": 45,
+          "x2": 55.8,
+          "y2": 47.8,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 100,
+          "y": 40,
+          "x2": 106.3,
+          "y2": 54.7,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 60,
+          "y": 90,
+          "x2": 51.1,
+          "y2": 103.3,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 120,
+          "y": 95,
+          "x2": 104.0,
+          "y2": 94.7,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 80,
+          "y": 65,
+          "x2": 71.5,
+          "y2": 51.4,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 40,
+          "y": 125,
+          "x2": 46.8,
+          "y2": 110.5,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 110,
+          "y": 128,
+          "x2": 125.8,
+          "y2": 125.8,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 200,
+          "y": 45,
+          "x2": 213.1,
+          "y2": 35.8,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 260,
+          "y": 40,
+          "x2": 275.8,
+          "y2": 37.2,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 220,
+          "y": 90,
+          "x2": 235.5,
+          "y2": 94.1,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 280,
+          "y": 95,
+          "x2": 293.1,
+          "y2": 85.8,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 240,
+          "y": 65,
+          "x2": 255.8,
+          "y2": 62.2,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 200,
+          "y": 125,
+          "x2": 215.5,
+          "y2": 129.1,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 270,
+          "y": 128,
+          "x2": 283.1,
+          "y2": 118.8,
+          "c": "acc"
+         },
+         {
+          "k": "t",
+          "x": 160,
+          "y": 146,
+          "t": "arrow points from the − end to the + end",
+          "c": "dim",
+          "s": 9
+         }
+        ]
+       }
+      },
+      {
+       "h": "The dielectric constant",
+       "t": "The shifted charges make a field of their own that points against the applied one, so the total field inside the material is smaller: E = E₀ / κ, where κ is the dielectric constant. Values: vacuum 1, air 1.0006, paper about 3, glass 4 to 10, water about 80. Put a dielectric between the plates of a capacitor and it stores κ times as much charge at the same voltage: C = κ C₀. A 2 nF capacitor filled with a material of κ = 5 becomes 10 nF.",
+       "f": "E = E₀ / κ",
+       "y": "Why does salt dissolve in water? Coulomb's law in a medium is F = k q₁ q₂ / (κ r²). In water, with κ about 80, the attraction between Na⁺ and Cl⁻ is only 1/80 of what it is in vacuum. Heat motion can then pull the ions apart. Water molecules also turn their oxygen ends toward Na⁺ and hydrogen ends toward Cl⁻ and wrap each ion in a shell, which keeps it apart.",
+       "fig": {
+        "w": 320,
+        "h": 162,
+        "cap": "Water molecules turn their negative oxygen toward a positive ion.",
+        "i": [
+         {
+          "k": "o",
+          "x": 160,
+          "y": 70,
+          "r": 16,
+          "c": "pos",
+          "f": "pos",
+          "t": "Na⁺",
+          "s": 11
+         },
+         {
+          "k": "o",
+          "x": 204.4,
+          "y": 81.9,
+          "r": 9,
+          "c": "neg",
+          "t": "O",
+          "s": 8
+         },
+         {
+          "k": "o",
+          "x": 214.2,
+          "y": 100.1,
+          "r": 4,
+          "c": "dim",
+          "f": "dim"
+         },
+         {
+          "k": "o",
+          "x": 222.0,
+          "y": 71.1,
+          "r": 4,
+          "c": "dim",
+          "f": "dim"
+         },
+         {
+          "k": "o",
+          "x": 171.9,
+          "y": 114.4,
+          "r": 9,
+          "c": "neg",
+          "t": "O",
+          "s": 8
+         },
+         {
+          "k": "o",
+          "x": 161.1,
+          "y": 132.0,
+          "r": 4,
+          "c": "dim",
+          "f": "dim"
+         },
+         {
+          "k": "o",
+          "x": 190.1,
+          "y": 124.2,
+          "r": 4,
+          "c": "dim",
+          "f": "dim"
+         },
+         {
+          "k": "o",
+          "x": 127.5,
+          "y": 102.5,
+          "r": 9,
+          "c": "neg",
+          "t": "O",
+          "s": 8
+         },
+         {
+          "k": "o",
+          "x": 106.9,
+          "y": 101.9,
+          "r": 4,
+          "c": "dim",
+          "f": "dim"
+         },
+         {
+          "k": "o",
+          "x": 128.1,
+          "y": 123.1,
+          "r": 4,
+          "c": "dim",
+          "f": "dim"
+         },
+         {
+          "k": "o",
+          "x": 115.6,
+          "y": 58.1,
+          "r": 9,
+          "c": "neg",
+          "t": "O",
+          "s": 8
+         },
+         {
+          "k": "o",
+          "x": 105.8,
+          "y": 39.9,
+          "r": 4,
+          "c": "dim",
+          "f": "dim"
+         },
+         {
+          "k": "o",
+          "x": 98.0,
+          "y": 68.9,
+          "r": 4,
+          "c": "dim",
+          "f": "dim"
+         },
+         {
+          "k": "o",
+          "x": 148.1,
+          "y": 25.6,
+          "r": 9,
+          "c": "neg",
+          "t": "O",
+          "s": 8
+         },
+         {
+          "k": "o",
+          "x": 158.9,
+          "y": 8.0,
+          "r": 4,
+          "c": "dim",
+          "f": "dim"
+         },
+         {
+          "k": "o",
+          "x": 129.9,
+          "y": 15.8,
+          "r": 4,
+          "c": "dim",
+          "f": "dim"
+         },
+         {
+          "k": "o",
+          "x": 192.5,
+          "y": 37.5,
+          "r": 9,
+          "c": "neg",
+          "t": "O",
+          "s": 8
+         },
+         {
+          "k": "o",
+          "x": 213.1,
+          "y": 38.1,
+          "r": 4,
+          "c": "dim",
+          "f": "dim"
+         },
+         {
+          "k": "o",
+          "x": 191.9,
+          "y": 16.9,
+          "r": 4,
+          "c": "dim",
+          "f": "dim"
+         },
+         {
+          "k": "t",
+          "x": 160,
+          "y": 150,
+          "t": "the oxygen ends face the Na⁺, the hydrogens point away",
+          "c": "dim",
+          "s": 9
+         }
+        ]
+       },
+       "go": {
+        "c": "electricity",
+        "l": 1,
+        "n": "Coulomb's law: force between charges"
+       }
+      },
+      {
+       "h": "Why water is κ = 80 but n = 1.33",
+       "t": "Maxwell found that the refractive index and the dielectric constant are linked: n² = κ, if you use the κ at the frequency of the light. For water at low frequency κ = 80, which would make n = 9. But light swings at about 5 × 10¹⁴ times a second, much too fast for heavy water molecules to turn. Only the electrons can follow. At that frequency κ is 1.77, and n = √1.77 = 1.33.",
+       "y": "So polarization depends on how fast the field changes. Electrons follow even light. Molecules follow slow fields only. This is also why a microwave oven, at 2.45 GHz, heats water: the molecules try to follow the field and rub against each other.",
+       "go": {
+        "c": "light",
+        "l": 2,
+        "n": "Refraction and the refractive index"
+       }
+      },
+      {
+       "h": "A cell membrane is a capacitor",
+       "t": "The membrane around every cell is a double layer of lipid molecules about 5 nm thick. It insulates, so it works as a capacitor, with about 1 microfarad per square centimetre. With 150 mV across a 5 nm membrane, the field is 0.15 / (5 × 10⁻⁹) = 3 × 10⁷ V/m. That is 10 times the field that sparks in air (about 3 × 10⁶ V/m), and the membrane survives it. Plant root cells use this voltage to pull in positive ions.",
+       "go": {
+        "c": "phyto",
+        "l": 2,
+        "n": "Electricity at the root"
+       }
+      }
+     ],
+     "quiz": [
+      {
+       "q": "What happens to an atom in an electric field?",
+       "a": "Its electron cloud and nucleus shift apart slightly",
+       "w": [
+        "It splits",
+        "It loses its electrons"
+       ]
+      },
+      {
+       "q": "Why is a water molecule a permanent dipole?",
+       "a": "Oxygen pulls electrons, and the shape is bent",
+       "w": [
+        "It is radioactive",
+        "It is magnetic"
+       ]
+      },
+      {
+       "q": "A dielectric of κ = 5 fills a 2 nF capacitor. The capacitance becomes...",
+       "a": "10 nF",
+       "w": [
+        "0.4 nF",
+        "7 nF"
+       ]
+      },
+      {
+       "q": "Why does salt dissolve in water?",
+       "a": "Water's κ of about 80 weakens the ion attraction to 1/80",
+       "w": [
+        "Water is hot",
+        "Salt is soft"
+       ]
+      },
+      {
+       "q": "Why is the refractive index of water only 1.33 although κ = 80?",
+       "a": "At light's frequency only electrons can follow, so κ is about 1.77",
+       "w": [
+        "Water is not a dielectric",
+        "Light cannot enter water"
+       ]
+      },
+      {
+       "q": "What is the field across a 5 nm membrane at 150 mV?",
+       "a": "About 3 × 10⁷ V/m",
+       "w": [
+        "About 3 × 10³ V/m",
+        "About 30 V/m"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Polar molecules",
+     "blocks": [
+      {
+       "h": "Unequal sharing",
+       "t": "In a bond between different atoms the shared electrons are not shared equally. Electronegativity measures how strongly an atom pulls on shared electrons: oxygen 3.44, chlorine 3.16, carbon 2.55, hydrogen 2.20, sodium 0.93. The bigger the difference, the more the electrons sit near one atom. The bond becomes a bond dipole, slightly negative (δ−) at the greedy atom and slightly positive (δ+) at the other. Draw it as an arrow pointing to the negative end.",
+       "go": {
+        "c": "bonding",
+        "l": 4,
+        "n": "Shape and polarity"
+       }
+      },
+      {
+       "h": "Shape decides",
+       "t": "A molecule is polar only if the bond dipoles do not cancel. Dipoles are vectors, so they add like forces. In carbon dioxide the two C=O dipoles are equal and point in opposite directions, so they cancel. CO₂ is nonpolar, even though each bond is polar. In water the bonds sit at 104.5°, so they add to a net dipole. Tetrachloromethane, CCl₄, is symmetric and nonpolar. Chloroform, CHCl₃, is not symmetric, so it is polar.",
+       "y": "Why does this matter? Polar molecules attract each other and respond to electric fields. Nonpolar ones barely do. That decides what dissolves in what, what a membrane lets through, and where a pollutant ends up.",
+       "fig": {
+        "w": 320,
+        "h": 160,
+        "cap": "Shape decides whether the bond pulls add or cancel.",
+        "i": [
+         {
+          "k": "t",
+          "x": 80,
+          "y": 12,
+          "t": "Water: bent, polar",
+          "c": "dim",
+          "s": 10
+         },
+         {
+          "k": "o",
+          "x": 80,
+          "y": 52,
+          "r": 13,
+          "c": "neg",
+          "f": "neg",
+          "t": "O",
+          "s": 10
+         },
+         {
+          "k": "o",
+          "x": 50,
+          "y": 88,
+          "r": 9,
+          "c": "dim",
+          "t": "H",
+          "s": 9
+         },
+         {
+          "k": "o",
+          "x": 110,
+          "y": 88,
+          "r": 9,
+          "c": "dim",
+          "t": "H",
+          "s": 9
+         },
+         {
+          "k": "l",
+          "x": 80,
+          "y": 52,
+          "x2": 50,
+          "y2": 88,
+          "c": "dim"
+         },
+         {
+          "k": "l",
+          "x": 80,
+          "y": 52,
+          "x2": 110,
+          "y2": 88,
+          "c": "dim"
+         },
+         {
+          "k": "a",
+          "x": 52,
+          "y": 80,
+          "x2": 72,
+          "y2": 60,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 108,
+          "y": 80,
+          "x2": 88,
+          "y2": 60,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 80,
+          "y": 140,
+          "x2": 80,
+          "y2": 108,
+          "c": "warn"
+         },
+         {
+          "k": "t",
+          "x": 80,
+          "y": 152,
+          "t": "net dipole",
+          "c": "warn",
+          "s": 9
+         },
+         {
+          "k": "t",
+          "x": 240,
+          "y": 12,
+          "t": "Carbon dioxide: straight, nonpolar",
+          "c": "dim",
+          "s": 10
+         },
+         {
+          "k": "o",
+          "x": 200,
+          "y": 70,
+          "r": 12,
+          "c": "neg",
+          "f": "neg",
+          "t": "O",
+          "s": 10
+         },
+         {
+          "k": "o",
+          "x": 240,
+          "y": 70,
+          "r": 12,
+          "c": "dim",
+          "t": "C",
+          "s": 10
+         },
+         {
+          "k": "o",
+          "x": 280,
+          "y": 70,
+          "r": 12,
+          "c": "neg",
+          "f": "neg",
+          "t": "O",
+          "s": 10
+         },
+         {
+          "k": "a",
+          "x": 228,
+          "y": 70,
+          "x2": 208,
+          "y2": 70,
+          "c": "acc"
+         },
+         {
+          "k": "a",
+          "x": 252,
+          "y": 70,
+          "x2": 272,
+          "y2": 70,
+          "c": "acc"
+         },
+         {
+          "k": "t",
+          "x": 240,
+          "y": 110,
+          "t": "two pulls cancel",
+          "c": "dim",
+          "s": 9
+         },
+         {
+          "k": "t",
+          "x": 240,
+          "y": 126,
+          "t": "no net dipole",
+          "c": "warn",
+          "s": 9
+         }
+        ]
+       }
+      },
+      {
+       "h": "Like dissolves like",
+       "t": "Polar solvents like water dissolve polar and ionic things such as sugar and salt. Nonpolar solvents like hexane or oil dissolve nonpolar things such as fats. Oil and water do not mix. The reason is that water molecules attract each other strongly by hydrogen bonds, and an oil molecule has nothing to offer in return. It would only break the water's bonds, so the water pushes the oil together. This is the hydrophobic effect. Soap and cell membranes use molecules with a polar head and a nonpolar tail, so that they sit at the boundary.",
+       "y": "Why does this build cells? Lipids with polar heads and oily tails, in water, form double layers by themselves: heads out to the water, tails hidden inside. That is the 5 nm membrane of the last lesson."
+      },
+      {
+       "h": "Measuring polarity: log Kow",
+       "t": "Shake a chemical between octanol and water. The ratio of its concentration in the octanol to that in water is the Kow. The scale is logarithmic. A log Kow of 0 means equal, 3 means 1,000 times more in the oil. Low numbers are water-loving, and high numbers are fat-loving. This single number predicts a lot: how strongly a chemical sticks to soil, whether it passes into plant roots, and whether it builds up in the fat of animals.",
+       "y": "What happened with DDT? Its log Kow is about 6.9, so it dissolves in fat and collects in the bodies of animals and climbs the food chain. Fish-eating birds, at the top, built up so much that their eggshells thinned and broke. Rachel Carson described this in Silent Spring in 1962. A high log Kow means a chemical stays around.",
+       "fig": {
+        "w": 320,
+        "h": 134,
+        "cap": "Where some chemicals sit on the log Kow scale.",
+        "i": [
+         {
+          "k": "l",
+          "x": 40,
+          "y": 60,
+          "x2": 290,
+          "y2": 60,
+          "c": "dim"
+         },
+         {
+          "k": "l",
+          "x": 61.7,
+          "y": 54,
+          "x2": 61.7,
+          "y2": 66,
+          "c": "dim"
+         },
+         {
+          "k": "t",
+          "x": 61.7,
+          "y": 78,
+          "t": "ethanol",
+          "c": "dim",
+          "s": 9
+         },
+         {
+          "k": "t",
+          "x": 61.7,
+          "y": 42,
+          "t": "−0.3",
+          "c": "acc",
+          "s": 9
+         },
+         {
+          "k": "l",
+          "x": 117.5,
+          "y": 54,
+          "x2": 117.5,
+          "y2": 66,
+          "c": "dim"
+         },
+         {
+          "k": "t",
+          "x": 113.5,
+          "y": 78,
+          "t": "phenol",
+          "c": "dim",
+          "s": 9,
+          "a": "r"
+         },
+         {
+          "k": "t",
+          "x": 113.5,
+          "y": 42,
+          "t": "1.5",
+          "c": "acc",
+          "s": 9,
+          "a": "r"
+         },
+         {
+          "k": "l",
+          "x": 136.1,
+          "y": 54,
+          "x2": 136.1,
+          "y2": 66,
+          "c": "dim"
+         },
+         {
+          "k": "t",
+          "x": 136.1,
+          "y": 94,
+          "t": "benzene",
+          "c": "dim",
+          "s": 9
+         },
+         {
+          "k": "t",
+          "x": 136.1,
+          "y": 30,
+          "t": "2.1",
+          "c": "acc",
+          "s": 9
+         },
+         {
+          "k": "l",
+          "x": 145.4,
+          "y": 54,
+          "x2": 145.4,
+          "y2": 66,
+          "c": "dim"
+         },
+         {
+          "k": "t",
+          "x": 149.4,
+          "y": 78,
+          "t": "TCE",
+          "c": "dim",
+          "s": 9,
+          "a": "l"
+         },
+         {
+          "k": "t",
+          "x": 149.4,
+          "y": 42,
+          "t": "2.4",
+          "c": "acc",
+          "s": 9,
+          "a": "l"
+         },
+         {
+          "k": "l",
+          "x": 284.9,
+          "y": 54,
+          "x2": 284.9,
+          "y2": 66,
+          "c": "dim"
+         },
+         {
+          "k": "t",
+          "x": 284.9,
+          "y": 78,
+          "t": "DDT",
+          "c": "dim",
+          "s": 9
+         },
+         {
+          "k": "t",
+          "x": 284.9,
+          "y": 42,
+          "t": "6.9",
+          "c": "acc",
+          "s": 9
+         },
+         {
+          "k": "t",
+          "x": 60,
+          "y": 120,
+          "t": "likes water",
+          "c": "dim",
+          "s": 10,
+          "a": "l"
+         },
+         {
+          "k": "t",
+          "x": 290,
+          "y": 120,
+          "t": "likes oil and fat",
+          "c": "dim",
+          "s": 10,
+          "a": "r"
+         },
+         {
+          "k": "a",
+          "x": 120,
+          "y": 115,
+          "x2": 185,
+          "y2": 115,
+          "c": "dim"
+         },
+         {
+          "k": "t",
+          "x": 165,
+          "y": 12,
+          "t": "log Kow",
+          "c": "dim",
+          "s": 10
+         }
+        ]
+       },
+       "go": {
+        "c": "phyto",
+        "l": 4,
+        "n": "Can it get in? The log Kow rule"
+       }
+      },
+      {
+       "h": "Hydrogen bonds and water's odd traits",
+       "t": "Polarity makes hydrogen bonds: the slightly positive H of one water molecule is pulled to the slightly negative O of another. These bonds explain why water boils at 100 °C although H₂S, a similar molecule without them, boils at about −60 °C. They also give water high surface tension, a strong tendency to cling to itself, and a solid, ice, that is less dense than the liquid. The same cohesion lets a column of water be pulled up a 100 m tree.",
+       "go": {
+        "c": "phyto",
+        "l": 2,
+        "n": "The pull from above"
+       }
+      }
+     ],
+     "quiz": [
+      {
+       "q": "What is electronegativity?",
+       "a": "How strongly an atom pulls on shared electrons",
+       "w": [
+        "How heavy an atom is",
+        "How hot an atom is"
+       ]
+      },
+      {
+       "q": "Why is CO₂ nonpolar although its bonds are polar?",
+       "a": "The two bond dipoles cancel in a straight line",
+       "w": [
+        "It has no bonds",
+        "It is a solid"
+       ]
+      },
+      {
+       "q": "Why do oil and water not mix?",
+       "a": "Water molecules attract each other more than they attract oil",
+       "w": [
+        "Oil is heavier",
+        "Water is colder"
+       ]
+      },
+      {
+       "q": "A log Kow of 3 means the chemical is...",
+       "a": "1,000 times more concentrated in octanol than in water",
+       "w": [
+        "3 times heavier",
+        "3 percent soluble"
+       ]
+      },
+      {
+       "q": "Why did DDT hurt birds at the top of the food chain?",
+       "a": "It is fat-loving and builds up as it climbs the chain",
+       "w": [
+        "It is very hot",
+        "It is radioactive"
+       ]
+      },
+      {
+       "q": "Why does water boil at 100 °C although H₂S boils at −60 °C?",
+       "a": "Hydrogen bonds hold water molecules together",
+       "w": [
+        "Water is heavier",
+        "H₂S is lighter"
        ]
       }
      ]
