@@ -1,508 +1,248 @@
 {
-  "version": 1,
-  "plugins": [
+ "version": 1,
+ "plugins": [
+  {
+   "id": "zh-daily",
+   "name": "Chinese daily words",
+   "kind": "daily",
+   "perDay": 3,
+   "description": "Three new Chinese words, idioms or lines every day, with pinyin, writing tips and notes. Tap Got it to count what you learned.",
+   "pages": [
     {
-      "id": "zh-vocab",
-      "title": "Chinese Vocabulary Builder",
-      "tag": "Chinese",
-      "level": "Basic",
-      "summary": "Everyday Chinese words with pinyin, writing tips and radicals. Includes shopping words using RM (ringgit).",
-      "lessons": [
-        {
-          "title": "Food and drink",
-          "blocks": [
-            {
-              "h": "Eat and drink: 吃 · 喝",
-              "t": "吃 (chī) means to eat and 喝 (hē) means to drink. Chinese verbs do not change form, so 我吃 / 你吃 / 他吃 all use the same verb.",
-              "f": "我吃饭,你喝茶。 Wǒ chī fàn, nǐ hē chá.",
-              "y": "Writing tip: 吃 and 喝 both have the 口 (mouth) radical on the left, because both are mouth actions."
-            },
-            {
-              "h": "Food words",
-              "t": "饭 fàn (rice, meal), 水 shuǐ (water), 茶 chá (tea), 面 miàn (noodles), 肉 ròu (meat), 菜 cài (vegetable, dish).",
-              "f": "饭 · 水 · 茶 · 面 · 肉 · 菜",
-              "y": "菜 has the grass radical 艹 on top because it first meant leafy vegetables."
-            },
-            {
-              "h": "Taste and hunger",
-              "t": "好吃 hǎochī (tasty), 饿 è (hungry), 渴 kě (thirsty), 饱 bǎo (full). 很 hěn means 'very'.",
-              "f": "我很饿,我想吃面。 Wǒ hěn è, wǒ xiǎng chī miàn.",
-              "y": "饿, 饱 and 饭 share the 饣 food radical, so seeing 饣 tells you the character is about food."
-            }
-          ],
-          "quiz": [
-            {
-              "q": "What does 喝 (hē) mean?",
-              "a": "To drink",
-              "w": ["To eat", "To cook"]
-            },
-            {
-              "q": "Which word means 'hungry'?",
-              "a": "饿 è",
-              "w": ["渴 kě", "饱 bǎo"]
-            },
-            {
-              "q": "Which radical do 饿, 饱 and 饭 share?",
-              "a": "饣 (food)",
-              "w": ["口 (mouth)", "艹 (grass)"]
-            }
-          ]
-        },
-        {
-          "title": "Shopping with RM",
-          "blocks": [
-            {
-              "h": "Asking the price",
-              "t": "多少钱? (duōshao qián) means 'how much?'. In Malaysia the ringgit is written RM and said 令吉 (lìngjí) in Chinese.",
-              "f": "这个多少钱? Zhège duōshao qián?",
-              "y": "Answer pattern: number + 令吉. For example RM15 is 十五令吉 (shíwǔ lìngjí)."
-            },
-            {
-              "h": "Cheap, expensive, discount",
-              "t": "便宜 piányi (cheap), 贵 guì (expensive), 打折 dǎzhé (discount). To bargain: 能不能便宜一点? (néng bu néng piányi yìdiǎn?) means 'can it be a bit cheaper?'",
-              "f": "太贵了!能不能便宜一点?",
-              "y": "The pattern 太…了 (tài…le) means 'too…'. It is also used for praise: 太好了 means 'great!', 太累了 means 'so tired'."
-            },
-            {
-              "h": "Numbers for prices",
-              "t": "一 1, 二 2, 三 3, 四 4, 五 5, 六 6, 七 7, 八 8, 九 9, 十 10. Then 十五 = 15, 二十 = 20, 一百 = 100.",
-              "f": "RM20 = 二十令吉",
-              "y": "Writing tip: 一, 二, 三 are just 1, 2 and 3 horizontal strokes. 十 is a simple cross: horizontal first, then vertical."
-            }
-          ],
-          "quiz": [
-            {
-              "q": "How do you ask 'how much is it?'",
-              "a": "多少钱?",
-              "w": ["几点了?", "你好吗?"]
-            },
-            {
-              "q": "How do you say RM15?",
-              "a": "十五令吉",
-              "w": ["五十令吉", "十一令吉"]
-            },
-            {
-              "q": "What does 太贵了 mean?",
-              "a": "Too expensive",
-              "w": ["Very cheap", "Delicious"]
-            }
-          ]
-        },
-        {
-          "title": "People and feelings",
-          "blocks": [
-            {
-              "h": "People",
-              "t": "朋友 péngyou (friend), 家人 jiārén (family), 老师 lǎoshī (teacher), 学生 xuésheng (student), 同事 tóngshì (colleague).",
-              "f": "他是我的朋友。 Tā shì wǒ de péngyou.",
-              "y": "的 (de) links owner and thing, like 's in English: 我的朋友 = my friend."
-            },
-            {
-              "h": "Feelings",
-              "t": "高兴 gāoxìng (happy), 累 lèi (tired), 忙 máng (busy), 难过 nánguò (sad), 紧张 jǐnzhāng (nervous).",
-              "f": "我今天很忙,也很累。 Wǒ jīntiān hěn máng, yě hěn lèi.",
-              "y": "也 (yě) means 'also' and goes before the verb or adjective."
-            },
-            {
-              "h": "Small talk to use daily",
-              "t": "你好吗? (how are you?) → 我很好,你呢? (I'm fine, and you?). 最近怎么样? means 'how have you been lately?'",
-              "f": "你好吗?我很好,你呢?",
-              "y": "Practice goal: say or write 3 sentences in Chinese every day. Using words is what makes them stick."
-            }
-          ],
-          "quiz": [
-            {
-              "q": "What does 我很累 mean?",
-              "a": "I am very tired",
-              "w": ["I am very busy", "I am very happy"]
-            },
-            {
-              "q": "What does 的 do in 我的朋友?",
-              "a": "Shows ownership (my friend)",
-              "w": ["Makes a question", "Means 'also'"]
-            },
-            {
-              "q": "Which word means 'also'?",
-              "a": "也 yě",
-              "w": ["很 hěn", "太 tài"]
-            }
-          ]
-        },
-        {
-          "title": "Never forget how to write",
-          "blocks": [
-            {
-              "h": "Characters are built from parts",
-              "t": "Many characters are two simple characters joined together. Remember the parts and you remember the whole.",
-              "f": "好 = 女 + 子 · 明 = 日 + 月 · 休 = 亻 + 木 · 林 = 木 + 木 · 想 = 相 + 心",
-              "y": "明 (bright) is sun + moon. 休 (rest) is a person leaning on a tree. 想 (think) is 'look at' over a heart."
-            },
-            {
-              "h": "Radicals that give clues",
-              "t": "氵 water (河, 海, 湖). 讠 speech (说, 请, 谢). 亻 person (你, 他, 们). 忄 heart or feeling (快, 忙, 慢).",
-              "f": "氵河 · 讠说 · 亻你 · 忄忙",
-              "y": "When you meet a new character, spot the radical first. It tells you the topic, even if you cannot read the rest."
-            },
-            {
-              "h": "Stroke order rules",
-              "t": "1) Top to bottom. 2) Left to right. 3) Horizontal before vertical (十). 4) Outside before inside, close the box last (国, 日). 5) Middle before the two sides (小, 水).",
-              "f": "十 · 日 · 国 · 小",
-              "y": "Correct stroke order makes characters look balanced and is how handwriting recognition apps check you."
-            }
-          ],
-          "quiz": [
-            {
-              "q": "好 is made of which two parts?",
-              "a": "女 + 子",
-              "w": ["日 + 月", "木 + 木"]
-            },
-            {
-              "q": "Which radical appears in 说, 请 and 谢?",
-              "a": "讠 (speech)",
-              "w": ["氵 (water)", "忄 (heart)"]
-            },
-            {
-              "q": "Which stroke order rule applies to 十?",
-              "a": "Horizontal before vertical",
-              "w": ["Vertical before horizontal", "Right to left"]
-            }
-          ]
-        }
-      ]
+     "h": "Eat and drink: 吃 · 喝",
+     "t": "吃 (chī) means to eat and 喝 (hē) means to drink. Chinese verbs do not change form, so 我吃 / 你吃 / 他吃 all use the same verb.",
+     "f": "我吃饭,你喝茶。 Wǒ chī fàn, nǐ hē chá.",
+     "y": "Writing tip: 吃 and 喝 both have the 口 (mouth) radical on the left, because both are mouth actions."
     },
     {
-      "id": "zh-guwen",
-      "title": "Gu Wen (古文) Starter",
-      "tag": "Chinese",
-      "level": "Intermediate",
-      "summary": "Classical Chinese basics: key particles, old words versus modern words, and short famous lines from the Analects.",
-      "lessons": [
-        {
-          "title": "Key particles: 之 者 也 乎 矣",
-          "blocks": [
-            {
-              "h": "之 (zhī)",
-              "t": "之 can mean 'of' (like modern 的) or 'it / him / her / them' when it is an object. In 学而时习之, 之 means 'it', the thing you learned.",
-              "f": "学而时习之,不亦说乎? — 《论语》1.1",
-              "y": "Roughly: to learn and review it in good time, is that not a joy? Here 说 is read yuè and means 悦 (joyful)."
-            },
-            {
-              "h": "者 and 也: the 'X is Y' pattern",
-              "t": "者 means 'the one who / the thing that'. 也 ends a statement, like 'is' plus a full stop. The pattern X者,Y也 means 'X is Y'.",
-              "f": "师者,所以传道受业解惑也。 — 韩愈《师说》",
-              "y": "A teacher is the one who passes on the way, teaches skills and clears up doubts."
-            },
-            {
-              "h": "乎, 矣, 焉, 而",
-              "t": "乎 hū: question or exclamation. 矣 yǐ: something completed or changed ('already'). 焉 yān: 'there / in it' or a sentence ending. 而 ér: 'and / but / then'.",
-              "f": "有朋自远方来,不亦乐乎? — 《论语》1.1",
-              "y": "不亦…乎 is a fixed pattern meaning 'is it not…?' and it is used as a polite, rhetorical way to say 'how…!'"
-            }
-          ],
-          "quiz": [
-            {
-              "q": "In 学而时习之, what does 之 refer to?",
-              "a": "'It' (what was learned)",
-              "w": ["'Of'", "'Where'"]
-            },
-            {
-              "q": "Which pattern means 'X is Y'?",
-              "a": "X者,Y也",
-              "w": ["X乎,Y矣", "X而,Y焉"]
-            },
-            {
-              "q": "矣 usually marks what?",
-              "a": "Something completed or changed",
-              "w": ["A question", "A list of items"]
-            }
-          ]
-        },
-        {
-          "title": "Old words versus modern words",
-          "blocks": [
-            {
-              "h": "Pronouns",
-              "t": "吾 wú, 余 yú, 予 yú = I. 汝 rǔ, 尔 ěr = you. 其 qí = his / her / its / their.",
-              "f": "吾日三省吾身。 — 《论语》1.4",
-              "y": "I examine myself three times a day. 省 is read xǐng here and means 'reflect'."
-            },
-            {
-              "h": "Common verbs and negatives",
-              "t": "曰 yuē (say), 欲 yù (want), 知 zhī (know), 可 kě (can), 勿 wù (do not), 莫 mò (none / do not).",
-              "f": "己所不欲,勿施于人。 — 《论语》15.24",
-              "y": "Do not do to others what you do not want done to yourself. 所 turns a verb into 'the thing that…'."
-            },
-            {
-              "h": "Question words",
-              "t": "何 hé (what, why), 岂 qǐ (how could), 谁 shéi (who), 安 ān (where, how).",
-              "f": "岂有此理! Qǐ yǒu cǐ lǐ!",
-              "y": "'How can this be reasonable?!' This classical phrase is still used today to express outrage."
-            }
-          ],
-          "quiz": [
-            {
-              "q": "What does 吾 mean?",
-              "a": "I / me",
-              "w": ["You", "He / she"]
-            },
-            {
-              "q": "Which word means 'do not' in classical Chinese?",
-              "a": "勿",
-              "w": ["曰", "欲"]
-            },
-            {
-              "q": "What does 岂 add to a sentence?",
-              "a": "A rhetorical 'how could…'",
-              "w": ["A past tense", "A list"]
-            }
-          ]
-        },
-        {
-          "title": "Short famous lines to read",
-          "blocks": [
-            {
-              "h": "Learning and thinking",
-              "t": "罔 wǎng means confused and 殆 dài means in danger. Learning without thinking leaves you confused, and thinking without learning leaves you stuck in danger of error.",
-              "f": "学而不思则罔,思而不学则殆。 — 《论语》2.15",
-              "y": "则 zé means 'then', so each half reads 'if A, then B'."
-            },
-            {
-              "h": "Teachers are everywhere",
-              "t": "三人行 (three people walking), 必有我师 (there must be a teacher for me), 焉 (among them).",
-              "f": "三人行,必有我师焉。 — 《论语》7.22",
-              "y": "Whenever three people walk together, I will find a teacher among them."
-            },
-            {
-              "h": "Honest knowing",
-              "t": "知之为知之 (to know it is to know it), 不知为不知 (to not know it is to not know it), 是知也 (this is knowing).",
-              "f": "知之为知之,不知为不知,是知也。 — 《论语》2.17",
-              "y": "Admit what you know and what you do not. Note the X也 pattern again: 是知也 = 'this is knowing'."
-            }
-          ],
-          "quiz": [
-            {
-              "q": "三人行,必有我师焉 means what?",
-              "a": "Among any three people walking, there is a teacher for me",
-              "w": ["Three people are better than one", "Walking with a teacher is dangerous"]
-            },
-            {
-              "q": "What does 则 mean in 学而不思则罔?",
-              "a": "'Then'",
-              "w": ["'Because'", "'Not'"]
-            },
-            {
-              "q": "Which pattern ends 是知也?",
-              "a": "X也 (X is Y)",
-              "w": ["Question with 乎", "Completed with 矣"]
-            }
-          ]
-        }
-      ]
+     "h": "Food words",
+     "t": "饭 fàn (rice, meal), 水 shuǐ (water), 茶 chá (tea), 面 miàn (noodles), 肉 ròu (meat), 菜 cài (vegetable, dish).",
+     "f": "饭 · 水 · 茶 · 面 · 肉 · 菜",
+     "y": "菜 has the grass radical 艹 on top because it first meant leafy vegetables."
     },
     {
-      "id": "zh-phrases",
-      "title": "Idioms, Quotes and Beautiful Lines",
-      "tag": "Chinese",
-      "level": "Basic to Intermediate",
-      "summary": "Chengyu (idioms), famous quotes, 优美句子 (beautiful sentences) and everyday phrases, each with meaning and use.",
-      "lessons": [
-        {
-          "title": "Chengyu (成语) idioms",
-          "blocks": [
-            {
-              "h": "Persistence and results",
-              "t": "持之以恒 chí zhī yǐ héng: keep going steadily. 半途而废 bàn tú ér fèi: give up halfway. 事半功倍 shì bàn gōng bèi: half the effort, double the result.",
-              "f": "持之以恒 · 半途而废 · 事半功倍",
-              "y": "半途而废 literally means 'stop halfway on the road'. Its opposite is 持之以恒."
-            },
-            {
-              "h": "Do not overdo it",
-              "t": "画蛇添足 huà shé tiān zú: you draw a snake and add feet, which ruins it. Use it when extra effort makes something worse.",
-              "f": "画蛇添足",
-              "y": "From a story where a man won a drawing contest, then added feet to his snake and lost."
-            },
-            {
-              "h": "Do not wait for luck",
-              "t": "守株待兔 shǒu zhū dài tù: a farmer saw a rabbit hit a tree stump and waited by the stump for more rabbits. Use it for people who wait for luck instead of acting.",
-              "f": "守株待兔",
-              "y": "株 is a tree stump. The idiom is about laziness and hoping for luck."
-            },
-            {
-              "h": "Better late than never",
-              "t": "亡羊补牢 wáng yáng bǔ láo: mend the pen after losing a sheep. Fix the problem, even late, to stop further loss.",
-              "f": "亡羊补牢,未为迟也。",
-              "y": "The longer saying adds 未为迟也: it is not too late."
-            },
-            {
-              "h": "Narrow views and luck",
-              "t": "井底之蛙 jǐng dǐ zhī wā: a frog in a well, who only sees a small piece of sky. 塞翁失马 sài wēng shī mǎ: a lost horse may turn into a blessing.",
-              "f": "井底之蛙 · 塞翁失马",
-              "y": "塞翁失马,焉知非福 means 'who knows it is not a blessing?', a reminder that bad luck can lead to good."
-            }
-          ],
-          "quiz": [
-            {
-              "q": "Which idiom means 'give up halfway'?",
-              "a": "半途而废",
-              "w": ["持之以恒", "事半功倍"]
-            },
-            {
-              "q": "画蛇添足 is used when…",
-              "a": "Extra effort makes things worse",
-              "w": ["You are waiting for luck", "You finish early"]
-            },
-            {
-              "q": "Which idiom describes someone waiting for luck instead of acting?",
-              "a": "守株待兔",
-              "w": ["亡羊补牢", "井底之蛙"]
-            }
-          ]
-        },
-        {
-          "title": "Famous quotes (名言)",
-          "blocks": [
-            {
-              "h": "Start small",
-              "t": "A journey of a thousand li begins with a single step. 里 (lǐ) is an old unit of distance.",
-              "f": "千里之行,始于足下。 — 老子《道德经》",
-              "y": "足下 literally means 'under the foot', so the first step."
-            },
-            {
-              "h": "Small steps add up",
-              "t": "Without piling up small steps, you cannot reach a thousand li.",
-              "f": "不积跬步,无以至千里。 — 荀子《劝学》",
-              "y": "跬 kuǐ is a half-step. 无以 means 'have no way to'."
-            },
-            {
-              "h": "Diligence beats play",
-              "t": "Skill is built through diligence and wasted through play. Deeds are made by careful thought and ruined by carelessness.",
-              "f": "业精于勤,荒于嬉;行成于思,毁于随。 — 韩愈《进学解》",
-              "y": "勤 qín (diligent) versus 嬉 xī (play, idleness). A good line against laziness."
-            },
-            {
-              "h": "Do not waste youth",
-              "t": "If you do not work hard when young, you will regret it when old.",
-              "f": "少壮不努力,老大徒伤悲。 — 汉乐府《长歌行》",
-              "y": "徒 tú means 'in vain'. 老大 means 'when old'."
-            },
-            {
-              "h": "Study with effort",
-              "t": "On the mountain of books diligence is the path, and on the sea of learning hard work is the boat.",
-              "f": "书山有路勤为径,学海无涯苦作舟。",
-              "y": "Popularly attributed to 韩愈, though the exact source is uncertain."
-            }
-          ],
-          "quiz": [
-            {
-              "q": "千里之行,始于足下 teaches…",
-              "a": "Big goals start with a first step",
-              "w": ["Walking is dangerous", "Travel far from home"]
-            },
-            {
-              "q": "In 业精于勤,荒于嬉, what is 嬉?",
-              "a": "Play, idleness",
-              "w": ["Diligence", "Skill"]
-            },
-            {
-              "q": "Who wrote 不积跬步,无以至千里 (劝学)?",
-              "a": "荀子 (Xunzi)",
-              "w": ["老子 (Laozi)", "韩愈 (Han Yu)"]
-            }
-          ]
-        },
-        {
-          "title": "优美句子 beautiful lines",
-          "blocks": [
-            {
-              "h": "Friendship across distance",
-              "t": "If you have a true friend in the world, even the ends of the earth feel like next door.",
-              "f": "海内存知己,天涯若比邻。 — 王勃",
-              "y": "若 ruò means 'like'. 比邻 means 'next-door neighbour'."
-            },
-            {
-              "h": "Hope after a dead end",
-              "t": "When the mountains and rivers seem to end the road, willows and flowers appear and a new village comes into view.",
-              "f": "山重水复疑无路,柳暗花明又一村。 — 陆游",
-              "y": "Used for the moment a hard situation unexpectedly opens up."
-            },
-            {
-              "h": "Aim high",
-              "t": "Once I stand on the summit, all the mountains below will look small.",
-              "f": "会当凌绝顶,一览众山小。 — 杜甫《望岳》",
-              "y": "会当 means 'must / will surely'. 凌 means 'climb over'."
-            },
-            {
-              "h": "Friendship in a poem",
-              "t": "The Peach Blossom Pool is a thousand feet deep, but it is not as deep as Wang Lun's feeling for me.",
-              "f": "桃花潭水深千尺,不及汪伦送我情。 — 李白《赠汪伦》",
-              "y": "不及 means 'not as … as'. A common comparison pattern in poems."
-            },
-            {
-              "h": "Life has ups and downs",
-              "t": "People have joys and sorrows, partings and reunions; the moon has dark and bright, full and thin.",
-              "f": "人有悲欢离合,月有阴晴圆缺。 — 苏轼《水调歌头》",
-              "y": "A four-part pairing pattern: 悲欢 · 离合 · 阴晴 · 圆缺. Great for learning opposite pairs."
-            }
-          ],
-          "quiz": [
-            {
-              "q": "海内存知己,天涯若比邻 is about…",
-              "a": "True friends feel close, even far away",
-              "w": ["Moving to a new city", "Travelling by sea"]
-            },
-            {
-              "q": "山重水复疑无路,柳暗花明又一村 is used when…",
-              "a": "A hard situation suddenly opens up",
-              "w": ["You are lost forever", "You are going home"]
-            },
-            {
-              "q": "In 不及汪伦送我情, what does 不及 mean?",
-              "a": "Not as … as",
-              "w": ["Must", "Already"]
-            }
-          ]
-        },
-        {
-          "title": "Everyday useful phrases",
-          "blocks": [
-            {
-              "h": "Encouragement",
-              "t": "加油 jiāyóu: add oil, meaning 'go for it!' or 'keep going!'. 慢慢来 màn man lái: take your time. 别放弃 bié fàngqì: do not give up.",
-              "f": "加油!别放弃! Jiāyóu! Bié fàngqì!",
-              "y": "加油 is used for sports, exams, work and to cheer up a friend."
-            },
-            {
-              "h": "Polite phrases",
-              "t": "谢谢 xièxie (thanks), 不客气 bú kèqi (you're welcome), 对不起 duìbuqǐ (sorry), 没关系 méi guānxi (it's okay), 不好意思 bù hǎoyìsi (excuse me / sorry).",
-              "f": "不好意思,麻烦你了。 Bù hǎoyìsi, máfan nǐ le.",
-              "y": "麻烦你了 means 'sorry to trouble you'. 辛苦了 xīnkǔ le means 'thanks for your hard work'."
-            },
-            {
-              "h": "Useful when learning",
-              "t": "请再说一遍 (qǐng zài shuō yí biàn): please say it again. 请说慢一点 (qǐng shuō màn yìdiǎn): please speak slower. 这个字怎么写? (zhège zì zěnme xiě?): how do you write this character?",
-              "f": "这个字怎么写? Zhège zì zěnme xiě?",
-              "y": "Use these with Chinese friends. Asking to write or repeat is the fastest way to practise real Chinese."
-            }
-          ],
-          "quiz": [
-            {
-              "q": "What does 加油 mean when cheering someone?",
-              "a": "Keep going!",
-              "w": ["Be careful", "Goodbye"]
-            },
-            {
-              "q": "How do you ask 'how do you write this character?'",
-              "a": "这个字怎么写?",
-              "w": ["这个字多少钱?", "这个字是谁?"]
-            },
-            {
-              "q": "Which phrase means 'sorry to trouble you'?",
-              "a": "麻烦你了",
-              "w": ["不客气", "没关系"]
-            }
-          ]
-        }
-      ]
+     "h": "Taste and hunger",
+     "t": "好吃 hǎochī (tasty), 饿 è (hungry), 渴 kě (thirsty), 饱 bǎo (full). 很 hěn means 'very'.",
+     "f": "我很饿,我想吃面。 Wǒ hěn è, wǒ xiǎng chī miàn.",
+     "y": "饿, 饱 and 饭 share the 饣 food radical, so seeing 饣 tells you the character is about food."
+    },
+    {
+     "h": "Asking the price",
+     "t": "多少钱? (duōshao qián) means 'how much?'. In Malaysia the ringgit is written RM and said 令吉 (lìngjí) in Chinese.",
+     "f": "这个多少钱? Zhège duōshao qián?",
+     "y": "Answer pattern: number + 令吉. For example RM15 is 十五令吉 (shíwǔ lìngjí)."
+    },
+    {
+     "h": "Cheap, expensive, discount",
+     "t": "便宜 piányi (cheap), 贵 guì (expensive), 打折 dǎzhé (discount). To bargain: 能不能便宜一点? (néng bu néng piányi yìdiǎn?) means 'can it be a bit cheaper?'",
+     "f": "太贵了!能不能便宜一点?",
+     "y": "The pattern 太…了 (tài…le) means 'too…'. It is also used for praise: 太好了 means 'great!', 太累了 means 'so tired'."
+    },
+    {
+     "h": "Numbers for prices",
+     "t": "一 1, 二 2, 三 3, 四 4, 五 5, 六 6, 七 7, 八 8, 九 9, 十 10. Then 十五 = 15, 二十 = 20, 一百 = 100.",
+     "f": "RM20 = 二十令吉",
+     "y": "Writing tip: 一, 二, 三 are just 1, 2 and 3 horizontal strokes. 十 is a simple cross: horizontal first, then vertical."
+    },
+    {
+     "h": "People",
+     "t": "朋友 péngyou (friend), 家人 jiārén (family), 老师 lǎoshī (teacher), 学生 xuésheng (student), 同事 tóngshì (colleague).",
+     "f": "他是我的朋友。 Tā shì wǒ de péngyou.",
+     "y": "的 (de) links owner and thing, like 's in English: 我的朋友 = my friend."
+    },
+    {
+     "h": "Feelings",
+     "t": "高兴 gāoxìng (happy), 累 lèi (tired), 忙 máng (busy), 难过 nánguò (sad), 紧张 jǐnzhāng (nervous).",
+     "f": "我今天很忙,也很累。 Wǒ jīntiān hěn máng, yě hěn lèi.",
+     "y": "也 (yě) means 'also' and goes before the verb or adjective."
+    },
+    {
+     "h": "Small talk to use daily",
+     "t": "你好吗? (how are you?) → 我很好,你呢? (I'm fine, and you?). 最近怎么样? means 'how have you been lately?'",
+     "f": "你好吗?我很好,你呢?",
+     "y": "Practice goal: say or write 3 sentences in Chinese every day. Using words is what makes them stick."
+    },
+    {
+     "h": "Characters are built from parts",
+     "t": "Many characters are two simple characters joined together. Remember the parts and you remember the whole.",
+     "f": "好 = 女 + 子 · 明 = 日 + 月 · 休 = 亻 + 木 · 林 = 木 + 木 · 想 = 相 + 心",
+     "y": "明 (bright) is sun + moon. 休 (rest) is a person leaning on a tree. 想 (think) is 'look at' over a heart."
+    },
+    {
+     "h": "Radicals that give clues",
+     "t": "氵 water (河, 海, 湖). 讠 speech (说, 请, 谢). 亻 person (你, 他, 们). 忄 heart or feeling (快, 忙, 慢).",
+     "f": "氵河 · 讠说 · 亻你 · 忄忙",
+     "y": "When you meet a new character, spot the radical first. It tells you the topic, even if you cannot read the rest."
+    },
+    {
+     "h": "Stroke order rules",
+     "t": "1) Top to bottom. 2) Left to right. 3) Horizontal before vertical (十). 4) Outside before inside, close the box last (国, 日). 5) Middle before the two sides (小, 水).",
+     "f": "十 · 日 · 国 · 小",
+     "y": "Correct stroke order makes characters look balanced and is how handwriting recognition apps check you."
+    },
+    {
+     "h": "之 (zhī)",
+     "t": "之 can mean 'of' (like modern 的) or 'it / him / her / them' when it is an object. In 学而时习之, 之 means 'it', the thing you learned.",
+     "f": "学而时习之,不亦说乎? — 《论语》1.1",
+     "y": "Roughly: to learn and review it in good time, is that not a joy? Here 说 is read yuè and means 悦 (joyful)."
+    },
+    {
+     "h": "者 and 也: the 'X is Y' pattern",
+     "t": "者 means 'the one who / the thing that'. 也 ends a statement, like 'is' plus a full stop. The pattern X者,Y也 means 'X is Y'.",
+     "f": "师者,所以传道受业解惑也。 — 韩愈《师说》",
+     "y": "A teacher is the one who passes on the way, teaches skills and clears up doubts."
+    },
+    {
+     "h": "乎, 矣, 焉, 而",
+     "t": "乎 hū: question or exclamation. 矣 yǐ: something completed or changed ('already'). 焉 yān: 'there / in it' or a sentence ending. 而 ér: 'and / but / then'.",
+     "f": "有朋自远方来,不亦乐乎? — 《论语》1.1",
+     "y": "不亦…乎 is a fixed pattern meaning 'is it not…?' and it is used as a polite, rhetorical way to say 'how…!'"
+    },
+    {
+     "h": "Pronouns",
+     "t": "吾 wú, 余 yú, 予 yú = I. 汝 rǔ, 尔 ěr = you. 其 qí = his / her / its / their.",
+     "f": "吾日三省吾身。 — 《论语》1.4",
+     "y": "I examine myself three times a day. 省 is read xǐng here and means 'reflect'."
+    },
+    {
+     "h": "Common verbs and negatives",
+     "t": "曰 yuē (say), 欲 yù (want), 知 zhī (know), 可 kě (can), 勿 wù (do not), 莫 mò (none / do not).",
+     "f": "己所不欲,勿施于人。 — 《论语》15.24",
+     "y": "Do not do to others what you do not want done to yourself. 所 turns a verb into 'the thing that…'."
+    },
+    {
+     "h": "Question words",
+     "t": "何 hé (what, why), 岂 qǐ (how could), 谁 shéi (who), 安 ān (where, how).",
+     "f": "岂有此理! Qǐ yǒu cǐ lǐ!",
+     "y": "'How can this be reasonable?!' This classical phrase is still used today to express outrage."
+    },
+    {
+     "h": "Learning and thinking",
+     "t": "罔 wǎng means confused and 殆 dài means in danger. Learning without thinking leaves you confused, and thinking without learning leaves you stuck in danger of error.",
+     "f": "学而不思则罔,思而不学则殆。 — 《论语》2.15",
+     "y": "则 zé means 'then', so each half reads 'if A, then B'."
+    },
+    {
+     "h": "Teachers are everywhere",
+     "t": "三人行 (three people walking), 必有我师 (there must be a teacher for me), 焉 (among them).",
+     "f": "三人行,必有我师焉。 — 《论语》7.22",
+     "y": "Whenever three people walk together, I will find a teacher among them."
+    },
+    {
+     "h": "Honest knowing",
+     "t": "知之为知之 (to know it is to know it), 不知为不知 (to not know it is to not know it), 是知也 (this is knowing).",
+     "f": "知之为知之,不知为不知,是知也。 — 《论语》2.17",
+     "y": "Admit what you know and what you do not. Note the X也 pattern again: 是知也 = 'this is knowing'."
+    },
+    {
+     "h": "Persistence and results",
+     "t": "持之以恒 chí zhī yǐ héng: keep going steadily. 半途而废 bàn tú ér fèi: give up halfway. 事半功倍 shì bàn gōng bèi: half the effort, double the result.",
+     "f": "持之以恒 · 半途而废 · 事半功倍",
+     "y": "半途而废 literally means 'stop halfway on the road'. Its opposite is 持之以恒."
+    },
+    {
+     "h": "Do not overdo it",
+     "t": "画蛇添足 huà shé tiān zú: you draw a snake and add feet, which ruins it. Use it when extra effort makes something worse.",
+     "f": "画蛇添足",
+     "y": "From a story where a man won a drawing contest, then added feet to his snake and lost."
+    },
+    {
+     "h": "Do not wait for luck",
+     "t": "守株待兔 shǒu zhū dài tù: a farmer saw a rabbit hit a tree stump and waited by the stump for more rabbits. Use it for people who wait for luck instead of acting.",
+     "f": "守株待兔",
+     "y": "株 is a tree stump. The idiom is about laziness and hoping for luck."
+    },
+    {
+     "h": "Better late than never",
+     "t": "亡羊补牢 wáng yáng bǔ láo: mend the pen after losing a sheep. Fix the problem, even late, to stop further loss.",
+     "f": "亡羊补牢,未为迟也。",
+     "y": "The longer saying adds 未为迟也: it is not too late."
+    },
+    {
+     "h": "Narrow views and luck",
+     "t": "井底之蛙 jǐng dǐ zhī wā: a frog in a well, who only sees a small piece of sky. 塞翁失马 sài wēng shī mǎ: a lost horse may turn into a blessing.",
+     "f": "井底之蛙 · 塞翁失马",
+     "y": "塞翁失马,焉知非福 means 'who knows it is not a blessing?', a reminder that bad luck can lead to good."
+    },
+    {
+     "h": "Start small",
+     "t": "A journey of a thousand li begins with a single step. 里 (lǐ) is an old unit of distance.",
+     "f": "千里之行,始于足下。 — 老子《道德经》",
+     "y": "足下 literally means 'under the foot', so the first step."
+    },
+    {
+     "h": "Small steps add up",
+     "t": "Without piling up small steps, you cannot reach a thousand li.",
+     "f": "不积跬步,无以至千里。 — 荀子《劝学》",
+     "y": "跬 kuǐ is a half-step. 无以 means 'have no way to'."
+    },
+    {
+     "h": "Diligence beats play",
+     "t": "Skill is built through diligence and wasted through play. Deeds are made by careful thought and ruined by carelessness.",
+     "f": "业精于勤,荒于嬉;行成于思,毁于随。 — 韩愈《进学解》",
+     "y": "勤 qín (diligent) versus 嬉 xī (play, idleness). A good line against laziness."
+    },
+    {
+     "h": "Do not waste youth",
+     "t": "If you do not work hard when young, you will regret it when old.",
+     "f": "少壮不努力,老大徒伤悲。 — 汉乐府《长歌行》",
+     "y": "徒 tú means 'in vain'. 老大 means 'when old'."
+    },
+    {
+     "h": "Study with effort",
+     "t": "On the mountain of books diligence is the path, and on the sea of learning hard work is the boat.",
+     "f": "书山有路勤为径,学海无涯苦作舟。",
+     "y": "Popularly attributed to 韩愈, though the exact source is uncertain."
+    },
+    {
+     "h": "Friendship across distance",
+     "t": "If you have a true friend in the world, even the ends of the earth feel like next door.",
+     "f": "海内存知己,天涯若比邻。 — 王勃",
+     "y": "若 ruò means 'like'. 比邻 means 'next-door neighbour'."
+    },
+    {
+     "h": "Hope after a dead end",
+     "t": "When the mountains and rivers seem to end the road, willows and flowers appear and a new village comes into view.",
+     "f": "山重水复疑无路,柳暗花明又一村。 — 陆游",
+     "y": "Used for the moment a hard situation unexpectedly opens up."
+    },
+    {
+     "h": "Aim high",
+     "t": "Once I stand on the summit, all the mountains below will look small.",
+     "f": "会当凌绝顶,一览众山小。 — 杜甫《望岳》",
+     "y": "会当 means 'must / will surely'. 凌 means 'climb over'."
+    },
+    {
+     "h": "Friendship in a poem",
+     "t": "The Peach Blossom Pool is a thousand feet deep, but it is not as deep as Wang Lun's feeling for me.",
+     "f": "桃花潭水深千尺,不及汪伦送我情。 — 李白《赠汪伦》",
+     "y": "不及 means 'not as … as'. A common comparison pattern in poems."
+    },
+    {
+     "h": "Life has ups and downs",
+     "t": "People have joys and sorrows, partings and reunions; the moon has dark and bright, full and thin.",
+     "f": "人有悲欢离合,月有阴晴圆缺。 — 苏轼《水调歌头》",
+     "y": "A four-part pairing pattern: 悲欢 · 离合 · 阴晴 · 圆缺. Great for learning opposite pairs."
+    },
+    {
+     "h": "Encouragement",
+     "t": "加油 jiāyóu: add oil, meaning 'go for it!' or 'keep going!'. 慢慢来 màn man lái: take your time. 别放弃 bié fàngqì: do not give up.",
+     "f": "加油!别放弃! Jiāyóu! Bié fàngqì!",
+     "y": "加油 is used for sports, exams, work and to cheer up a friend."
+    },
+    {
+     "h": "Polite phrases",
+     "t": "谢谢 xièxie (thanks), 不客气 bú kèqi (you're welcome), 对不起 duìbuqǐ (sorry), 没关系 méi guānxi (it's okay), 不好意思 bù hǎoyìsi (excuse me / sorry).",
+     "f": "不好意思,麻烦你了。 Bù hǎoyìsi, máfan nǐ le.",
+     "y": "麻烦你了 means 'sorry to trouble you'. 辛苦了 xīnkǔ le means 'thanks for your hard work'."
+    },
+    {
+     "h": "Useful when learning",
+     "t": "请再说一遍 (qǐng zài shuō yí biàn): please say it again. 请说慢一点 (qǐng shuō màn yìdiǎn): please speak slower. 这个字怎么写? (zhège zì zěnme xiě?): how do you write this character?",
+     "f": "这个字怎么写? Zhège zì zěnme xiě?",
+     "y": "Use these with Chinese friends. Asking to write or repeat is the fastest way to practise real Chinese."
     }
-  ]
+   ]
+  }
+ ]
 }
