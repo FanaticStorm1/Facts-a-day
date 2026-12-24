@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "facts": [
   {
    "tag": "Space",
@@ -1957,6 +1957,897 @@
    "wrong": [
     "About 20",
     "About 100"
+   ]
+  },
+  {
+   "tag": "Space",
+   "title": "A year on Mercury is only 88 days",
+   "text": "Mercury is the closest planet to the Sun and circles it in about 88 Earth days.",
+   "question": "About how long is a year on Mercury?",
+   "answer": "88 Earth days",
+   "wrong": [
+    "225 Earth days",
+    "365 Earth days"
+   ]
+  },
+  {
+   "tag": "Space",
+   "title": "Earth is the densest planet",
+   "text": "Earth packs more mass into its size than any other planet in the solar system, thanks to its iron core.",
+   "question": "Which planet in the solar system is the densest?",
+   "answer": "Earth",
+   "wrong": [
+    "Jupiter",
+    "Mercury"
+   ]
+  },
+  {
+   "tag": "Space",
+   "title": "Saturn has over 100 moons",
+   "text": "Saturn has more than 140 confirmed moons, more than any other planet.",
+   "question": "Which planet is known for having the most confirmed moons, over 100?",
+   "answer": "Saturn",
+   "wrong": [
+    "Mars",
+    "Venus"
+   ]
+  },
+  {
+   "tag": "Space",
+   "title": "Uranus spins on its side",
+   "text": "Uranus is tilted about 98 degrees, so it rolls around the Sun like a ball.",
+   "question": "Which planet rotates tilted on its side?",
+   "answer": "Uranus",
+   "wrong": [
+    "Neptune",
+    "Mars"
+   ]
+  },
+  {
+   "tag": "Space",
+   "title": "The Milky Way holds hundreds of billions of stars",
+   "text": "Our galaxy has an estimated 100 to 400 billion stars.",
+   "question": "What is the name of our home galaxy?",
+   "answer": "The Milky Way",
+   "wrong": [
+    "Andromeda",
+    "The Whirlpool"
+   ]
+  },
+  {
+   "tag": "Space",
+   "title": "A light year measures distance",
+   "text": "One light year is the distance light travels in a year, about 9.5 trillion km.",
+   "question": "What does a light year measure?",
+   "answer": "Distance",
+   "wrong": [
+    "Time",
+    "Brightness"
+   ]
+  },
+  {
+   "tag": "Space",
+   "title": "Astronauts grow taller in space",
+   "text": "With no gravity squashing the spine, astronauts can grow up to about 5 cm taller.",
+   "question": "What happens to astronauts' height in space?",
+   "answer": "They grow a little taller",
+   "wrong": [
+    "They shrink",
+    "It does not change"
+   ]
+  },
+  {
+   "tag": "Space",
+   "title": "The Moon has moonquakes",
+   "text": "Seismometers left by Apollo astronauts recorded quakes that could last for minutes.",
+   "question": "What are quakes on the Moon called?",
+   "answer": "Moonquakes",
+   "wrong": [
+    "Lunar waves",
+    "Craterfalls"
+   ]
+  },
+  {
+   "tag": "Space",
+   "title": "The Sun is a medium-sized star",
+   "text": "It looks huge to us, but many stars are far bigger. It is classed as a yellow dwarf.",
+   "question": "What kind of star is our Sun?",
+   "answer": "A yellow dwarf",
+   "wrong": [
+    "A red giant",
+    "A neutron star"
+   ]
+  },
+  {
+   "tag": "Space",
+   "title": "Halley's Comet returns every 76 years",
+   "text": "It last passed Earth in 1986 and is due again in 2061.",
+   "question": "About how often does Halley's Comet pass Earth?",
+   "answer": "Every 76 years",
+   "wrong": [
+    "Every 7 years",
+    "Every 300 years"
+   ]
+  },
+  {
+   "tag": "Body",
+   "title": "Your stomach acid can dissolve metal",
+   "text": "Stomach acid is strong enough to dissolve some metals, which is why the stomach has a thick mucus lining.",
+   "question": "What protects your stomach from its own acid?",
+   "answer": "A layer of mucus",
+   "wrong": [
+    "A layer of fat",
+    "Thick skin"
+   ]
+  },
+  {
+   "tag": "Body",
+   "title": "Your nose can remember 50,000 smells",
+   "text": "Researchers estimate people can tell apart tens of thousands of different scents.",
+   "question": "Which sense is closely tied to memory and can tell apart tens of thousands of scents?",
+   "answer": "Smell",
+   "wrong": [
+    "Taste",
+    "Touch"
+   ]
+  },
+  {
+   "tag": "Body",
+   "title": "Your eyes can see about 10 million colours",
+   "text": "The three types of cone cells in the eye combine to let people tell apart millions of shades.",
+   "question": "What are the cells in the eye that detect colour called?",
+   "answer": "Cones",
+   "wrong": [
+    "Rods",
+    "Lenses"
+   ]
+  },
+  {
+   "tag": "Body",
+   "title": "A sneeze sprays droplets metres away",
+   "text": "Tiny droplets can fly several metres, which is why you should cover a sneeze.",
+   "question": "Why should you cover a sneeze?",
+   "answer": "Droplets can fly several metres",
+   "wrong": [
+    "It cools the nose",
+    "It stops the sound"
+   ]
+  },
+  {
+   "tag": "Body",
+   "title": "Humans shed about 30,000 skin cells every minute",
+   "text": "Over a month you replace your whole outer layer of skin.",
+   "question": "About how often does the outer layer of your skin renew itself?",
+   "answer": "About every month",
+   "wrong": [
+    "About every day",
+    "About every ten years"
+   ]
+  },
+  {
+   "tag": "Body",
+   "title": "The cornea has no blood vessels",
+   "text": "It takes oxygen straight from the air, which keeps it clear.",
+   "question": "Where does the cornea get most of its oxygen?",
+   "answer": "Straight from the air",
+   "wrong": [
+    "From the blood",
+    "From tears only"
+   ]
+  },
+  {
+   "tag": "Body",
+   "title": "Your small intestine is about 6 metres long",
+   "text": "It is the longest part of the digestive system and absorbs most nutrients.",
+   "question": "Where is most food absorbed in the body?",
+   "answer": "The small intestine",
+   "wrong": [
+    "The stomach",
+    "The large intestine"
+   ]
+  },
+  {
+   "tag": "Body",
+   "title": "Taste buds renew every couple of weeks",
+   "text": "Cells on the tongue are replaced about every 10 to 14 days.",
+   "question": "About how often are taste bud cells replaced?",
+   "answer": "Every 10 to 14 days",
+   "wrong": [
+    "Every day",
+    "Every 10 years"
+   ]
+  },
+  {
+   "tag": "Body",
+   "title": "Exercise helps your brain too",
+   "text": "Regular activity improves memory and focus, and can help reduce stress.",
+   "question": "Besides the body, what else does regular exercise help?",
+   "answer": "Memory and focus",
+   "wrong": [
+    "Eye colour",
+    "Height"
+   ]
+  },
+  {
+   "tag": "Animals",
+   "title": "Octopuses have blue blood",
+   "text": "Their blood uses copper instead of iron to carry oxygen, which makes it blue.",
+   "question": "What colour is octopus blood?",
+   "answer": "Blue",
+   "wrong": [
+    "Red",
+    "Green"
+   ]
+  },
+  {
+   "tag": "Animals",
+   "title": "A flamingo is pink because of its food",
+   "text": "Algae and small shrimp contain pigments that turn the feathers pink.",
+   "question": "Why are flamingos pink?",
+   "answer": "Their food",
+   "wrong": [
+    "Their water",
+    "They are born pink"
+   ]
+  },
+  {
+   "tag": "Animals",
+   "title": "Honeybees can recognise faces",
+   "text": "Experiments show bees can learn and remember human faces.",
+   "question": "Which insect can learn to recognise human faces?",
+   "answer": "The honeybee",
+   "wrong": [
+    "The ant",
+    "The mosquito"
+   ]
+  },
+  {
+   "tag": "Animals",
+   "title": "Sea otters hold hands while sleeping",
+   "text": "They sometimes hold paws so they do not drift apart.",
+   "question": "Why do sea otters hold hands while they sleep?",
+   "answer": "So they do not drift apart",
+   "wrong": [
+    "To keep warm",
+    "To share food"
+   ]
+  },
+  {
+   "tag": "Animals",
+   "title": "A snail has thousands of tiny teeth",
+   "text": "The radula inside its mouth can hold thousands of microscopic teeth.",
+   "question": "What is a snail's tooth-covered tongue called?",
+   "answer": "A radula",
+   "wrong": [
+    "A proboscis",
+    "A beak"
+   ]
+  },
+  {
+   "tag": "Animals",
+   "title": "Penguins propose with pebbles",
+   "text": "Adelie and gentoo penguins give pebbles to a mate they like.",
+   "question": "Which bird is known for giving pebbles to its partner?",
+   "answer": "The penguin",
+   "wrong": [
+    "The pelican",
+    "The parrot"
+   ]
+  },
+  {
+   "tag": "Animals",
+   "title": "Elephants can recognise themselves in a mirror",
+   "text": "This test of self-awareness is passed by only a few species, including elephants and dolphins.",
+   "question": "Which of these animals can recognise itself in a mirror?",
+   "answer": "The elephant",
+   "wrong": [
+    "The goldfish",
+    "The sheep"
+   ]
+  },
+  {
+   "tag": "Animals",
+   "title": "Camels store fat, not water, in their humps",
+   "text": "The fat can be turned into energy and water when food is scarce.",
+   "question": "What is stored in a camel's hump?",
+   "answer": "Fat",
+   "wrong": [
+    "Water",
+    "Air"
+   ]
+  },
+  {
+   "tag": "Animals",
+   "title": "The Komodo dragon is the biggest lizard",
+   "text": "It lives on a few Indonesian islands and can grow up to 3 metres long.",
+   "question": "Which is the largest living lizard?",
+   "answer": "The Komodo dragon",
+   "wrong": [
+    "The iguana",
+    "The gecko"
+   ]
+  },
+  {
+   "tag": "Nature",
+   "title": "Lightning strikes Earth about 100 times a second",
+   "text": "That adds up to millions of strikes every day around the world.",
+   "question": "About how often does lightning strike somewhere on Earth?",
+   "answer": "About 100 times a second",
+   "wrong": [
+    "Once a minute",
+    "Once an hour"
+   ]
+  },
+  {
+   "tag": "Nature",
+   "title": "The Amazon is the largest rainforest",
+   "text": "It is the largest tropical rainforest and covers parts of nine countries.",
+   "question": "Which is the largest tropical rainforest in the world?",
+   "answer": "The Amazon",
+   "wrong": [
+    "The Congo",
+    "The Daintree"
+   ]
+  },
+  {
+   "tag": "Nature",
+   "title": "Trees talk through fungus networks",
+   "text": "Underground fungi link tree roots and can pass sugars and signals between them.",
+   "question": "What links tree roots underground and carries signals between them?",
+   "answer": "Fungi",
+   "wrong": [
+    "Worms",
+    "Rocks"
+   ]
+  },
+  {
+   "tag": "Nature",
+   "title": "Venus flytraps count to catch food",
+   "text": "A trap shuts only if the trigger hairs are touched twice within about 20 seconds, so raindrops do not fool it.",
+   "question": "What does a Venus flytrap eat?",
+   "answer": "Insects",
+   "wrong": [
+    "Soil",
+    "Sunlight only"
+   ]
+  },
+  {
+   "tag": "Nature",
+   "title": "A tornado can spin faster than 300 km/h",
+   "text": "The strongest tornadoes have winds of more than 300 km/h.",
+   "question": "Which weather event can have winds over 300 km/h in a narrow funnel?",
+   "answer": "A tornado",
+   "wrong": [
+    "A thunderstorm",
+    "A blizzard"
+   ]
+  },
+  {
+   "tag": "Nature",
+   "title": "Deserts get cold at night",
+   "text": "With no clouds or humidity to trap the heat, the temperature can drop sharply after sunset.",
+   "question": "Why do deserts get cold at night?",
+   "answer": "There is little humidity to hold the heat",
+   "wrong": [
+    "The sand is frozen",
+    "The Sun moves further away"
+   ]
+  },
+  {
+   "tag": "Nature",
+   "title": "Seawater is about 3.5 percent salt",
+   "text": "The salt comes mostly from rocks on land that rivers wash into the sea.",
+   "question": "About how salty is seawater?",
+   "answer": "About 3.5 percent",
+   "wrong": [
+    "About 0.5 percent",
+    "About 20 percent"
+   ]
+  },
+  {
+   "tag": "Geography",
+   "title": "The Nile and the Amazon fight for longest river",
+   "text": "Measurements differ, but the Nile is usually named the longest at about 6,650 km.",
+   "question": "Which river is usually named the longest in the world?",
+   "answer": "The Nile",
+   "wrong": [
+    "The Thames",
+    "The Mississippi"
+   ]
+  },
+  {
+   "tag": "Geography",
+   "title": "Mount Everest grows a few millimetres a year",
+   "text": "The plates under the Himalayas are still pushing upward.",
+   "question": "Why is Mount Everest still growing?",
+   "answer": "Tectonic plates are pushing up the Himalayas",
+   "wrong": [
+    "Snow keeps piling up",
+    "The Earth is getting bigger"
+   ]
+  },
+  {
+   "tag": "Geography",
+   "title": "Japan has over 6,800 islands",
+   "text": "Most of the people live on just four main islands.",
+   "question": "About how many islands does Japan have?",
+   "answer": "Over 6,800",
+   "wrong": [
+    "About 50",
+    "About 300"
+   ]
+  },
+  {
+   "tag": "Geography",
+   "title": "Brazil speaks Portuguese",
+   "text": "It is the largest country in South America and the only one where Portuguese is the main language.",
+   "question": "Which language is mainly spoken in Brazil?",
+   "answer": "Portuguese",
+   "wrong": [
+    "Spanish",
+    "French"
+   ]
+  },
+  {
+   "tag": "Geography",
+   "title": "The Sahara is about the size of the United States",
+   "text": "It covers roughly 9 million square km across North Africa.",
+   "question": "Which is the largest hot desert in the world?",
+   "answer": "The Sahara",
+   "wrong": [
+    "The Kalahari",
+    "The Thar"
+   ]
+  },
+  {
+   "tag": "Geography",
+   "title": "Iceland sits on two tectonic plates",
+   "text": "The North American and Eurasian plates are slowly pulling apart there.",
+   "question": "In which country can you see the gap between two tectonic plates on land?",
+   "answer": "Iceland",
+   "wrong": [
+    "Italy",
+    "Ireland"
+   ]
+  },
+  {
+   "tag": "Geography",
+   "title": "The Strait of Malacca is one of the busiest sea lanes",
+   "text": "A big share of world trade passes between Malaysia and Indonesia through it.",
+   "question": "Which strait lies between Malaysia and Sumatra?",
+   "answer": "The Strait of Malacca",
+   "wrong": [
+    "The Bosphorus",
+    "The Strait of Gibraltar"
+   ]
+  },
+  {
+   "tag": "Malaysia",
+   "title": "Penang is known for its street food",
+   "text": "George Town in Penang is a UNESCO World Heritage city famous for dishes like char kway teow and assam laksa.",
+   "question": "Which Malaysian state is famous for George Town and its street food?",
+   "answer": "Penang",
+   "wrong": [
+    "Perlis",
+    "Pahang"
+   ]
+  },
+  {
+   "tag": "Malaysia",
+   "title": "The Batu Caves have a 272-step staircase",
+   "text": "The limestone caves near Kuala Lumpur hold a Hindu temple and a giant golden statue.",
+   "question": "How many steps lead up to the Batu Caves temple?",
+   "answer": "272",
+   "wrong": [
+    "100",
+    "500"
+   ]
+  },
+  {
+   "tag": "Malaysia",
+   "title": "Sarawak is the largest state in Malaysia",
+   "text": "It sits on the island of Borneo and is bigger than all of Peninsular Malaysia's states.",
+   "question": "Which is the largest state in Malaysia by area?",
+   "answer": "Sarawak",
+   "wrong": [
+    "Johor",
+    "Pahang"
+   ]
+  },
+  {
+   "tag": "Malaysia",
+   "title": "Hornbills are a symbol of Sarawak",
+   "text": "The rhinoceros hornbill is the state bird and a big part of Dayak culture.",
+   "question": "Which bird is the state symbol of Sarawak?",
+   "answer": "The hornbill",
+   "wrong": [
+    "The eagle",
+    "The parrot"
+   ]
+  },
+  {
+   "tag": "Malaysia",
+   "title": "Malaysia sits on the equator's doorstep",
+   "text": "It lies between about 1 and 7 degrees north of the equator, so the weather is hot and humid all year.",
+   "question": "Why is the weather in Malaysia warm all year?",
+   "answer": "It is close to the equator",
+   "wrong": [
+    "It has no clouds",
+    "It is high in the mountains"
+   ]
+  },
+  {
+   "tag": "Malaysia",
+   "title": "Teh tarik means pulled tea",
+   "text": "The tea is poured back and forth between two containers to make it frothy.",
+   "question": "What does the Malaysian drink teh tarik mean?",
+   "answer": "Pulled tea",
+   "wrong": [
+    "Cold tea",
+    "Sweet tea"
+   ]
+  },
+  {
+   "tag": "Malaysia",
+   "title": "The Malay Peninsula's tallest peak is Gunung Tahan",
+   "text": "It stands about 2,187 m high in Taman Negara.",
+   "question": "What is the highest mountain in Peninsular Malaysia?",
+   "answer": "Gunung Tahan",
+   "wrong": [
+    "Cameron Peak",
+    "Gunung Ledang"
+   ]
+  },
+  {
+   "tag": "Malaysia",
+   "title": "Taman Negara is one of the oldest rainforests",
+   "text": "It is estimated to be about 130 million years old, older than the Amazon.",
+   "question": "Which Malaysian national park is thought to be about 130 million years old?",
+   "answer": "Taman Negara",
+   "wrong": [
+    "Bako",
+    "Penang Hill"
+   ]
+  },
+  {
+   "tag": "Malaysia",
+   "title": "The ringgit is Malaysia's currency",
+   "text": "It is divided into 100 sen and is written RM.",
+   "question": "What is Malaysia's currency called?",
+   "answer": "The ringgit",
+   "wrong": [
+    "The baht",
+    "The rupiah"
+   ]
+  },
+  {
+   "tag": "History",
+   "title": "The Silk Road was a web of trade routes",
+   "text": "Merchants carried silk, spices and ideas between China and Europe for centuries.",
+   "question": "What did the Silk Road mainly connect?",
+   "answer": "China and Europe",
+   "wrong": [
+    "Africa and Australia",
+    "Japan and America"
+   ]
+  },
+  {
+   "tag": "History",
+   "title": "The Rosetta Stone unlocked Egyptian hieroglyphs",
+   "text": "It carried the same text in three scripts, which let scholars decode hieroglyphs in the 1820s.",
+   "question": "Which artefact helped scholars decode Egyptian hieroglyphs?",
+   "answer": "The Rosetta Stone",
+   "wrong": [
+    "The Sphinx",
+    "The Dead Sea Scrolls"
+   ]
+  },
+  {
+   "tag": "History",
+   "title": "The Roman Empire used concrete that still stands",
+   "text": "Roman concrete mixed volcanic ash with lime, and the Pantheon's dome still stands after about 1,900 years.",
+   "question": "Which Roman building has the world's largest unreinforced concrete dome?",
+   "answer": "The Pantheon",
+   "wrong": [
+    "The Colosseum",
+    "The Forum"
+   ]
+  },
+  {
+   "tag": "History",
+   "title": "The printing press spread books across Europe",
+   "text": "After about 1440 books became far cheaper, helping ideas and literacy spread.",
+   "question": "What did the printing press make cheaper?",
+   "answer": "Books",
+   "wrong": [
+    "Clothes",
+    "Houses"
+   ]
+  },
+  {
+   "tag": "History",
+   "title": "The first modern Olympics were in 1896",
+   "text": "They took place in Athens, Greece, with athletes from 14 nations.",
+   "question": "In which city were the first modern Olympics held?",
+   "answer": "Athens",
+   "wrong": [
+    "Paris",
+    "London"
+   ]
+  },
+  {
+   "tag": "History",
+   "title": "Penicillin was found by accident",
+   "text": "Alexander Fleming noticed in 1928 that mould on a dish had killed the bacteria around it.",
+   "question": "Who discovered penicillin in 1928?",
+   "answer": "Alexander Fleming",
+   "wrong": [
+    "Louis Pasteur",
+    "Marie Curie"
+   ]
+  },
+  {
+   "tag": "Tech",
+   "title": "The first email was sent in 1971",
+   "text": "Ray Tomlinson sent it between two computers in the same room and chose the @ sign for addresses.",
+   "question": "Which symbol did Ray Tomlinson choose for email addresses?",
+   "answer": "The @ sign",
+   "wrong": [
+    "The # sign",
+    "The & sign"
+   ]
+  },
+  {
+   "tag": "Tech",
+   "title": "GPS needs at least four satellites",
+   "text": "Your phone uses the signals from four or more satellites to work out latitude, longitude and height.",
+   "question": "How many satellites does a GPS receiver need to find its position in 3D?",
+   "answer": "At least four",
+   "wrong": [
+    "Only one",
+    "Exactly two"
+   ]
+  },
+  {
+   "tag": "Tech",
+   "title": "A byte is eight bits",
+   "text": "A bit is a single 0 or 1, and eight of them make a byte.",
+   "question": "How many bits make a byte?",
+   "answer": "Eight",
+   "wrong": [
+    "Four",
+    "Sixteen"
+   ]
+  },
+  {
+   "tag": "Tech",
+   "title": "The first webcam watched a coffee pot",
+   "text": "In 1991 Cambridge researchers pointed a camera at a coffee pot so they would not walk to an empty one.",
+   "question": "What was the first webcam pointed at?",
+   "answer": "A coffee pot",
+   "wrong": [
+    "A parking lot",
+    "A fish tank"
+   ]
+  },
+  {
+   "tag": "Tech",
+   "title": "A phone has more power than the Apollo computer",
+   "text": "The guidance computer of Apollo 11 had far less memory and speed than a modern phone.",
+   "question": "Compared with the Apollo 11 guidance computer, a modern phone is...",
+   "answer": "Far more powerful",
+   "wrong": [
+    "About the same",
+    "Far weaker"
+   ]
+  },
+  {
+   "tag": "Mind",
+   "title": "Sleep helps you store memories",
+   "text": "While you sleep, the brain replays and strengthens what you learned during the day.",
+   "question": "What does sleep do for memory?",
+   "answer": "It helps store it",
+   "wrong": [
+    "It erases it",
+    "Nothing"
+   ]
+  },
+  {
+   "tag": "Mind",
+   "title": "Your phone alone can distract you",
+   "text": "Some studies suggest that a phone within reach can lower focus even when it is silent and face down, though results are debated.",
+   "question": "What can a phone within reach do to your focus, even when silent?",
+   "answer": "Lower it",
+   "wrong": [
+    "Raise it",
+    "Nothing at all"
+   ]
+  },
+  {
+   "tag": "Mind",
+   "title": "Writing by hand can help you remember",
+   "text": "Several studies find that taking notes by hand can lead to better understanding than typing.",
+   "question": "Which note-taking method often helps understanding more?",
+   "answer": "Writing by hand",
+   "wrong": [
+    "Copying word for word on a laptop",
+    "Not taking notes"
+   ]
+  },
+  {
+   "tag": "Mind",
+   "title": "Teaching someone else helps you learn",
+   "text": "Explaining an idea out loud shows you what you do not yet understand.",
+   "question": "Which study method helps you learn by explaining out loud?",
+   "answer": "Teaching it to someone else",
+   "wrong": [
+    "Reading it once",
+    "Highlighting it"
+   ]
+  },
+  {
+   "tag": "Mind",
+   "title": "Boredom can spark creativity",
+   "text": "Letting the mind wander can lead to new ideas, which is why some ideas come in the shower.",
+   "question": "What can boredom and a wandering mind lead to?",
+   "answer": "New ideas",
+   "wrong": [
+    "Worse memory",
+    "Better eyesight"
+   ]
+  },
+  {
+   "tag": "Science",
+   "title": "Hot water can freeze faster than cold",
+   "text": "This is called the Mpemba effect, though scientists still debate when it happens.",
+   "question": "What is the Mpemba effect?",
+   "answer": "Hot water sometimes freezes faster than cold",
+   "wrong": [
+    "Ice melts in the cold",
+    "Water boils below zero"
+   ]
+  },
+  {
+   "tag": "Science",
+   "title": "Gold is so soft you can bend it by hand",
+   "text": "Pure gold is much softer than other metals, so jewellery mixes it with other metals.",
+   "question": "Why is jewellery gold mixed with other metals?",
+   "answer": "Pure gold is too soft",
+   "wrong": [
+    "Pure gold is too heavy",
+    "Pure gold is magnetic"
+   ]
+  },
+  {
+   "tag": "Science",
+   "title": "A rainbow needs sunshine and rain",
+   "text": "Sunlight bends and reflects inside raindrops and splits into colours.",
+   "question": "What two things do you need to see a rainbow?",
+   "answer": "Sunlight and raindrops",
+   "wrong": [
+    "Wind and clouds",
+    "Moonlight and fog"
+   ]
+  },
+  {
+   "tag": "Science",
+   "title": "Light can cross empty space",
+   "text": "Light needs no material, so sunlight crosses empty space to reach Earth.",
+   "question": "Can light travel through empty space?",
+   "answer": "Yes",
+   "wrong": [
+    "No",
+    "Only at night"
+   ]
+  },
+  {
+   "tag": "Science",
+   "title": "Mercury is the only metal that is liquid at room temperature",
+   "text": "It melts at about minus 39 degrees Celsius.",
+   "question": "Which metal is liquid at room temperature?",
+   "answer": "Mercury",
+   "wrong": [
+    "Iron",
+    "Copper"
+   ]
+  },
+  {
+   "tag": "Science",
+   "title": "Water is made of hydrogen and oxygen",
+   "text": "Each molecule has two hydrogen atoms and one oxygen atom, written H2O.",
+   "question": "What is the chemical formula of water?",
+   "answer": "H2O",
+   "wrong": [
+    "CO2",
+    "O2"
+   ]
+  },
+  {
+   "tag": "Food",
+   "title": "Chillies feel hot because of capsaicin",
+   "text": "It fools the nerves into feeling heat, and milk helps because it washes the oil away.",
+   "question": "Which chemical makes chillies feel hot?",
+   "answer": "Capsaicin",
+   "wrong": [
+    "Caffeine",
+    "Sugar"
+   ]
+  },
+  {
+   "tag": "Food",
+   "title": "Rice feeds about half the world",
+   "text": "It is a main food for billions of people, especially in Asia.",
+   "question": "Which grain is a main food for about half the world's people?",
+   "answer": "Rice",
+   "wrong": [
+    "Oats",
+    "Rye"
+   ]
+  },
+  {
+   "tag": "Food",
+   "title": "Vanilla comes from an orchid",
+   "text": "The vanilla pod grows on a climbing orchid and is the second most expensive spice after saffron.",
+   "question": "Which plant family does vanilla come from?",
+   "answer": "Orchids",
+   "wrong": [
+    "Grasses",
+    "Cacti"
+   ]
+  },
+  {
+   "tag": "Language",
+   "title": "Malay and Indonesian are closely related",
+   "text": "Speakers of the two languages can understand a lot of each other.",
+   "question": "Which language is closely related to Malay?",
+   "answer": "Indonesian",
+   "wrong": [
+    "Thai",
+    "Tagalog"
+   ]
+  },
+  {
+   "tag": "Language",
+   "title": "Chinese characters are over 3,000 years old",
+   "text": "The oldest known Chinese writing is carved on oracle bones from about 1200 BC.",
+   "question": "About how old is the oldest known Chinese writing?",
+   "answer": "Over 3,000 years",
+   "wrong": [
+    "About 300 years",
+    "About 1,000 years"
+   ]
+  },
+  {
+   "tag": "Math",
+   "title": "Zero was invented in India",
+   "text": "Indian mathematicians used zero as a number by the 7th century, and the idea later spread to Europe.",
+   "question": "Where was zero first used as a number?",
+   "answer": "India",
+   "wrong": [
+    "Greece",
+    "Rome"
+   ]
+  },
+  {
+   "tag": "Math",
+   "title": "A circle has 360 degrees",
+   "text": "The number goes back to the Babylonians, who counted in sixties.",
+   "question": "How many degrees are in a full circle?",
+   "answer": "360",
+   "wrong": [
+    "100",
+    "180"
+   ]
+  },
+  {
+   "tag": "Math",
+   "title": "Pi never ends",
+   "text": "Pi is irrational, so its decimals go on forever without repeating.",
+   "question": "What is special about the digits of pi?",
+   "answer": "They never end or repeat",
+   "wrong": [
+    "They stop at 3.14",
+    "They repeat every 7 digits"
    ]
   }
  ]
