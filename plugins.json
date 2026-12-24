@@ -243,6 +243,1301 @@
      "y": "Use these with Chinese friends. Asking to write or repeat is the fastest way to practise real Chinese."
     }
    ]
+  },
+  {
+   "id": "zh-words",
+   "name": "Chinese words",
+   "kind": "lexicon",
+   "description": "Words, chengyu and beautiful sentences with pinyin, meaning and an example. Tap I'm confident on the ones you know, then test yourself on them.",
+   "groups": [
+    {
+     "title": "Words",
+     "entries": [
+      {
+       "id": "w001",
+       "zh": "峡湾",
+       "py": "xiáwān",
+       "en": "fjord (a long, narrow sea inlet between steep cliffs)",
+       "ex": "挪威的峡湾风景壮丽,每年吸引大批游客。",
+       "exPy": "Nuó wēi de xiá wān fēng jǐng zhuàng lì, měi nián xī yǐn dà pī yóu kè.",
+       "exEn": "Norway's fjords are magnificent and attract large numbers of tourists every year."
+      },
+      {
+       "id": "w002",
+       "zh": "批驳",
+       "py": "pībó",
+       "en": "to refute, to rebut",
+       "ex": "他用大量数据批驳了对方的观点。",
+       "exPy": "Tā yòng dà liàng shù jù pī bó le duì fāng de guān diǎn.",
+       "exEn": "He used a lot of data to refute the other side's view."
+      },
+      {
+       "id": "w003",
+       "zh": "揭去",
+       "py": "jiēqù",
+       "en": "to peel off, to remove (a cover or seal)",
+       "ex": "她小心地揭去了瓶口的封条。",
+       "exPy": "Tā xiǎo xīn de jiē qù le píng kǒu de fēng tiáo.",
+       "exEn": "She carefully peeled the seal off the mouth of the bottle."
+      },
+      {
+       "id": "w004",
+       "zh": "揭",
+       "py": "jiē",
+       "en": "to lift off, to uncover, to expose",
+       "ex": "她揭开锅盖,香气扑鼻而来。",
+       "exPy": "Tā jiē kāi guō gài, xiāng qì pū bí ér lái.",
+       "exEn": "She lifted the pot lid and the fragrance hit her nose."
+      },
+      {
+       "id": "w005",
+       "zh": "眺",
+       "py": "tiào",
+       "en": "to look far into the distance",
+       "ex": "站在塔顶远眺,整座城市尽收眼底。",
+       "exPy": "Zhàn zài tǎ dǐng yuǎn tiào, zhěng zuò chéng shì jìn shōu yǎn dǐ.",
+       "exEn": "Looking into the distance from the top of the tower, the whole city lies before your eyes."
+      },
+      {
+       "id": "w006",
+       "zh": "凝",
+       "py": "níng",
+       "en": "to congeal, to freeze; to concentrate",
+       "ex": "冬天湖水凝成了厚厚的冰。",
+       "exPy": "Dōng tiān hú shuǐ níng chéng le hòu hòu de bīng.",
+       "exEn": "In winter the lake water froze into thick ice."
+      },
+      {
+       "id": "w007",
+       "zh": "涉",
+       "py": "shè",
+       "en": "to wade across; to involve",
+       "ex": "他卷起裤腿,涉水过了河。",
+       "exPy": "Tā juǎn qǐ kù tuǐ, shè shuǐ guò le hé.",
+       "exEn": "He rolled up his trouser legs and waded across the river."
+      },
+      {
+       "id": "w008",
+       "zh": "懈怠",
+       "py": "xièdài",
+       "en": "slack, lax, negligent",
+       "ex": "学习不能有半点懈怠。",
+       "exPy": "Xué xí bù néng yǒu bàn diǎn xiè dài.",
+       "exEn": "You must not slacken in your studies even a little."
+      },
+      {
+       "id": "w009",
+       "zh": "拖延",
+       "py": "tuōyán",
+       "en": "to procrastinate, to delay",
+       "ex": "他总是拖延作业,最后一晚才赶工。",
+       "exPy": "Tā zǒng shì tuō yán zuò yè, zuì hòu yì wǎn cái gǎn gōng.",
+       "exEn": "He always puts off his homework and only rushes it on the last night."
+      },
+      {
+       "id": "w010",
+       "zh": "专注",
+       "py": "zhuānzhù",
+       "en": "focused, absorbed",
+       "ex": "他读书时非常专注,连电话响了都没听见。",
+       "exPy": "Tā dú shū shí fēi cháng zhuān zhù, lián diàn huà xiǎng le dōu méi tīng jiàn.",
+       "exEn": "He is so absorbed when reading that he did not even hear the phone ring."
+      },
+      {
+       "id": "w011",
+       "zh": "诱惑",
+       "py": "yòuhuò",
+       "en": "temptation; to tempt",
+       "ex": "手机的诱惑太大,我很难放下它。",
+       "exPy": "Shǒu jī de yòu huò tài dà, wǒ hěn nán fàng xià tā.",
+       "exEn": "The temptation of my phone is so strong that I find it hard to put it down."
+      },
+      {
+       "id": "w012",
+       "zh": "克制",
+       "py": "kèzhì",
+       "en": "to restrain oneself; self-control",
+       "ex": "他努力克制自己不去刷短视频。",
+       "exPy": "Tā nǔ lì kè zhì zì jǐ bú qù shuā duǎn shì pín.",
+       "exEn": "He tried hard to restrain himself from scrolling short videos."
+      },
+      {
+       "id": "w013",
+       "zh": "沉迷",
+       "py": "chénmí",
+       "en": "to be addicted to, to be lost in",
+       "ex": "不少年轻人沉迷于网络游戏。",
+       "exPy": "Bù shǎo nián qīng rén chén mí yú wǎng luò yóu xì.",
+       "exEn": "Quite a few young people are addicted to online games."
+      },
+      {
+       "id": "w014",
+       "zh": "坚持",
+       "py": "jiānchí",
+       "en": "to persist, to keep at it",
+       "ex": "只要坚持每天练习,你一定会进步。",
+       "exPy": "Zhǐ yào jiān chí měi tiān liàn xí, nǐ yí dìng huì jìn bù.",
+       "exEn": "As long as you keep practising every day, you will surely improve."
+      },
+      {
+       "id": "w015",
+       "zh": "颁布",
+       "py": "bānbù",
+       "en": "to promulgate, to issue (a law)",
+       "ex": "政府颁布了新的环保法规。",
+       "exPy": "Zhèng fǔ bān bù le xīn de huán bǎo fǎ guī.",
+       "exEn": "The government promulgated new environmental regulations."
+      },
+      {
+       "id": "w016",
+       "zh": "缓解",
+       "py": "huǎnjiě",
+       "en": "to relieve, to ease",
+       "ex": "散步可以缓解压力。",
+       "exPy": "Sàn bù kě yǐ huǎn jiě yā lì.",
+       "exEn": "Taking a walk can relieve stress."
+      },
+      {
+       "id": "w017",
+       "zh": "蔓延",
+       "py": "mànyán",
+       "en": "to spread (like fire or vines)",
+       "ex": "大火迅速蔓延到整座山。",
+       "exPy": "Dà huǒ xùn sù màn yán dào zhěng zuò shān.",
+       "exEn": "The fire quickly spread across the whole mountain."
+      },
+      {
+       "id": "w018",
+       "zh": "沉淀",
+       "py": "chéndiàn",
+       "en": "to settle; to accumulate over time",
+       "ex": "经过多年的沉淀,他的文笔越来越成熟。",
+       "exPy": "Jīng guò duō nián de chén diàn, tā de wén bǐ yuè lái yuè chéng shú.",
+       "exEn": "After years of accumulation, his writing has become more and more mature."
+      },
+      {
+       "id": "w019",
+       "zh": "迥异",
+       "py": "jiǒngyì",
+       "en": "vastly different",
+       "ex": "这对兄弟的性格迥异。",
+       "exPy": "Zhè duì xiōng dì de xìng gé jiǒng yì.",
+       "exEn": "The two brothers have vastly different personalities."
+      },
+      {
+       "id": "w020",
+       "zh": "琐碎",
+       "py": "suǒsuì",
+       "en": "trivial, petty",
+       "ex": "他每天被琐碎的事务缠身。",
+       "exPy": "Tā měi tiān bèi suǒ suì de shì wù chán shēn.",
+       "exEn": "He is tied up with trivial chores every day."
+      },
+      {
+       "id": "w021",
+       "zh": "斟酌",
+       "py": "zhēnzhuó",
+       "en": "to weigh carefully, to deliberate",
+       "ex": "写这封信时,她反复斟酌每一个字。",
+       "exPy": "Xiě zhè fēng xìn shí, tā fǎn fù zhēn zhuó měi yí gè zì.",
+       "exEn": "While writing this letter she weighed every word again and again."
+      },
+      {
+       "id": "w022",
+       "zh": "揣摩",
+       "py": "chuǎimó",
+       "en": "to try to figure out, to ponder",
+       "ex": "他在揣摩老板话里的意思。",
+       "exPy": "Tā zài chuǎi mó lǎo bǎn huà lǐ de yì si.",
+       "exEn": "He is trying to figure out what the boss's words really mean."
+      },
+      {
+       "id": "w023",
+       "zh": "憧憬",
+       "py": "chōngjǐng",
+       "en": "to look forward to, to long for",
+       "ex": "孩子们憧憬着美好的未来。",
+       "exPy": "Hái zi men chōng jǐng zhe měi hǎo de wèi lái.",
+       "exEn": "The children long for a bright future."
+      },
+      {
+       "id": "w024",
+       "zh": "磨砺",
+       "py": "mólì",
+       "en": "to hone, to temper",
+       "ex": "艰苦的生活磨砺了他的意志。",
+       "exPy": "Jiān kǔ de shēng huó mó lì le tā de yì zhì.",
+       "exEn": "A hard life tempered his will."
+      },
+      {
+       "id": "w025",
+       "zh": "缥缈",
+       "py": "piāomiǎo",
+       "en": "hazy, faint and far-off",
+       "ex": "山间云雾缥缈,宛如仙境。",
+       "exPy": "Shān jiān yún wù piāo miǎo, wǎn rú xiān jìng.",
+       "exEn": "Clouds and mist drift hazily among the mountains, like a fairyland."
+      },
+      {
+       "id": "w026",
+       "zh": "喧嚣",
+       "py": "xuānxiāo",
+       "en": "noisy; clamour",
+       "ex": "她想离开城市的喧嚣,过安静的生活。",
+       "exPy": "Tā xiǎng lí kāi chéng shì de xuān xiāo, guò ān jìng de shēng huó.",
+       "exEn": "She wants to leave the clamour of the city and live quietly."
+      },
+      {
+       "id": "w027",
+       "zh": "寂静",
+       "py": "jìjìng",
+       "en": "silent, still",
+       "ex": "深夜的村庄一片寂静。",
+       "exPy": "Shēn yè de cūn zhuāng yí piàn jì jìng.",
+       "exEn": "The village is completely silent late at night."
+      },
+      {
+       "id": "w028",
+       "zh": "徘徊",
+       "py": "páihuái",
+       "en": "to pace back and forth, to linger",
+       "ex": "他在门口徘徊了很久,不敢进去。",
+       "exPy": "Tā zài mén kǒu pái huái le hěn jiǔ, bù gǎn jìn qù.",
+       "exEn": "He lingered at the door for a long time, not daring to go in."
+      },
+      {
+       "id": "w029",
+       "zh": "凝视",
+       "py": "níngshì",
+       "en": "to gaze fixedly",
+       "ex": "她凝视着窗外的雨,陷入了沉思。",
+       "exPy": "Tā níng shì zhe chuāng wài de yǔ, xiàn rù le chén sī.",
+       "exEn": "She gazed at the rain outside the window, lost in thought."
+      },
+      {
+       "id": "w030",
+       "zh": "倾听",
+       "py": "qīngtīng",
+       "en": "to listen attentively",
+       "ex": "好朋友会耐心倾听你的烦恼。",
+       "exPy": "Hǎo péng yǒu huì nài xīn qīng tīng nǐ de fán nǎo.",
+       "exEn": "A good friend will patiently listen to your worries."
+      },
+      {
+       "id": "w031",
+       "zh": "感慨",
+       "py": "gǎnkǎi",
+       "en": "to sigh with emotion",
+       "ex": "看到老照片,他不禁感慨时间过得真快。",
+       "exPy": "Kàn dào lǎo zhào piān, tā bù jīn gǎn kǎi shí jiān guò de zhēn kuài.",
+       "exEn": "Seeing the old photos, he could not help sighing at how fast time flies."
+      },
+      {
+       "id": "w032",
+       "zh": "蕴含",
+       "py": "yùnhán",
+       "en": "to contain, to hold within",
+       "ex": "这句话蕴含着深刻的道理。",
+       "exPy": "Zhè jù huà yùn hán zhe shēn kè de dào lǐ.",
+       "exEn": "This sentence holds a profound truth."
+      },
+      {
+       "id": "w033",
+       "zh": "阐述",
+       "py": "chǎnshù",
+       "en": "to expound, to elaborate",
+       "ex": "老师详细阐述了这个问题的原因。",
+       "exPy": "Lǎo shī xiáng xì chǎn shù le zhè ge wèn tí de yuán yīn.",
+       "exEn": "The teacher explained in detail the reasons for this problem."
+      },
+      {
+       "id": "w034",
+       "zh": "驳回",
+       "py": "bóhuí",
+       "en": "to reject, to overrule",
+       "ex": "法院驳回了他的上诉。",
+       "exPy": "Fǎ yuàn bó huí le tā de shàng sù.",
+       "exEn": "The court rejected his appeal."
+      },
+      {
+       "id": "w035",
+       "zh": "抨击",
+       "py": "pēngjī",
+       "en": "to attack, to harshly criticise",
+       "ex": "报纸抨击这项政策不合理。",
+       "exPy": "Bào zhǐ pēng jī zhè xiàng zhèng cè bù hé lǐ.",
+       "exEn": "The newspaper harshly criticised the policy as unreasonable."
+      },
+      {
+       "id": "w036",
+       "zh": "赞叹",
+       "py": "zàntàn",
+       "en": "to marvel at, to praise",
+       "ex": "游客们对壮丽的瀑布赞叹不已。",
+       "exPy": "Yóu kè men duì zhuàng lì de pù bù zàn tàn bù yǐ.",
+       "exEn": "The tourists marvelled endlessly at the magnificent waterfall."
+      },
+      {
+       "id": "w037",
+       "zh": "屏障",
+       "py": "píngzhàng",
+       "en": "barrier, protective screen",
+       "ex": "高山成了这个村庄天然的屏障。",
+       "exPy": "Gāo shān chéng le zhè ge cūn zhuāng tiān rán de píng zhàng.",
+       "exEn": "The high mountains are a natural barrier for this village."
+      },
+      {
+       "id": "w038",
+       "zh": "荒芜",
+       "py": "huāngwú",
+       "en": "overgrown, desolate",
+       "ex": "多年无人耕种,田地已经荒芜。",
+       "exPy": "Duō nián wú rén gēng zhòng, tián dì yǐ jīng huāng wú.",
+       "exEn": "With nobody farming it for years, the field has become overgrown and desolate."
+      },
+      {
+       "id": "w039",
+       "zh": "繁茂",
+       "py": "fánmào",
+       "en": "lush, luxuriant",
+       "ex": "雨后,花园里的草木更加繁茂。",
+       "exPy": "Yǔ hòu, huā yuán lǐ de cǎo mù gèng jiā fán mào.",
+       "exEn": "After the rain, the plants in the garden are even more lush."
+      },
+      {
+       "id": "w040",
+       "zh": "汹涌",
+       "py": "xiōngyǒng",
+       "en": "surging, turbulent",
+       "ex": "海浪汹涌地拍打着岸边。",
+       "exPy": "Hǎi làng xiōng yǒng de pāi dǎ zhe àn biān.",
+       "exEn": "The waves surged and pounded against the shore."
+      },
+      {
+       "id": "w041",
+       "zh": "涟漪",
+       "py": "liányī",
+       "en": "ripples",
+       "ex": "石子落入湖中,激起一圈圈涟漪。",
+       "exPy": "Shí zǐ luò rù hú zhōng, jī qǐ yì quān quān lián yī.",
+       "exEn": "The stone fell into the lake and set off ring after ring of ripples."
+      },
+      {
+       "id": "w042",
+       "zh": "倒影",
+       "py": "dàoyǐng",
+       "en": "reflection (in water)",
+       "ex": "湖面上映着山的倒影。",
+       "exPy": "Hú miàn shàng yìng zhe shān de dào yǐng.",
+       "exEn": "The reflection of the mountain shines on the lake surface."
+      },
+      {
+       "id": "w043",
+       "zh": "晨曦",
+       "py": "chénxī",
+       "en": "morning light, first light of dawn",
+       "ex": "晨曦洒在山顶,一切都显得那么宁静。",
+       "exPy": "Chén xī sǎ zài shān dǐng, yí qiè dōu xiǎn de nà me níng jìng.",
+       "exEn": "Morning light spills over the mountaintop and everything looks so peaceful."
+      },
+      {
+       "id": "w044",
+       "zh": "黄昏",
+       "py": "huánghūn",
+       "en": "dusk, twilight",
+       "ex": "黄昏时,老人坐在门前看夕阳。",
+       "exPy": "Huáng hūn shí, lǎo rén zuò zài mén qián kàn xī yáng.",
+       "exEn": "At dusk the old man sits in front of his door watching the sunset."
+      },
+      {
+       "id": "w045",
+       "zh": "瞬间",
+       "py": "shùnjiān",
+       "en": "an instant, a moment",
+       "ex": "照片记录下了那美好的瞬间。",
+       "exPy": "Zhào piān jì lù xià le nà měi hǎo de shùn jiān.",
+       "exEn": "The photo recorded that beautiful moment."
+      },
+      {
+       "id": "w046",
+       "zh": "疲惫",
+       "py": "píbèi",
+       "en": "exhausted, worn out",
+       "ex": "加班一周后,他疲惫不堪。",
+       "exPy": "Jiā bān yì zhōu hòu, tā pí bèi bù kān.",
+       "exEn": "After a week of overtime, he is utterly exhausted."
+      },
+      {
+       "id": "w047",
+       "zh": "焦虑",
+       "py": "jiāolǜ",
+       "en": "anxious; anxiety",
+       "ex": "考试前她感到非常焦虑。",
+       "exPy": "Kǎo shì qián tā gǎn dào fēi cháng jiāo lǜ.",
+       "exEn": "She felt very anxious before the exam."
+      },
+      {
+       "id": "w048",
+       "zh": "释然",
+       "py": "shìrán",
+       "en": "relieved, at ease",
+       "ex": "说出心里话后,他终于释然了。",
+       "exPy": "Shuō chū xīn lǐ huà hòu, tā zhōng yú shì rán le.",
+       "exEn": "After saying what was on his mind, he finally felt at ease."
+      },
+      {
+       "id": "w049",
+       "zh": "欣慰",
+       "py": "xīnwèi",
+       "en": "gratified, comforted",
+       "ex": "看到孩子进步,父母感到很欣慰。",
+       "exPy": "Kàn dào hái zi jìn bù, fù mǔ gǎn dào hěn xīn wèi.",
+       "exEn": "Seeing their child improve, the parents feel gratified."
+      },
+      {
+       "id": "w050",
+       "zh": "惭愧",
+       "py": "cánkuì",
+       "en": "ashamed",
+       "ex": "想到自己浪费了那么多时间,他十分惭愧。",
+       "exPy": "Xiǎng dào zì jǐ làng fèi le nà me duō shí jiān, tā shí fēn cán kuì.",
+       "exEn": "Thinking of how much time he wasted, he felt deeply ashamed."
+      },
+      {
+       "id": "w051",
+       "zh": "懊悔",
+       "py": "àohuǐ",
+       "en": "to regret; remorse",
+       "ex": "他懊悔当初没有认真学习。",
+       "exPy": "Tā ào huǐ dāng chū méi yǒu rèn zhēn xué xí.",
+       "exEn": "He regrets not having studied seriously back then."
+      },
+      {
+       "id": "w052",
+       "zh": "笨拙",
+       "py": "bènzhuō",
+       "en": "clumsy, awkward",
+       "ex": "他笨拙地用筷子夹起一块豆腐。",
+       "exPy": "Tā bèn zhuō de yòng kuài zi jiā qǐ yí kuài dòu fǔ.",
+       "exEn": "He clumsily picked up a piece of tofu with chopsticks."
+      },
+      {
+       "id": "w053",
+       "zh": "敏捷",
+       "py": "mǐnjié",
+       "en": "agile, quick",
+       "ex": "猫的动作十分敏捷。",
+       "exPy": "Māo de dòng zuò shí fēn mǐn jié.",
+       "exEn": "Cats move very agilely."
+      },
+      {
+       "id": "w054",
+       "zh": "谦逊",
+       "py": "qiānxùn",
+       "en": "modest, humble",
+       "ex": "他取得了很大成就,却依然谦逊。",
+       "exPy": "Tā qǔ dé le hěn dà chéng jiù, què yī rán qiān xùn.",
+       "exEn": "He has achieved a great deal, yet he is still humble."
+      },
+      {
+       "id": "w055",
+       "zh": "固执",
+       "py": "gùzhí",
+       "en": "stubborn",
+       "ex": "爷爷很固执,谁劝也不听。",
+       "exPy": "Yé yé hěn gù zhí, shuí quàn yě bù tīng.",
+       "exEn": "Grandpa is very stubborn and listens to no one's advice."
+      },
+      {
+       "id": "w056",
+       "zh": "严谨",
+       "py": "yánjǐn",
+       "en": "rigorous, careful",
+       "ex": "他做学问十分严谨。",
+       "exPy": "Tā zuò xué wèn shí fēn yán jǐn.",
+       "exEn": "He is very rigorous in his scholarship."
+      },
+      {
+       "id": "w057",
+       "zh": "勤勉",
+       "py": "qínmiǎn",
+       "en": "diligent, hardworking",
+       "ex": "他一向勤勉,从不迟到早退。",
+       "exPy": "Tā yí xiàng qín miǎn, cóng bù chí dào zǎo tuì.",
+       "exEn": "He has always been diligent and never comes late or leaves early."
+      },
+      {
+       "id": "w058",
+       "zh": "钻研",
+       "py": "zuānyán",
+       "en": "to study intensively",
+       "ex": "她花了三年钻研这门古老的技艺。",
+       "exPy": "Tā huā le sān nián zuān yán zhè mén gǔ lǎo de jì yì.",
+       "exEn": "She spent three years studying this ancient craft in depth."
+      },
+      {
+       "id": "w059",
+       "zh": "积累",
+       "py": "jīlěi",
+       "en": "to accumulate",
+       "ex": "学语言要靠长期积累词汇。",
+       "exPy": "Xué yǔ yán yào kào cháng qī jī lěi cí huì.",
+       "exEn": "Learning a language relies on building up vocabulary over the long term."
+      },
+      {
+       "id": "w060",
+       "zh": "巩固",
+       "py": "gǒnggù",
+       "en": "to consolidate, to strengthen",
+       "ex": "每天复习可以巩固所学的知识。",
+       "exPy": "Měi tiān fù xí kě yǐ gǒng gù suǒ xué de zhī shí.",
+       "exEn": "Reviewing every day helps consolidate what you have learned."
+      },
+      {
+       "id": "w061",
+       "zh": "运用",
+       "py": "yùnyòng",
+       "en": "to use, to apply",
+       "ex": "学了新词就要尽量运用到生活中。",
+       "exPy": "Xué le xīn cí jiù yào jǐn liàng yùn yòng dào shēng huó zhōng.",
+       "exEn": "When you learn a new word, try to use it in daily life."
+      },
+      {
+       "id": "w062",
+       "zh": "辨析",
+       "py": "biànxī",
+       "en": "to distinguish and analyse",
+       "ex": "老师带我们辨析近义词的细微差别。",
+       "exPy": "Lǎo shī dài wǒ men biàn xī jìn yì cí de xì wēi chā bié.",
+       "exEn": "The teacher led us in analysing the subtle differences between near-synonyms."
+      },
+      {
+       "id": "w063",
+       "zh": "默写",
+       "py": "mòxiě",
+       "en": "to write from memory",
+       "ex": "老师让我们默写这首古诗。",
+       "exPy": "Lǎo shī ràng wǒ men mò xiě zhè shǒu gǔ shī.",
+       "exEn": "The teacher had us write this old poem from memory."
+      },
+      {
+       "id": "w064",
+       "zh": "偏旁",
+       "py": "piānpáng",
+       "en": "character component, radical",
+       "ex": "记住偏旁能帮助你记住汉字。",
+       "exPy": "Jì zhù piān páng néng bāng zhù nǐ jì zhù hàn zì.",
+       "exEn": "Remembering the components helps you remember characters."
+      },
+      {
+       "id": "w065",
+       "zh": "笔顺",
+       "py": "bǐshùn",
+       "en": "stroke order",
+       "ex": "写字要按正确的笔顺来写。",
+       "exPy": "Xiě zì yào àn zhèng què de bǐ shùn lái xiě.",
+       "exEn": "You should write characters in the correct stroke order."
+      }
+     ]
+    },
+    {
+     "title": "Chengyu",
+     "entries": [
+      {
+       "id": "c001",
+       "zh": "持之以恒",
+       "py": "chí zhī yǐ héng",
+       "en": "to persevere, to keep at it steadily",
+       "ex": "想学好中文,就要持之以恒,每天都练习。",
+       "exPy": "Xiǎng xué hǎo zhōng wén, jiù yào chí zhī yǐ héng, měi tiān dōu liàn xí.",
+       "exEn": "To learn Chinese well you must persevere and practise every day."
+      },
+      {
+       "id": "c002",
+       "zh": "半途而废",
+       "py": "bàn tú ér fèi",
+       "en": "to give up halfway",
+       "ex": "他学了两个月吉他就半途而废了,真可惜。",
+       "exPy": "Tā xué le liǎng gè yuè jí tā jiù bàn tú ér fèi le, zhēn kě xī.",
+       "exEn": "He gave up the guitar after only two months, which is a pity."
+      },
+      {
+       "id": "c003",
+       "zh": "事半功倍",
+       "py": "shì bàn gōng bèi",
+       "en": "half the effort, twice the result",
+       "ex": "用对方法,学习就能事半功倍。",
+       "exPy": "Yòng duì fāng fǎ, xué xí jiù néng shì bàn gōng bèi.",
+       "exEn": "With the right method, studying gets twice the result for half the effort."
+      },
+      {
+       "id": "c004",
+       "zh": "画蛇添足",
+       "py": "huà shé tiān zú",
+       "en": "to ruin something by adding unnecessary extras",
+       "ex": "文章已经很完整了,再加一段只会画蛇添足。",
+       "exPy": "Wén zhāng yǐ jīng hěn wán zhěng le, zài jiā yí duàn zhǐ huì huà shé tiān zú.",
+       "exEn": "The essay is already complete; adding another paragraph would only spoil it."
+      },
+      {
+       "id": "c005",
+       "zh": "守株待兔",
+       "py": "shǒu zhū dài tù",
+       "en": "to wait for luck instead of making an effort",
+       "ex": "想成功就得努力,不能守株待兔。",
+       "exPy": "Xiǎng chéng gōng jiù děi nǔ lì, bù néng shǒu zhū dài tù.",
+       "exEn": "If you want to succeed you must work hard; you cannot just wait for luck."
+      },
+      {
+       "id": "c006",
+       "zh": "亡羊补牢",
+       "py": "wáng yáng bǔ láo",
+       "en": "to mend the pen after the sheep are lost (better late than never)",
+       "ex": "手机用多了才想起限制时间,虽是亡羊补牢,也不算太晚。",
+       "exPy": "Shǒu jī yòng duō le cái xiǎng qǐ xiàn zhì shí jiān, suī shì wáng yáng bǔ láo, yě bú suàn tài wǎn.",
+       "exEn": "He only thought of limiting his phone time after overusing it; it is mending the pen after the sheep are lost, but it is not too late."
+      },
+      {
+       "id": "c007",
+       "zh": "井底之蛙",
+       "py": "jǐng dǐ zhī wā",
+       "en": "a person with a narrow outlook",
+       "ex": "多出去走走吧,别做井底之蛙。",
+       "exPy": "Duō chū qù zǒu zǒu ba, bié zuò jǐng dǐ zhī wā.",
+       "exEn": "Go out and see more; do not be a frog at the bottom of a well."
+      },
+      {
+       "id": "c008",
+       "zh": "塞翁失马",
+       "py": "sài wēng shī mǎ",
+       "en": "a loss may turn out to be a blessing",
+       "ex": "他丢了工作却找到了更好的,真是塞翁失马,焉知非福。",
+       "exPy": "Tā diū le gōng zuò què zhǎo dào le gèng hǎo de, zhēn shì sài wēng shī mǎ, yān zhī fēi fú.",
+       "exEn": "He lost his job but found a better one, truly a blessing in disguise."
+      },
+      {
+       "id": "c009",
+       "zh": "画龙点睛",
+       "py": "huà lóng diǎn jīng",
+       "en": "to add the finishing touch that brings it to life",
+       "ex": "最后一句话画龙点睛,让整篇文章活了起来。",
+       "exPy": "Zuì hòu yí jù huà huà lóng diǎn jīng, ràng zhěng piān wén zhāng huó le qǐ lái.",
+       "exEn": "The last sentence adds the finishing touch and brings the whole essay to life."
+      },
+      {
+       "id": "c010",
+       "zh": "对牛弹琴",
+       "py": "duì niú tán qín",
+       "en": "to talk to someone who cannot understand",
+       "ex": "跟他讲这些道理,简直是对牛弹琴。",
+       "exPy": "Gēn tā jiǎng zhè xiē dào lǐ, jiǎn zhí shì duì niú tán qín.",
+       "exEn": "Explaining all this to him is simply playing the lute to a cow."
+      },
+      {
+       "id": "c011",
+       "zh": "胸有成竹",
+       "py": "xiōng yǒu chéng zhú",
+       "en": "to have a well-thought-out plan; confident",
+       "ex": "他对这次考试胸有成竹。",
+       "exPy": "Tā duì zhè cì kǎo shì xiōng yǒu chéng zhú.",
+       "exEn": "He is confident about this exam."
+      },
+      {
+       "id": "c012",
+       "zh": "刻舟求剑",
+       "py": "kè zhōu qiú jiàn",
+       "en": "to stubbornly cling to outdated methods",
+       "ex": "时代变了还用老办法,那是刻舟求剑。",
+       "exPy": "Shí dài biàn le hái yòng lǎo bàn fǎ, nà shì kè zhōu qiú jiàn.",
+       "exEn": "Using old methods when times have changed is notching the boat to find the sword."
+      },
+      {
+       "id": "c013",
+       "zh": "掩耳盗铃",
+       "py": "yǎn ěr dào líng",
+       "en": "to deceive oneself",
+       "ex": "不去面对问题,只是掩耳盗铃。",
+       "exPy": "Bú qù miàn duì wèn tí, zhǐ shì yǎn ěr dào líng.",
+       "exEn": "Refusing to face the problem is just deceiving yourself."
+      },
+      {
+       "id": "c014",
+       "zh": "狐假虎威",
+       "py": "hú jiǎ hǔ wēi",
+       "en": "to bully others by borrowing a powerful person's authority",
+       "ex": "他只是狐假虎威,借老板的名义吓唬人。",
+       "exPy": "Tā zhǐ shì hú jiǎ hǔ wēi, jiè lǎo bǎn de míng yì xià hu rén.",
+       "exEn": "He is just throwing around someone else's authority, scaring people in the boss's name."
+      },
+      {
+       "id": "c015",
+       "zh": "杯弓蛇影",
+       "py": "bēi gōng shé yǐng",
+       "en": "to be scared by imaginary threats",
+       "ex": "她神经紧张,一点声音都会杯弓蛇影。",
+       "exPy": "Tā shén jīng jǐn zhāng, yì diǎn shēng yīn dōu huì bēi gōng shé yǐng.",
+       "exEn": "She is so on edge that the slightest sound sets off imaginary fears."
+      },
+      {
+       "id": "c016",
+       "zh": "愚公移山",
+       "py": "yú gōng yí shān",
+       "en": "with determination even mountains can be moved",
+       "ex": "靠着愚公移山的精神,他们终于修好了这条路。",
+       "exPy": "Kào zhe yú gōng yí shān de jīng shén, tā men zhōng yú xiū hǎo le zhè tiáo lù.",
+       "exEn": "With the Foolish Old Man's spirit of moving mountains, they finally finished building the road."
+      },
+      {
+       "id": "c017",
+       "zh": "卧薪尝胆",
+       "py": "wò xīn cháng dǎn",
+       "en": "to endure hardship to prepare for a comeback",
+       "ex": "他卧薪尝胆三年,终于夺回了冠军。",
+       "exPy": "Tā wò xīn cháng dǎn sān nián, zhōng yú duó huí le guàn jūn.",
+       "exEn": "He endured three years of hardship and finally won back the championship."
+      },
+      {
+       "id": "c018",
+       "zh": "破釜沉舟",
+       "py": "pò fǔ chén zhōu",
+       "en": "to burn one's bridges, to commit fully",
+       "ex": "他决定破釜沉舟,辞职创业。",
+       "exPy": "Tā jué dìng pò fǔ chén zhōu, cí zhí chuàng yè.",
+       "exEn": "He decided to burn his bridges and quit his job to start a business."
+      },
+      {
+       "id": "c019",
+       "zh": "一鸣惊人",
+       "py": "yì míng jīng rén",
+       "en": "to amaze everyone with a first great achievement",
+       "ex": "这位新人一鸣惊人,第一部作品就获了奖。",
+       "exPy": "Zhè wèi xīn rén yì míng jīng rén, dì yí bù zuò pǐn jiù huò le jiǎng.",
+       "exEn": "This newcomer amazed everyone: the very first work won an award."
+      },
+      {
+       "id": "c020",
+       "zh": "精益求精",
+       "py": "jīng yì qiú jīng",
+       "en": "to keep improving, to strive for perfection",
+       "ex": "他对每件作品都精益求精。",
+       "exPy": "Tā duì měi jiàn zuò pǐn dōu jīng yì qiú jīng.",
+       "exEn": "He strives for perfection in every piece of work."
+      },
+      {
+       "id": "c021",
+       "zh": "废寝忘食",
+       "py": "fèi qǐn wàng shí",
+       "en": "so absorbed as to forget sleep and meals",
+       "ex": "为了准备考试,她废寝忘食地复习。",
+       "exPy": "Wèi le zhǔn bèi kǎo shì, tā fèi qǐn wàng shí de fù xí.",
+       "exEn": "To prepare for the exam, she revised so hard she forgot to sleep or eat."
+      },
+      {
+       "id": "c022",
+       "zh": "举一反三",
+       "py": "jǔ yī fǎn sān",
+       "en": "to infer many things from one example",
+       "ex": "学习要学会举一反三。",
+       "exPy": "Xué xí yào xué huì jǔ yī fǎn sān.",
+       "exEn": "In studying you should learn to draw many conclusions from one example."
+      },
+      {
+       "id": "c023",
+       "zh": "温故知新",
+       "py": "wēn gù zhī xīn",
+       "en": "to review the old to learn the new",
+       "ex": "常常复习旧知识,才能温故知新。",
+       "exPy": "Cháng cháng fù xí jiù zhī shí, cái néng wēn gù zhī xīn.",
+       "exEn": "Only by often reviewing old knowledge can you learn something new from it."
+      },
+      {
+       "id": "c024",
+       "zh": "融会贯通",
+       "py": "róng huì guàn tōng",
+       "en": "to master thoroughly by integrating knowledge",
+       "ex": "把各科知识融会贯通,才算真正学会。",
+       "exPy": "Bǎ gè kē zhī shí róng huì guàn tōng, cái suàn zhēn zhèng xué huì.",
+       "exEn": "Only when you have integrated knowledge across subjects have you truly learned."
+      },
+      {
+       "id": "c025",
+       "zh": "循序渐进",
+       "py": "xún xù jiàn jìn",
+       "en": "step by step, gradually",
+       "ex": "学汉字要循序渐进,先学简单的。",
+       "exPy": "Xué hàn zì yào xún xù jiàn jìn, xiān xué jiǎn dān de.",
+       "exEn": "Learn characters step by step, starting with the simple ones."
+      },
+      {
+       "id": "c026",
+       "zh": "日积月累",
+       "py": "rì jī yuè lěi",
+       "en": "to build up bit by bit over time",
+       "ex": "词汇量是日积月累的结果。",
+       "exPy": "Cí huì liàng shì rì jī yuè lěi de jié guǒ.",
+       "exEn": "Vocabulary size is the result of accumulating a little each day."
+      },
+      {
+       "id": "c027",
+       "zh": "水滴石穿",
+       "py": "shuǐ dī shí chuān",
+       "en": "constant dripping wears away stone",
+       "ex": "水滴石穿,只要每天坚持就会有成果。",
+       "exPy": "Shuǐ dī shí chuān, zhǐ yào měi tiān jiān chí jiù huì yǒu chéng guǒ.",
+       "exEn": "Dripping water pierces stone; if you persist every day you will see results."
+      },
+      {
+       "id": "c028",
+       "zh": "铁杵成针",
+       "py": "tiě chǔ chéng zhēn",
+       "en": "with perseverance an iron rod can become a needle",
+       "ex": "铁杵成针的故事告诉我们:只要有恒心,什么事都能做成。",
+       "exPy": "Tiě chǔ chéng zhēn de gù shì gào sù wǒ men: zhǐ yào yǒu héng xīn, shén me shì dōu néng zuò chéng.",
+       "exEn": "The story of grinding an iron rod into a needle tells us that with perseverance anything can be done."
+      },
+      {
+       "id": "c029",
+       "zh": "锲而不舍",
+       "py": "qiè ér bù shě",
+       "en": "to keep chiselling away, to persevere relentlessly",
+       "ex": "他锲而不舍地研究了二十年。",
+       "exPy": "Tā qiè ér bù shě de yán jiū le èr shí nián.",
+       "exEn": "He pursued his research relentlessly for twenty years."
+      },
+      {
+       "id": "c030",
+       "zh": "脚踏实地",
+       "py": "jiǎo tà shí dì",
+       "en": "down-to-earth, steady and practical",
+       "ex": "成功要脚踏实地,一步一步来。",
+       "exPy": "Chéng gōng yào jiǎo tà shí de, yí bù yí bù lái.",
+       "exEn": "Success requires being down-to-earth and going step by step."
+      },
+      {
+       "id": "c031",
+       "zh": "三心二意",
+       "py": "sān xīn èr yì",
+       "en": "half-hearted, of two minds",
+       "ex": "学习时三心二意,什么也学不好。",
+       "exPy": "Xué xí shí sān xīn èr yì, shén me yě xué bù hǎo.",
+       "exEn": "If you study half-heartedly, you will not learn anything well."
+      },
+      {
+       "id": "c032",
+       "zh": "心不在焉",
+       "py": "xīn bú zài yān",
+       "en": "absent-minded, not paying attention",
+       "ex": "他上课时心不在焉,一直在看手机。",
+       "exPy": "Tā shàng kè shí xīn bú zài yān, yì zhí zài kàn shǒu jī.",
+       "exEn": "He was absent-minded in class and kept looking at his phone."
+      },
+      {
+       "id": "c033",
+       "zh": "虎头蛇尾",
+       "py": "hǔ tóu shé wěi",
+       "en": "a strong start but a weak finish",
+       "ex": "他做事总是虎头蛇尾。",
+       "exPy": "Tā zuò shì zǒng shì hǔ tóu shé wěi.",
+       "exEn": "He always starts strong and finishes weakly."
+      },
+      {
+       "id": "c034",
+       "zh": "得过且过",
+       "py": "dé guò qiě guò",
+       "en": "to muddle through, to drift along",
+       "ex": "他得过且过,从不为将来打算。",
+       "exPy": "Tā dé guò qiě guò, cóng bú wèi jiāng lái dǎ suàn.",
+       "exEn": "He just drifts along and never plans for the future."
+      },
+      {
+       "id": "c035",
+       "zh": "游手好闲",
+       "py": "yóu shǒu hào xián",
+       "en": "idle, loafing around",
+       "ex": "他整天游手好闲,不肯找工作。",
+       "exPy": "Tā zhěng tiān yóu shǒu hào xián, bù kěn zhǎo gōng zuò.",
+       "exEn": "He loafs around all day and refuses to find a job."
+      },
+      {
+       "id": "c036",
+       "zh": "自强不息",
+       "py": "zì qiáng bù xī",
+       "en": "to constantly strive to improve oneself",
+       "ex": "她自强不息,终于考上了大学。",
+       "exPy": "Tā zì qiáng bù xī, zhōng yú kǎo shàng le dà xué.",
+       "exEn": "She never stopped striving to improve and finally got into university."
+      },
+      {
+       "id": "c037",
+       "zh": "迫不及待",
+       "py": "pò bù jí dài",
+       "en": "too impatient to wait",
+       "ex": "孩子们迫不及待地打开礼物。",
+       "exPy": "Hái zi men pò bù jí dài de dǎ kāi lǐ wù.",
+       "exEn": "The children could not wait to open the presents."
+      },
+      {
+       "id": "c038",
+       "zh": "津津有味",
+       "py": "jīn jīn yǒu wèi",
+       "en": "with great relish, with keen interest",
+       "ex": "他津津有味地读着那本小说。",
+       "exPy": "Tā jīn jīn yǒu wèi de dú zhe nà běn xiǎo shuō.",
+       "exEn": "He read that novel with great interest."
+      },
+      {
+       "id": "c039",
+       "zh": "滔滔不绝",
+       "py": "tāo tāo bù jué",
+       "en": "to talk on and on, endlessly",
+       "ex": "一说起足球,他就滔滔不绝。",
+       "exPy": "Yì shuō qǐ zú qiú, tā jiù tāo tāo bù jué.",
+       "exEn": "Once he starts on football, he talks non-stop."
+      },
+      {
+       "id": "c040",
+       "zh": "眼花缭乱",
+       "py": "yǎn huā liáo luàn",
+       "en": "dazzled, bewildered by variety",
+       "ex": "商店里的商品让我眼花缭乱。",
+       "exPy": "Shāng diàn lǐ de shāng pǐn ràng wǒ yǎn huā liáo luàn.",
+       "exEn": "The goods in the shop dazzle me."
+      },
+      {
+       "id": "c041",
+       "zh": "异口同声",
+       "py": "yì kǒu tóng shēng",
+       "en": "to say in unison",
+       "ex": "大家异口同声地说“好”。",
+       "exPy": "Dà jiā yì kǒu tóng shēng de shuō “hǎo”.",
+       "exEn": "Everyone said “good” in unison."
+      },
+      {
+       "id": "c042",
+       "zh": "与时俱进",
+       "py": "yǔ shí jù jìn",
+       "en": "to keep up with the times",
+       "ex": "我们要与时俱进,不断学习新知识。",
+       "exPy": "Wǒ men yào yǔ shí jù jìn, bú duàn xué xí xīn zhī shí.",
+       "exEn": "We must keep up with the times and keep learning new things."
+      },
+      {
+       "id": "c043",
+       "zh": "取长补短",
+       "py": "qǔ cháng bǔ duǎn",
+       "en": "to learn from others' strengths to make up for one's own weaknesses",
+       "ex": "同学们互相学习,取长补短。",
+       "exPy": "Tóng xué men hù xiāng xué xí, qǔ cháng bǔ duǎn.",
+       "exEn": "The classmates learn from one another, drawing on each other's strengths."
+      }
+     ]
+    },
+    {
+     "title": "Sentences",
+     "entries": [
+      {
+       "id": "s001",
+       "zh": "千里之行,始于足下。",
+       "py": "qiān lǐ zhī xíng, shǐ yú zú xià.",
+       "en": "A journey of a thousand li begins with a single step.",
+       "ex": "想读完这本书,就先读第一页——千里之行,始于足下。",
+       "exPy": "Xiǎng dú wán zhè běn shū, jiù xiān dú dì yí yè —— qiān lǐ zhī xíng, shǐ yú zú xià.",
+       "exEn": "If you want to finish this book, start with the first page: a journey of a thousand li begins with one step.",
+       "src": "老子《道德经》"
+      },
+      {
+       "id": "s002",
+       "zh": "不积跬步,无以至千里。",
+       "py": "bù jī kuǐ bù, wú yǐ zhì qiān lǐ.",
+       "en": "Without piling up small steps you cannot go a thousand li.",
+       "ex": "每天背十个词,不积跬步,无以至千里。",
+       "exPy": "Měi tiān bèi shí gè cí, bù jī kuǐ bù, wú yǐ zhì qiān lǐ.",
+       "exEn": "Memorise ten words a day; without small steps you cannot go a thousand li.",
+       "src": "荀子《劝学》"
+      },
+      {
+       "id": "s003",
+       "zh": "业精于勤,荒于嬉;行成于思,毁于随。",
+       "py": "yè jīng yú qín, huāng yú xī; xíng chéng yú sī, huǐ yú suí.",
+       "en": "Skill is perfected by diligence and ruined by play; deeds succeed through thought and fail through carelessness.",
+       "ex": "想练好字就别偷懒,业精于勤,荒于嬉。",
+       "exPy": "Xiǎng liàn hǎo zì jiù bié tōu lǎn, yè jīng yú qín, huāng yú xī.",
+       "exEn": "If you want to write well, do not be lazy: skill is perfected by diligence and ruined by play.",
+       "src": "韩愈《进学解》"
+      },
+      {
+       "id": "s004",
+       "zh": "少壮不努力,老大徒伤悲。",
+       "py": "shào zhuàng bù nǔ lì, lǎo dà tú shāng bēi.",
+       "en": "If you do not work hard in youth, you will regret it in old age.",
+       "ex": "趁年轻多学点东西吧,少壮不努力,老大徒伤悲。",
+       "exPy": "Chèn nián qīng duō xué diǎn dōng xi ba, shào zhuàng bù nǔ lì, lǎo dà tú shāng bēi.",
+       "exEn": "Learn more while you are young; if you do not work hard in youth you will regret it when old.",
+       "src": "汉乐府《长歌行》"
+      },
+      {
+       "id": "s005",
+       "zh": "海内存知己,天涯若比邻。",
+       "py": "hǎi nèi cún zhī jǐ, tiān yá ruò bǐ lín.",
+       "en": "With a true friend within the seas, the ends of the earth feel like next door.",
+       "ex": "虽然我们隔着千山万水,但海内存知己,天涯若比邻。",
+       "exPy": "Suī rán wǒ men gé zhe qiān shān wàn shuǐ, dàn hǎi nèi cún zhī jǐ, tiān yá ruò bǐ lín.",
+       "exEn": "Although we are separated by countless mountains and rivers, with a true friend the ends of the earth feel like next door.",
+       "src": "王勃《送杜少府之任蜀州》"
+      },
+      {
+       "id": "s006",
+       "zh": "山重水复疑无路,柳暗花明又一村。",
+       "py": "shān chóng shuǐ fù yí wú lù, liǔ àn huā míng yòu yì cūn.",
+       "en": "Mountains and rivers seem to block the way, then willows and flowers reveal a new village.",
+       "ex": "考试失利后,朋友安慰他:山重水复疑无路,柳暗花明又一村。",
+       "exPy": "Kǎo shì shī lì hòu, péng yǒu ān wèi tā: shān chóng shuǐ fù yí wú lù, liǔ àn huā míng yòu yì cūn.",
+       "exEn": "After he failed the exam, a friend comforted him: when the way seems blocked, a new village appears among the willows and flowers.",
+       "src": "陆游《游山西村》"
+      },
+      {
+       "id": "s007",
+       "zh": "会当凌绝顶,一览众山小。",
+       "py": "huì dāng líng jué dǐng, yì lǎn zhòng shān xiǎo.",
+       "en": "Once I stand on the summit, all the mountains will look small.",
+       "ex": "站在山顶,我想起了杜甫的诗:会当凌绝顶,一览众山小。",
+       "exPy": "Zhàn zài shān dǐng, wǒ xiǎng qǐ le dù fǔ de shī: huì dāng líng jué dǐng, yì lǎn zhòng shān xiǎo.",
+       "exEn": "Standing on the summit, I thought of Du Fu's poem: once I stand on the top, all the mountains look small.",
+       "src": "杜甫《望岳》"
+      },
+      {
+       "id": "s008",
+       "zh": "人有悲欢离合,月有阴晴圆缺。",
+       "py": "rén yǒu bēi huān lí hé, yuè yǒu yīn qíng yuán quē.",
+       "en": "People have sorrow and joy, parting and reunion; the moon is dim or bright, full or thin.",
+       "ex": "人有悲欢离合,月有阴晴圆缺,生活本来就是这样。",
+       "exPy": "Rén yǒu bēi huān lí hé, yuè yǒu yīn qíng yuán quē, shēng huó běn lái jiù shì zhè yàng.",
+       "exEn": "People have sorrow and joy, parting and reunion; the moon waxes and wanes. Life is just like that.",
+       "src": "苏轼《水调歌头》"
+      },
+      {
+       "id": "s009",
+       "zh": "但愿人长久,千里共婵娟。",
+       "py": "dàn yuàn rén cháng jiǔ, qiān lǐ gòng chán juān.",
+       "en": "May we live long and share the beauty of the moon, though a thousand li apart.",
+       "ex": "中秋夜,他给远方的亲人发去祝福:但愿人长久,千里共婵娟。",
+       "exPy": "Zhōng qiū yè, tā gěi yuǎn fāng de qīn rén fā qù zhù fú: dàn yuàn rén cháng jiǔ, qiān lǐ gòng chán juān.",
+       "exEn": "On Mid-Autumn night he sent his faraway family a blessing: may we live long and share the moon from a thousand li apart.",
+       "src": "苏轼《水调歌头》"
+      },
+      {
+       "id": "s010",
+       "zh": "春风得意马蹄疾,一日看尽长安花。",
+       "py": "chūn fēng dé yì mǎ tí jí, yí rì kàn jìn cháng ān huā.",
+       "en": "Proud in the spring breeze my horse gallops; in one day I see all the flowers of Chang'an.",
+       "ex": "他拿到了录取通知书,真是春风得意马蹄疾。",
+       "exPy": "Tā ná dào le lù qǔ tōng zhī shū, zhēn shì chūn fēng dé yì mǎ tí jí.",
+       "exEn": "He received his admission letter, truly riding high with the spring breeze and his horse galloping.",
+       "src": "孟郊《登科后》"
+      },
+      {
+       "id": "s011",
+       "zh": "欲穷千里目,更上一层楼。",
+       "py": "yù qióng qiān lǐ mù, gèng shàng yì céng lóu.",
+       "en": "To see a thousand li farther, climb one more storey.",
+       "ex": "学习没有终点,要欲穷千里目,更上一层楼。",
+       "exPy": "Xué xí méi yǒu zhōng diǎn, yào yù qióng qiān lǐ mù, gèng shàng yì céng lóu.",
+       "exEn": "Study has no end point: to see farther, you must climb one more storey.",
+       "src": "王之涣《登鹳雀楼》"
+      },
+      {
+       "id": "s012",
+       "zh": "长风破浪会有时,直挂云帆济沧海。",
+       "py": "cháng fēng pò làng huì yǒu shí, zhí guà yún fān jì cāng hǎi.",
+       "en": "The time will come to ride the wind and break the waves; I will hoist my cloud-sail and cross the sea.",
+       "ex": "虽然现在很难,但他相信长风破浪会有时。",
+       "exPy": "Suī rán xiàn zài hěn nán, dàn tā xiāng xìn cháng fēng pò làng huì yǒu shí.",
+       "exEn": "Although things are hard now, he believes the time will come to ride the wind and break the waves.",
+       "src": "李白《行路难》"
+      },
+      {
+       "id": "s013",
+       "zh": "天生我材必有用,千金散尽还复来。",
+       "py": "tiān shēng wǒ cái bì yǒu yòng, qiān jīn sàn jìn huán fù lái.",
+       "en": "Heaven gave me talent and it must be of use; a thousand gold coins spent will come back again.",
+       "ex": "别灰心,天生我材必有用。",
+       "exPy": "Bié huī xīn, tiān shēng wǒ cái bì yǒu yòng.",
+       "exEn": "Do not lose heart: Heaven gave me talent and it must be of use.",
+       "src": "李白《将进酒》"
+      },
+      {
+       "id": "s014",
+       "zh": "路漫漫其修远兮,吾将上下而求索。",
+       "py": "lù màn màn qí xiū yuǎn xī, wú jiāng shàng xià ér qiú suǒ.",
+       "en": "The road is long and far; I will search high and low.",
+       "ex": "学习汉语的路很长,正如屈原所说:路漫漫其修远兮,吾将上下而求索。",
+       "exPy": "Xué xí hàn yǔ de lù hěn cháng, zhèng rú qū yuán suǒ shuō: lù màn màn qí xiū yuǎn xī, wú jiāng shàng xià ér qiú suǒ.",
+       "exEn": "The road to learning Chinese is long, just as Qu Yuan said: the road is long and far, and I will search high and low.",
+       "src": "屈原《离骚》"
+      },
+      {
+       "id": "s015",
+       "zh": "先天下之忧而忧,后天下之乐而乐。",
+       "py": "xiān tiān xià zhī yōu ér yōu, hòu tiān xià zhī lè ér lè.",
+       "en": "Be the first to worry about the world's troubles and the last to enjoy its pleasures.",
+       "ex": "这位好官一直先天下之忧而忧,后天下之乐而乐。",
+       "exPy": "Zhè wèi hǎo guān yì zhí xiān tiān xià zhī yōu ér yōu, hòu tiān xià zhī lè ér lè.",
+       "exEn": "This good official has always been first to worry about the world's troubles and last to enjoy its pleasures.",
+       "src": "范仲淹《岳阳楼记》"
+      },
+      {
+       "id": "s016",
+       "zh": "落红不是无情物,化作春泥更护花。",
+       "py": "luò hóng bú shì wú qíng wù, huà zuò chūn ní gèng hù huā.",
+       "en": "Fallen petals are not heartless things; they turn into spring mud to protect the flowers.",
+       "ex": "老师退休后还在帮助学生,真是落红不是无情物,化作春泥更护花。",
+       "exPy": "Lǎo shī tuì xiū hòu hái zài bāng zhù xué shēng, zhēn shì luò hóng bú shì wú qíng wù, huà zuò chūn ní gèng hù huā.",
+       "exEn": "The teacher still helps students after retiring, truly like fallen petals that turn into spring mud to protect the flowers.",
+       "src": "龚自珍《己亥杂诗》"
+      },
+      {
+       "id": "s017",
+       "zh": "大漠孤烟直,长河落日圆。",
+       "py": "dà mò gū yān zhí, cháng hé luò rì yuán.",
+       "en": "In the vast desert a lone column of smoke rises straight; over the long river the setting sun is round.",
+       "ex": "这张照片拍出了大漠孤烟直,长河落日圆的壮阔。",
+       "exPy": "Zhè zhāng zhào piān pāi chū le dà mò gū yān zhí, cháng hé luò rì yuán de zhuàng kuò.",
+       "exEn": "This photo captures the grandeur of a lone column of smoke in the desert and a round sun over the long river.",
+       "src": "王维《使至塞上》"
+      },
+      {
+       "id": "s018",
+       "zh": "野火烧不尽,春风吹又生。",
+       "py": "yě huǒ shāo bú jìn, chūn fēng chuī yòu shēng.",
+       "en": "Wildfire cannot burn it all away; it grows again with the spring breeze.",
+       "ex": "失败打不倒他,正如野火烧不尽,春风吹又生。",
+       "exPy": "Shī bài dǎ bú dào tā, zhèng rú yě huǒ shāo bú jìn, chūn fēng chuī yòu shēng.",
+       "exEn": "Failure cannot knock him down, just like wildfire that cannot burn the grass away, which grows again in the spring breeze.",
+       "src": "白居易《赋得古原草送别》"
+      },
+      {
+       "id": "s019",
+       "zh": "采菊东篱下,悠然见南山。",
+       "py": "cǎi jú dōng lí xià, yōu rán jiàn nán shān.",
+       "en": "Picking chrysanthemums by the eastern fence, I calmly look up and see the southern mountain.",
+       "ex": "退休后,他过着采菊东篱下,悠然见南山的生活。",
+       "exPy": "Tuì xiū hòu, tā guò zhe cǎi jú dōng lí xià, yōu rán jiàn nán shān de shēng huó.",
+       "exEn": "After retiring, he lives a life of picking chrysanthemums by the eastern fence and calmly gazing at the southern mountain.",
+       "src": "陶渊明《饮酒》"
+      },
+      {
+       "id": "s020",
+       "zh": "谁知盘中餐,粒粒皆辛苦。",
+       "py": "shéi zhī pán zhōng cān, lì lì jiē xīn kǔ.",
+       "en": "Who knows that every grain in the bowl was hard-won?",
+       "ex": "妈妈常说:谁知盘中餐,粒粒皆辛苦,不要浪费食物。",
+       "exPy": "Mā mā cháng shuō: shuí zhī pán zhōng cān, lì lì jiē xīn kǔ, bú yào làng fèi shí wù.",
+       "exEn": "Mum often says: who knows that every grain in the bowl was hard-won; do not waste food.",
+       "src": "李绅《悯农》"
+      },
+      {
+       "id": "s021",
+       "zh": "沉舟侧畔千帆过,病树前头万木春。",
+       "py": "chén zhōu cè pàn qiān fān guò, bìng shù qián tou wàn mù chūn.",
+       "en": "Beside the sunken ship a thousand sails pass; before the ailing tree ten thousand trees flourish.",
+       "ex": "个人的失败不可怕,沉舟侧畔千帆过,病树前头万木春。",
+       "exPy": "Gè rén de shī bài bù kě pà, chén zhōu cè pàn qiān fān guò, bìng shù qián tou wàn mù chūn.",
+       "exEn": "A personal failure is nothing to fear: beside the sunken ship a thousand sails pass, and before the ailing tree ten thousand trees flourish.",
+       "src": "刘禹锡《酬乐天扬州初逢席上见赠》"
+      },
+      {
+       "id": "s022",
+       "zh": "纸上得来终觉浅,绝知此事要躬行。",
+       "py": "zhǐ shàng dé lái zhōng jué qiǎn, jué zhī cǐ shì yào gōng xíng.",
+       "en": "What you learn from paper always feels shallow; to truly know a matter you must do it yourself.",
+       "ex": "光看书不够,纸上得来终觉浅,绝知此事要躬行,要多开口说中文。",
+       "exPy": "Guāng kàn shū bú gòu, zhǐ shàng dé lái zhōng jué qiǎn, jué zhī cǐ shì yào gōng xíng, yào duō kāi kǒu shuō zhōng wén.",
+       "exEn": "Reading alone is not enough: what comes from paper feels shallow, so to truly know it you must practise, and speak more Chinese.",
+       "src": "陆游《冬夜读书示子聿》"
+      },
+      {
+       "id": "s023",
+       "zh": "问渠那得清如许,为有源头活水来。",
+       "py": "wèn qú nǎ dé qīng rú xǔ, wèi yǒu yuán tóu huó shuǐ lái.",
+       "en": "How can the pond be so clear? Because fresh water flows in from its source.",
+       "ex": "读书让人思想清澈,问渠那得清如许,为有源头活水来。",
+       "exPy": "Dú shū ràng rén sī xiǎng qīng chè, wèn qú nǎ dé qīng rú xǔ, wèi yǒu yuán tóu huó shuǐ lái.",
+       "exEn": "Reading makes the mind clear: how can the pond be so clear? Because fresh water flows in from its source.",
+       "src": "朱熹《观书有感》"
+      },
+      {
+       "id": "s024",
+       "zh": "知之者不如好之者,好之者不如乐之者。",
+       "py": "zhī zhī zhě bù rú hào zhī zhě, hào zhī zhě bù rú lè zhī zhě.",
+       "en": "Those who know it are not as good as those who love it; those who love it are not as good as those who delight in it.",
+       "ex": "兴趣最重要,知之者不如好之者,好之者不如乐之者。",
+       "exPy": "Xìng qù zuì zhòng yào, zhī zhī zhě bù rú hào zhī zhě, hào zhī zhě bù rú lè zhī zhě.",
+       "exEn": "Interest matters most: those who know it are not as good as those who love it, and those who love it are not as good as those who delight in it.",
+       "src": "《论语·雍也》"
+      },
+      {
+       "id": "s025",
+       "zh": "三人行,必有我师焉。",
+       "py": "sān rén xíng, bì yǒu wǒ shī yān.",
+       "en": "Among any three people walking, there is surely a teacher for me.",
+       "ex": "三人行,必有我师焉,多向别人学习吧。",
+       "exPy": "Sān rén xíng, bì yǒu wǒ shī yān, duō xiàng bié rén xué xí ba.",
+       "exEn": "Among any three people there is surely a teacher for me, so learn more from others.",
+       "src": "《论语·述而》"
+      },
+      {
+       "id": "s026",
+       "zh": "学而不思则罔,思而不学则殆。",
+       "py": "xué ér bù sī zé wǎng, sī ér bù xué zé dài.",
+       "en": "Learning without thinking leaves you confused; thinking without learning leaves you in danger.",
+       "ex": "学习要学思结合:学而不思则罔,思而不学则殆。",
+       "exPy": "Xué xí yào xué sī jié hé: xué ér bù sī zé wǎng, sī ér bù xué zé dài.",
+       "exEn": "Study should combine learning and thinking: learning without thinking leaves you confused, thinking without learning leaves you in danger.",
+       "src": "《论语·为政》"
+      },
+      {
+       "id": "s027",
+       "zh": "己所不欲,勿施于人。",
+       "py": "jǐ suǒ bú yù, wù shī yú rén.",
+       "en": "Do not do to others what you do not want done to yourself.",
+       "ex": "己所不欲,勿施于人,别人不喜欢的事我们就不要做。",
+       "exPy": "Jǐ suǒ bú yù, wù shī yú rén, bié rén bù xǐ huān de shì wǒ men jiù bú yào zuò.",
+       "exEn": "Do not do to others what you do not want done to yourself: we should not do things other people dislike.",
+       "src": "《论语·颜渊》"
+      },
+      {
+       "id": "s028",
+       "zh": "逝者如斯夫,不舍昼夜。",
+       "py": "shì zhě rú sī fū, bù shě zhòu yè.",
+       "en": "Time passes like this river, day and night without pause.",
+       "ex": "看着手表的指针,我想起了“逝者如斯夫,不舍昼夜”。",
+       "exPy": "Kàn zhe shǒu biǎo de zhǐ zhēn, wǒ xiǎng qǐ le “shì zhě rú sī fū, bù shě zhòu yè”.",
+       "exEn": "Watching the hands of my watch, I thought of the line: time passes like this river, day and night without pause.",
+       "src": "《论语·子罕》"
+      },
+      {
+       "id": "s029",
+       "zh": "一寸光阴一寸金,寸金难买寸光阴。",
+       "py": "yí cùn guāng yīn yí cùn jīn, cùn jīn nán mǎi cùn guāng yīn.",
+       "en": "An inch of time is an inch of gold, but an inch of gold cannot buy back an inch of time.",
+       "ex": "别把时间浪费在刷手机上,一寸光阴一寸金,寸金难买寸光阴。",
+       "exPy": "Bié bǎ shí jiān làng fèi zài shuā shǒu jī shàng, yí cùn guāng yīn yí cùn jīn, cùn jīn nán mǎi cùn guāng yīn.",
+       "exEn": "Do not waste your time scrolling your phone: an inch of time is an inch of gold, and gold cannot buy back time.",
+       "src": "《增广贤文》"
+      },
+      {
+       "id": "s030",
+       "zh": "莫等闲,白了少年头,空悲切。",
+       "py": "mò děng xián, bái le shào nián tóu, kōng bēi qiè.",
+       "en": "Do not idle away your youth until your hair turns white and you grieve in vain.",
+       "ex": "时间不等人,莫等闲,白了少年头,空悲切。",
+       "exPy": "Shí jiān bù děng rén, mò děng xián, bái le shào nián tóu, kōng bēi qiè.",
+       "exEn": "Time waits for no one: do not idle away your youth until your hair turns white and you grieve in vain.",
+       "src": "岳飞《满江红》"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
